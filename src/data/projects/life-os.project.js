@@ -20,6 +20,33 @@ export const lifeOsProject = {
   category: 'Full-Stack Personal Productivity System',
   overview:
     'Life OS is a production-ready, single-user personal operating system that combines journaling, finance, habits, fitness, goals, Islamic tracking, study management, and reporting into one unified dashboard.',
+  recruiterHighlights: [
+    'MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs',
+    'One-click JSON export for complete user data ownership and backup',
+  ],
+  // Arabic and Bengali copies of the fields the recruiter dossier shows.
+  i18n: {
+    ar: {
+      category: 'نظام إنتاجية شخصي متكامل',
+      status: 'مكتمل',
+      overview:
+        'Life OS نظام تشغيل شخصي جاهز للإنتاج لمستخدم واحد، يجمع اليوميات والمالية والعادات واللياقة والأهداف والمتابعة الإسلامية وإدارة الدراسة والتقارير في لوحة تحكم واحدة.',
+      recruiterHighlights: [
+        'خطوط تجميع MongoDB لخرائط العادات الحرارية وتصنيف المصروفات وسجلات الدراسة',
+        'تصدير JSON بنقرة واحدة لملكية كاملة للبيانات ونسخها احتياطيًا',
+      ],
+    },
+    bn: {
+      category: 'ফুল-স্ট্যাক পার্সোনাল প্রোডাক্টিভিটি সিস্টেম',
+      status: 'সম্পন্ন',
+      overview:
+        'Life OS একটি প্রোডাকশন-রেডি, একক-ব্যবহারকারীর পার্সোনাল অপারেটিং সিস্টেম, যা জার্নাল, অর্থ, অভ্যাস, ফিটনেস, লক্ষ্য, ইসলামিক ট্র্যাকিং, পড়াশোনা ব্যবস্থাপনা ও রিপোর্টিং একটি ড্যাশবোর্ডে একত্র করে।',
+      recruiterHighlights: [
+        'হ্যাবিট হিটম্যাপ, খরচ বিভাজন ও স্টাডি লগের জন্য MongoDB অ্যাগ্রিগেশন পাইপলাইন',
+        'সম্পূর্ণ ডেটা মালিকানা ও ব্যাকআপের জন্য এক ক্লিকে JSON এক্সপোর্ট',
+      ],
+    },
+  },
   technologies: [
     { name: 'React', icon: SiReact },
     { name: 'Vite', icon: SiVite },

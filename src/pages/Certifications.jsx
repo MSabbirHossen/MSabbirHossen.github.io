@@ -247,7 +247,7 @@ export default function CertificationsPage() {
                 >
                   <span>{cat.label}</span>
                   <span
-                    className={`rounded-full px-1.5 py-0.2 text-[10px] font-bold ${
+                    className={`rounded-full px-1.5 py-0.2 text-xs font-bold ${
                       isActive ? 'bg-white/20 text-white' : 'bg-surface-hover text-muted'
                     }`}
                   >
@@ -287,7 +287,7 @@ export default function CertificationsPage() {
                         </div>
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-2 mb-1">
-                            <Badge variant="primary" className="text-[11px] font-semibold">
+                            <Badge variant="primary" className="text-xs font-semibold">
                               {badgeLabel}
                             </Badge>
                             <span className="text-xs text-muted font-medium">{cert.date}</span>
@@ -308,7 +308,7 @@ export default function CertificationsPage() {
                           {t('certifications.idLabel')}
                         </span>
                         <code
-                          className="max-w-[240px] truncate font-mono text-[11px] rounded bg-surface/80 px-2 py-0.5 border border-default/60"
+                          className="max-w-[240px] truncate font-mono text-xs rounded bg-surface/80 px-2 py-0.5 border border-default/60"
                           title={cert.id}
                         >
                           {cert.id}

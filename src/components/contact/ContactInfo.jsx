@@ -69,7 +69,7 @@ const ContactInfo = () => {
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
                   <span className="font-bold text-primary text-sm">WhatsApp</span>
-                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#25D366]/10 text-[#25D366] border border-[#25D366]/25">
+                  <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-[#25D366]/10 text-[#25D366] border border-[#25D366]/25">
                     {t('contact.directChat')}
                   </span>
                 </div>
@@ -79,7 +79,7 @@ const ContactInfo = () => {
               </div>
             </div>
             <a
-              href={personalInfo.whatsappUrl || 'https://wa.me/+8801773511874'}
+              href={personalInfo.whatsappUrl || 'https://wa.me/8801773511874'}
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#25D366] text-white hover:bg-[#20ba59] transition-all shadow-sm shadow-[#25D366]/20 cursor-pointer"

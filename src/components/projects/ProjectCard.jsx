@@ -50,7 +50,7 @@ export default function ProjectCard({ project }) {
             <ProjectStatusBadge status={status} />
 
             {role && (
-              <span className="inline-flex items-center rounded-full border border-default bg-surface/80 px-2 py-0.5 text-[11px] font-medium text-muted">
+              <span className="inline-flex items-center rounded-full border border-default bg-surface/80 px-2 py-0.5 text-xs font-medium text-muted">
                 {role}
               </span>
             )}
@@ -82,7 +82,7 @@ export default function ProjectCard({ project }) {
           {/* Verified Engineering Highlights */}
           {highlights.length > 0 && (
             <div className="space-y-1.5 border-t border-default/40 pt-3">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-muted">
+              <p className="text-xs font-bold uppercase tracking-wider text-muted">
                 {t('projects.keyHighlights', {}, 'Key Engineering Highlights:')}
               </p>
               <ul className="space-y-1 text-xs text-secondary">
@@ -105,7 +105,7 @@ export default function ProjectCard({ project }) {
               {topTech.map((tech) => (
                 <span
                   key={tech.name || tech}
-                  className="rounded-md border border-default/70 bg-surface/70 px-2 py-0.5 text-[11px] font-medium text-secondary"
+                  className="rounded-md border border-default/70 bg-surface/70 px-2 py-0.5 text-xs font-medium text-secondary"
                 >
                   {tech.name || tech}
                 </span>

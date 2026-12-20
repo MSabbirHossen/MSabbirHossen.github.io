@@ -6,6 +6,7 @@ export default function Reveal({
   delay = 0,
   y = 24,
   duration = 0.5,
+  fade = true,
   once = true,
   amount,
   className = '',
@@ -17,7 +18,10 @@ export default function Reveal({
   return (
     <motion.div
       className={className}
-      initial={shouldReduceMotion ? false : { opacity: 0, y }}
+      data-reveal=""
+      // fade={false} keeps content visible before it scrolls into view (print,
+      // full-page captures, crawlers that never scroll): slide only.
+      initial={shouldReduceMotion ? false : { opacity: fade ? 0 : 1, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once, ...(amount !== undefined && { amount }) }}
       transition={{

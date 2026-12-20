@@ -175,7 +175,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                             {project.title}
                           </Link>
                           {project.featured && (
-                            <span className="shrink-0 text-[10px] font-semibold text-accent-warning">
+                            <span className="shrink-0 text-xs font-semibold text-accent-warning">
                               ⭐
                             </span>
                           )}
@@ -197,7 +197,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 text-[11px] font-medium text-accent-secondary hover:underline"
+                            className="inline-flex items-center gap-1 text-xs font-medium text-accent-secondary hover:underline"
                           >
                             <span>{t('common.liveDemo', {}, 'Live Demo')}</span>
                             <FaExternalLinkAlt className="h-2.5 w-2.5" />
@@ -209,7 +209,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                             href={project.githubUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 text-[11px] font-medium text-secondary hover:text-primary hover:underline ms-2"
+                            className="inline-flex items-center gap-1 text-xs font-medium text-secondary hover:text-primary hover:underline ms-2"
                           >
                             <FaGithub className="h-3 w-3" />
                             <span>{t('common.sourceCode', {}, 'GitHub')}</span>

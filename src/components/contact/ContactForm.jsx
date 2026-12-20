@@ -120,9 +120,7 @@ const ContactForm = () => {
                   {t('contact.selectTopic')}
                 </label>
                 {selectedTopic && (
-                  <span className="text-[11px] text-accent-primary font-medium">
-                    {selectedTopic}
-                  </span>
+                  <span className="text-xs text-accent-primary font-medium">{selectedTopic}</span>
                 )}
               </div>
               <div className="grid grid-cols-2 gap-2.5">
@@ -152,7 +150,7 @@ const ContactForm = () => {
               <div>
                 <label className="block text-xs font-bold text-secondary uppercase tracking-wider mb-1.5">
                   {t('contact.yourName')}{' '}
-                  <span className="text-muted text-[10px] font-normal normal-case">
+                  <span className="text-muted text-xs font-normal normal-case">
                     {t('contact.optional')}
                   </span>
                 </label>
@@ -167,7 +165,7 @@ const ContactForm = () => {
               <div>
                 <label className="block text-xs font-bold text-secondary uppercase tracking-wider mb-1.5">
                   {t('contact.emailHandle')}{' '}
-                  <span className="text-muted text-[10px] font-normal normal-case">
+                  <span className="text-muted text-xs font-normal normal-case">
                     {t('contact.optional')}
                   </span>
                 </label>

@@ -18,6 +18,36 @@ export const etaProject = {
   category: 'Full-Stack EdTech Monorepo',
   overview:
     'An enterprise-grade, multi-tenant academic and training operating system consolidating curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") into a unified Turborepo monorepo.',
+  // One-sentence summary for the recruiter dossier (condensed from overview).
+  summary:
+    'A multi-tenant academic platform in a Turborepo monorepo: curriculum planning, server-authoritative exams, GPA publishing, guardian monitoring and bilingual English/Arabic (RTL) UI.',
+  recruiterHighlights: [
+    'Server-authoritative anti-cheating examination platform',
+    'Weighted GPA gradebook with cryptographic publishing locks',
+  ],
+  // Arabic and Bengali copies of the fields the recruiter dossier shows.
+  i18n: {
+    ar: {
+      category: 'منصة تعليمية متكاملة (Monorepo)',
+      status: 'مكتمل',
+      summary:
+        'منصة أكاديمية متعددة المستأجرين ضمن مستودع Turborepo موحّد: تخطيط المناهج، واختبارات تُدار من الخادم، ونشر المعدلات التراكمية، ومتابعة أولياء الأمور، وواجهة ثنائية اللغة (الإنجليزية والعربية من اليمين إلى اليسار).',
+      recruiterHighlights: [
+        'منصة اختبارات مضادة للغش تُدار بالكامل من الخادم',
+        'دفتر درجات بمعدل تراكمي موزون مع أقفال نشر مشفّرة',
+      ],
+    },
+    bn: {
+      category: 'ফুল-স্ট্যাক এডটেক মনোরেপো',
+      status: 'সম্পন্ন',
+      summary:
+        'Turborepo মনোরেপোতে একটি মাল্টি-টেন্যান্ট একাডেমিক প্ল্যাটফর্ম: কারিকুলাম পরিকল্পনা, সার্ভার-নিয়ন্ত্রিত পরীক্ষা, GPA প্রকাশ, অভিভাবক মনিটরিং এবং দ্বিভাষিক ইংরেজি/আরবি (RTL) ইন্টারফেস।',
+      recruiterHighlights: [
+        'সার্ভার-নিয়ন্ত্রিত অ্যান্টি-চিটিং পরীক্ষা প্ল্যাটফর্ম',
+        'ক্রিপ্টোগ্রাফিক প্রকাশনা লকসহ ওয়েটেড GPA গ্রেডবুক',
+      ],
+    },
+  },
   technologies: [
     {
       name: 'TypeScript',

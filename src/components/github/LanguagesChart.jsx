@@ -66,7 +66,7 @@ export default function LanguagesChart({ languages }) {
                       {lang.name}
                     </Typography>
 
-                    <Typography variant="caption" className="text-[11px] text-muted">
+                    <Typography variant="caption" className="text-xs text-muted">
                       {lang.count} repositories
                     </Typography>
                   </div>

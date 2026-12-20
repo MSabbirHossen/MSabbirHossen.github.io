@@ -41,7 +41,7 @@ export default function BackToTopButton() {
           exit={shouldReduceMotion ? undefined : { opacity: 0, scale: 0.8, y: 20 }}
           transition={{ duration: shouldReduceMotion ? 0 : 0.25 }}
           className="
-            fixed bottom-5 left-4 rtl:left-auto rtl:right-4 z-40 sm:bottom-6 sm:left-6 sm:rtl:right-6
+            fixed bottom-[calc(1.25rem+var(--floating-offset,0px))] left-4 rtl:left-auto rtl:right-4 z-40 sm:bottom-[calc(1.5rem+var(--floating-offset,0px))] sm:left-6 sm:rtl:right-6
             flex h-12 w-12 items-center justify-center
             rounded-full
             bg-accent-primary text-white

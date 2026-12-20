@@ -65,7 +65,7 @@ export default function SkillCategoryCard({
             </div>
 
             {meta.badge && (
-              <span className="shrink-0 rounded-full border border-default bg-surface/80 px-2.5 py-0.5 text-[11px] font-medium text-muted">
+              <span className="shrink-0 rounded-full border border-default bg-surface/80 px-2.5 py-0.5 text-xs font-medium text-muted">
                 {meta.badge}
               </span>
             )}
@@ -115,7 +115,7 @@ export default function SkillCategoryCard({
                     {/* Small count pill for demonstrated skills */}
                     {projectCount > 0 && (
                       <span
-                        className={`ml-0.5 rounded-full px-1.5 py-0.2 text-[10px] font-semibold ${
+                        className={`ml-0.5 rounded-full px-1.5 py-0.2 text-xs font-semibold ${
                           isSelected
                             ? 'bg-accent-primary text-white'
                             : 'bg-surface text-muted group-hover/chip:text-primary'
@@ -132,7 +132,7 @@ export default function SkillCategoryCard({
         </div>
 
         {/* Footer Hint */}
-        <div className="mt-4 pt-3 border-t border-default/30 flex items-center justify-between text-[11px] text-muted">
+        <div className="mt-4 pt-3 border-t border-default/30 flex items-center justify-between text-xs text-muted">
           <span>
             {t('skills.clickSkillHint', {}, 'Click any skill to reveal verified project evidence')}
           </span>

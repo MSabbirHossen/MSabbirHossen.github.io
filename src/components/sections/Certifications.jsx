@@ -65,7 +65,7 @@ export default function Certifications({ limit = 2 }) {
                             <>
                               <span>•</span>
                               <span
-                                className="inline-block max-w-[200px] truncate align-bottom font-mono text-[11px] text-muted sm:max-w-[260px]"
+                                className="inline-block max-w-[200px] truncate align-bottom font-mono text-xs text-muted sm:max-w-[260px]"
                                 title={cert.id}
                               >
                                 {t('certifications.idLabel')} {cert.id}
@@ -79,7 +79,7 @@ export default function Certifications({ limit = 2 }) {
                     {cert.type && (
                       <Badge
                         variant={isFullStack ? 'primary' : 'neutral'}
-                        className="text-[10px] sm:text-[11px] shrink-0 font-medium"
+                        className="text-xs shrink-0 font-medium"
                       >
                         {isFullStack ? 'Full-Stack' : 'Course'}
                       </Badge>

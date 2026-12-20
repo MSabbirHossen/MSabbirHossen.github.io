@@ -133,7 +133,7 @@ export default function FlagshipProjectCard({ project }) {
               {/* Verified Key Engineering Highlights */}
               {highlights.length > 0 && (
                 <div className="mt-4 space-y-2 border-t border-default/40 pt-3">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-muted">
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted">
                     {t('projects.keyHighlights', {}, 'Key Engineering Highlights:')}
                   </p>
                   <ul className="space-y-1.5 text-xs text-secondary">
@@ -156,7 +156,7 @@ export default function FlagshipProjectCard({ project }) {
                   {topTech.map((tech) => (
                     <span
                       key={tech.name}
-                      className="inline-flex items-center gap-1 rounded-md border border-default bg-surface/70 px-2 py-0.5 text-[11px] font-medium text-secondary"
+                      className="inline-flex items-center gap-1 rounded-md border border-default bg-surface/70 px-2 py-0.5 text-xs font-medium text-secondary"
                     >
                       {tech.icon && (
                         <tech.icon className="h-3 w-3 text-accent-secondary" aria-hidden="true" />

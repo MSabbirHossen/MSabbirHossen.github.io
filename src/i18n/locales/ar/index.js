@@ -285,6 +285,11 @@ export const ar = {
     backToCertifications: 'العودة إلى قسم الشهادات',
   },
   recruiter: {
+    mentorMembers: 'عضو في المجتمع',
+    mentorGuided: 'متقدّمًا تم إرشادهم في 2026',
+    mentorSelected: 'قبولًا مبدئيًا',
+    mentorVisas: 'قبولًا نهائيًا مع التأشيرة',
+    jumpNavLabel: 'الانتقال إلى قسم',
     pageTitle: 'المسح السريع لمسؤولي التوظيف ونظرة شاملة | {name} - مطور MERN Stack',
     pageDescription:
       'تقييم موجز وعالي الدقة لمسؤولي التوظيف لمحمد صبير حسين: أفضل مشاريع MERN الموثقة، المهارات المثبتة، تعليم علوم الحاسب، وتحميل السيرة الذاتية.',
@@ -304,7 +309,7 @@ export const ar = {
     metricDegree: 'الجامعة الإسلامية بالمدينة',
     metricMembers: 'أعضاء في المجتمع التقني',
     metricVerified: 'أدلة عامة موثقة 100%',
-    topProjectsTitle: 'أهم 3 مشاريع رئيسية',
+    topProjectsTitle: 'أهم {count} مشاريع رئيسية',
     topProjectsDesc:
       'تم تقييمها بناءً على التعقيد المعماري، ونضج الأكواد، وحلول المشاكل الواقعية الموثقة.',
     browseAllBtn: 'تصفح جميع المشاريع ({count})',

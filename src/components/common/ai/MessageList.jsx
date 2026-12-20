@@ -47,7 +47,7 @@ function EmptyState({ onAction }) {
         <h3 className="text-xs font-bold uppercase tracking-wider text-muted">
           {t('ai.suggestedActions', {}, 'Suggested Recruiter Questions')}
         </h3>
-        <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-medium text-emerald-500">
+        <span className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-2 py-0.5 text-xs font-medium text-emerald-500">
           {t('ai.guideTitle', {}, 'Portfolio Guide')}
         </span>
       </div>

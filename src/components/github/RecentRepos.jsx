@@ -76,7 +76,7 @@ export default function RecentRepos({ repos }) {
                   <div className="flex items-center justify-between text-xs">
                     <div className="flex items-center gap-2.5">
                       <span
-                        className="rounded-md px-2 py-0.5 text-[11px] font-bold"
+                        className="rounded-md px-2 py-0.5 text-xs font-bold"
                         style={{
                           backgroundColor: `${colors[repo.language] || '#3B82F6'}22`,
                           color: colors[repo.language] || '#3B82F6',
@@ -102,13 +102,13 @@ export default function RecentRepos({ repos }) {
 
                     <div className="flex items-center gap-1.5 font-medium text-accent-primary text-xs transition-transform group-hover:translate-x-1">
                       <span>View Repo</span>
-                      <FaExternalLinkAlt className="text-[10px]" />
+                      <FaExternalLinkAlt className="text-xs" />
                     </div>
                   </div>
 
                   <Typography
                     variant="caption"
-                    className="mt-2 block text-center text-[11px] text-muted"
+                    className="mt-2 block text-center text-xs text-muted"
                   >
                     {timeAgo(repo.updated)}
                   </Typography>

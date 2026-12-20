@@ -81,7 +81,7 @@ export default function NavLinks({ activeSection, onNavigate, onClose, mobile = 
 
         {/* More Sub-sections */}
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-wider text-muted mb-1 px-1">
+          <p className="text-xs font-bold uppercase tracking-wider text-muted mb-1 px-1">
             {t('navigation.moreSections', {}, 'More Sections')}
           </p>
           <div className="flex flex-col gap-1">

@@ -46,7 +46,7 @@ export default function Hero() {
         aria-label={t('hero.exploreAria', {}, 'Scroll to explore highlights')}
       >
         <span className="flex flex-col items-center gap-1.5">
-          <span className="text-[11px]">{t('hero.exploreScroll', {}, 'Explore')}</span>
+          <span className="text-xs">{t('hero.exploreScroll', {}, 'Explore')}</span>
           <FaArrowDown className="h-3 w-3" aria-hidden="true" />
         </span>
       </button>

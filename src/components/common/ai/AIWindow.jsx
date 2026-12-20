@@ -147,7 +147,7 @@ export default function AIWindow({
                     <Typography id="ai-chat-title" variant="subtitle" className="text-primary">
                       {t('ai.guideTitle', {}, 'Portfolio Guide')}
                     </Typography>
-                    <p className="mt-0.5 text-[11px] font-medium text-emerald-500">
+                    <p className="mt-0.5 text-xs font-medium text-emerald-500">
                       {t('ai.onlineStatus', {}, 'Online guide')}
                     </p>
                     <Typography id="ai-chat-description" variant="caption" className="text-muted">

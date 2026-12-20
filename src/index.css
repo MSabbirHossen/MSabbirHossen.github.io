@@ -87,6 +87,26 @@
     font-family: 'Hind Siliguri', var(--font-sans);
   }
 
+  /* Connected scripts: Arabic letters join and Bengali letters share a
+     headstroke, so any tracking breaks words apart. */
+  html[lang='ar'] *,
+  html[lang='bn'] * {
+    letter-spacing: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  blockquote {
+    text-wrap: pretty;
+  }
+
   [dir='rtl'] .rtl-flip {
     transform: scaleX(-1);
   }
@@ -279,6 +299,22 @@ html.light .dropdown-item:focus-visible {
   @apply surface rounded-2xl;
 } */
 
+/* Printing never waits for scroll-triggered entrances. */
+@media print {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Pages with a mobile bottom contact bar (e.g. /recruiter) set this class
+   so floating buttons clear the bar. */
+@media (max-width: 767px) {
+  html.has-mobile-cta {
+    --floating-offset: 4.5rem;
+  }
+}
+
 .page-shell {
   width: min(100%, 80rem);
   margin-inline: auto;
@@ -309,7 +345,7 @@ html.light .dropdown-item:focus-visible {
 .section-title {
   font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.05;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.04em;
 }
 
@@ -349,25 +385,6 @@ html.light .section-copy {
 
 .text-balance {
   text-wrap: balance;
-}
-
-/* ─── Gradient text utility ─── */
-.gradient-text {
-  background: linear-gradient(
-    135deg,
-    var(--color-accent-primary) 0%,
-    var(--color-accent-secondary) 100%
-  );
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-html.light .gradient-text {
-  background: linear-gradient(135deg, #4338ca 0%, #0e7490 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
 }
 
 html.light .text-accent-secondary {

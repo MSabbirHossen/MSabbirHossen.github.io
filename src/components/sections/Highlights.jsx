@@ -103,7 +103,7 @@ export default function Highlights() {
                     </div>
 
                     {item.badge && (
-                      <Badge variant="neutral" className="text-[11px] font-medium">
+                      <Badge variant="neutral" className="text-xs font-medium">
                         {item.badge}
                       </Badge>
                     )}

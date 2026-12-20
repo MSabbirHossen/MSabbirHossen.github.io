@@ -82,7 +82,7 @@ function Accordion({ title, children, defaultOpen = false, badge = null, icon: I
           )}
           <span className="text-sm font-bold text-primary sm:text-base">{title}</span>
           {badge && (
-            <span className="hidden sm:inline-block rounded-full border border-accent-primary/20 bg-accent-primary/5 px-2 py-0.5 text-[10px] font-semibold text-accent-primary">
+            <span className="hidden sm:inline-block rounded-full border border-accent-primary/20 bg-accent-primary/5 px-2 py-0.5 text-xs font-semibold text-accent-primary">
               {badge}
             </span>
           )}
@@ -261,7 +261,7 @@ export default function GuidePage() {
 
                 <Typography
                   variant="h1"
-                  className="text-balance text-3xl font-black text-primary sm:text-4xl md:text-5xl"
+                  className="text-balance text-3xl font-extrabold text-primary sm:text-4xl md:text-5xl"
                 >
                   Portfolio User Guide
                 </Typography>
@@ -366,7 +366,7 @@ export default function GuidePage() {
                 <span className="text-xs font-bold uppercase tracking-wider text-muted">
                   Guide Sections
                 </span>
-                <span className="text-[11px] font-semibold text-accent-primary">
+                <span className="text-xs font-semibold text-accent-primary">
                   {Math.round(scrollProgress)}% Read
                 </span>
               </div>
@@ -392,7 +392,7 @@ export default function GuidePage() {
                         <span className="truncate">{sec.title}</span>
                       </div>
                       <span
-                        className={`text-[10px] rounded px-1.5 py-0.5 font-mono ${
+                        className={`text-xs rounded px-1.5 py-0.5 font-mono ${
                           isActive ? 'bg-white/20 text-white' : 'bg-surface-hover text-muted'
                         }`}
                       >
@@ -437,7 +437,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Welcome to the Portfolio
                 </Typography>
@@ -495,7 +495,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Quick Start — Explore in Minutes
                 </Typography>
@@ -512,7 +512,7 @@ export default function GuidePage() {
                     className="flex flex-col justify-between border-default p-5"
                   >
                     <div className="space-y-2">
-                      <span className="inline-block rounded-full bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-0.5 text-[10px] font-bold text-indigo-400">
+                      <span className="inline-block rounded-full bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-0.5 text-xs font-bold text-indigo-400">
                         Interactive Onboarding
                       </span>
                       <h4 className="text-sm font-bold text-primary">8-Step Visual Tour</h4>
@@ -541,7 +541,7 @@ export default function GuidePage() {
                     className="flex flex-col justify-between border-default p-5"
                   >
                     <div className="space-y-2">
-                      <span className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 text-[10px] font-bold text-emerald-500">
+                      <span className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 text-xs font-bold text-emerald-500">
                         2-Minute Skim
                       </span>
                       <h4 className="text-sm font-bold text-primary">Recruiter Fast Track</h4>
@@ -579,7 +579,7 @@ export default function GuidePage() {
                     className="flex flex-col justify-between border-default p-5"
                   >
                     <div className="space-y-2">
-                      <span className="inline-block rounded-full bg-sky-500/10 border border-sky-500/20 px-2.5 py-0.5 text-[10px] font-bold text-sky-400">
+                      <span className="inline-block rounded-full bg-sky-500/10 border border-sky-500/20 px-2.5 py-0.5 text-xs font-bold text-sky-400">
                         5-Minute Deep Dive
                       </span>
                       <h4 className="text-sm font-bold text-primary">Technical Architect Path</h4>
@@ -620,7 +620,7 @@ export default function GuidePage() {
                     className="flex flex-col justify-between border-default p-5"
                   >
                     <div className="space-y-2">
-                      <span className="inline-block rounded-full bg-amber-500/10 border border-amber-500/20 px-2.5 py-0.5 text-[10px] font-bold text-amber-500">
+                      <span className="inline-block rounded-full bg-amber-500/10 border border-amber-500/20 px-2.5 py-0.5 text-xs font-bold text-amber-500">
                         3-Minute Review
                       </span>
                       <h4 className="text-sm font-bold text-primary">Credentials &amp; Timeline</h4>
@@ -663,7 +663,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Navigating the Portfolio
                 </Typography>
@@ -863,7 +863,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Discovering Projects
                 </Typography>
@@ -889,7 +889,7 @@ export default function GuidePage() {
                           mentorship platform built as an npm workspace monorepo with TypeScript,
                           Node.js/Express, MongoDB Atlas, React 19, and Firebase Authentication.
                         </p>
-                        <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-semibold text-muted">
+                        <div className="flex flex-wrap gap-1.5 pt-1 text-xs font-semibold text-muted">
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
                             TypeScript
                           </span>
@@ -955,9 +955,7 @@ export default function GuidePage() {
                         <ul className="text-xs text-secondary space-y-1 list-disc pl-4">
                           <li>
                             Shared calculation engine (
-                            <code className="text-primary font-mono text-[11px]">
-                              @reportbd/shared
-                            </code>
+                            <code className="text-primary font-mono text-xs">@reportbd/shared</code>
                             )
                           </li>
                           <li>
@@ -974,7 +972,7 @@ export default function GuidePage() {
                           className="w-full h-auto object-cover max-h-40"
                           loading="lazy"
                         />
-                        <p className="p-2 text-[10px] text-muted text-center font-medium">
+                        <p className="p-2 text-xs text-muted text-center font-medium">
                           Figure 1: Report BD Daily Workflow &amp; Performance Summary
                         </p>
                       </div>
@@ -999,7 +997,7 @@ export default function GuidePage() {
                           curriculum authoring, anti-cheat assessment engines, live attendance
                           recording, and multi-role dashboards into a modern web system.
                         </p>
-                        <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-semibold text-muted">
+                        <div className="flex flex-wrap gap-1.5 pt-1 text-xs font-semibold text-muted">
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
                             React 19
                           </span>
@@ -1078,7 +1076,7 @@ export default function GuidePage() {
                           className="w-full h-auto object-cover max-h-40"
                           loading="lazy"
                         />
-                        <p className="p-2 text-[10px] text-muted text-center font-medium">
+                        <p className="p-2 text-xs text-muted text-center font-medium">
                           Figure 2: ETA LMS Academic Cohort Dashboard
                         </p>
                       </div>
@@ -1103,7 +1101,7 @@ export default function GuidePage() {
                           journaling, finance, habits, fitness, goals, Islamic tracking, study
                           management, and visual reporting into one unified dashboard.
                         </p>
-                        <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-semibold text-muted">
+                        <div className="flex flex-wrap gap-1.5 pt-1 text-xs font-semibold text-muted">
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
                             React
                           </span>
@@ -1187,7 +1185,7 @@ export default function GuidePage() {
                           className="w-full h-auto object-cover max-h-40"
                           loading="lazy"
                         />
-                        <p className="p-2 text-[10px] text-muted text-center font-medium">
+                        <p className="p-2 text-xs text-muted text-center font-medium">
                           Figure 3: Life OS Personal Productivity Dashboard
                         </p>
                       </div>
@@ -1206,7 +1204,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Skills &amp; Technology Stack
                 </Typography>
@@ -1225,7 +1223,7 @@ export default function GuidePage() {
                     >
                       <div className="flex items-center justify-between">
                         <h3 className="text-sm font-bold text-primary">{category.category}</h3>
-                        <span className="text-[10px] font-semibold text-muted bg-surface-hover px-2 py-0.5 rounded">
+                        <span className="text-xs font-semibold text-muted bg-surface-hover px-2 py-0.5 rounded">
                           {category.items.length} Technologies
                         </span>
                       </div>
@@ -1254,7 +1252,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Background &amp; Credentials
                 </Typography>
@@ -1372,7 +1370,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Interactive Features &amp; Personalization
                 </Typography>
@@ -1427,7 +1425,7 @@ export default function GuidePage() {
                     </div>
                     <p className="text-xs text-secondary leading-relaxed">
                       Real statistics rendered from{' '}
-                      <code className="text-primary font-mono text-[11px]">public/stats.json</code>,
+                      <code className="text-primary font-mono text-xs">public/stats.json</code>,
                       updated periodically via automated GitHub Actions for reliable load times.
                     </p>
                   </Card>
@@ -1457,7 +1455,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Contact &amp; Communication Channels
                 </Typography>
@@ -1483,7 +1481,7 @@ export default function GuidePage() {
                     </p>
                     <Button
                       as="a"
-                      href="https://wa.me/+8801773511874"
+                      href="https://wa.me/8801773511874"
                       target="_blank"
                       rel="noopener noreferrer"
                       variant="primary"
@@ -1533,7 +1531,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Frequently Asked Questions
                 </Typography>
@@ -1635,7 +1633,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Helpful Tips &amp; Accessibility
                 </Typography>
@@ -1653,25 +1651,25 @@ export default function GuidePage() {
                     <ul className="text-xs text-secondary space-y-2">
                       <li className="flex items-center justify-between">
                         <span>Open AI Guide anywhere:</span>
-                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-[10px]">
+                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-xs">
                           Ctrl + K / ⌘ + K
                         </kbd>
                       </li>
                       <li className="flex items-center justify-between">
                         <span>Close open modal / dialog:</span>
-                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-[10px]">
+                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-xs">
                           Escape
                         </kbd>
                       </li>
                       <li className="flex items-center justify-between">
                         <span>Navigate focusable links:</span>
-                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-[10px]">
+                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-xs">
                           Tab / Shift+Tab
                         </kbd>
                       </li>
                       <li className="flex items-center justify-between">
                         <span>Navigate Tour steps:</span>
-                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-[10px]">
+                        <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-xs">
                           ← / → Arrow Keys
                         </kbd>
                       </li>
@@ -1686,9 +1684,9 @@ export default function GuidePage() {
                     <ul className="text-xs text-secondary space-y-1.5 list-disc pl-4">
                       <li>
                         Semantic HTML5 landmarks (
-                        <code className="text-primary font-mono text-[11px]">&lt;main&gt;</code>,{' '}
-                        <code className="text-primary font-mono text-[11px]">&lt;nav&gt;</code>,{' '}
-                        <code className="text-primary font-mono text-[11px]">&lt;section&gt;</code>)
+                        <code className="text-primary font-mono text-xs">&lt;main&gt;</code>,{' '}
+                        <code className="text-primary font-mono text-xs">&lt;nav&gt;</code>,{' '}
+                        <code className="text-primary font-mono text-xs">&lt;section&gt;</code>)
                       </li>
                       <li>High contrast color ratios meeting WCAG AA standards</li>
                       <li>Respects OS reduced-motion preferences via Framer Motion hooks</li>
@@ -1708,7 +1706,7 @@ export default function GuidePage() {
                 </div>
                 <Typography
                   variant="h2"
-                  className="mt-1 text-2xl font-black text-primary sm:text-3xl"
+                  className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
                   Troubleshooting &amp; Support
                 </Typography>

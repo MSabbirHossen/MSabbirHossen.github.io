@@ -70,12 +70,12 @@ export default function InputArea({ input, isTyping, onChange, onSend, inputRef 
       </div>
 
       <div
-        className="flex items-center justify-between text-[11px] text-muted"
+        className="flex items-center justify-between text-xs text-muted"
         id="assistant-input-help"
       >
         <p>{t('ai.inputHelp', {}, 'Enter sends. Shift+Enter adds a new line.')}</p>
         <p className="hidden items-center gap-1 sm:flex">
-          <kbd className="rounded border border-default bg-surface px-1.5 py-0.5 font-mono text-[10px]">
+          <kbd className="rounded border border-default bg-surface px-1.5 py-0.5 font-mono text-xs">
             {t('ai.shortcutKey', {}, 'Ctrl/Cmd + K')}
           </kbd>
         </p>

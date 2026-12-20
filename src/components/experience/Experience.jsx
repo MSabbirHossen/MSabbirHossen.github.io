@@ -91,7 +91,7 @@ export default function Experience({ limit = 3 }) {
                       {role.category && (
                         <Badge
                           variant="neutral"
-                          className="text-[11px] font-medium hidden sm:inline-flex"
+                          className="text-xs font-medium hidden sm:inline-flex"
                         >
                           {role.category}
                         </Badge>
@@ -137,7 +137,7 @@ export default function Experience({ limit = 3 }) {
                   {/* Key Engineering Outcomes */}
                   {role.outcomes && role.outcomes.length > 0 && (
                     <div className="space-y-2 pt-1">
-                      <p className="text-[11px] font-bold uppercase tracking-wider text-accent-secondary">
+                      <p className="text-xs font-bold uppercase tracking-wider text-accent-secondary">
                         {t('experience.keyOutcomes')}
                       </p>
                       <ul className="space-y-1.5">

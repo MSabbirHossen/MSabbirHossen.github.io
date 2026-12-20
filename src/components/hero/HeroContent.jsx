@@ -40,7 +40,7 @@ const HeroContent = ({ personalInfo, onContact, onProjects }) => {
 
       {/* Name and Professional Title */}
       <motion.div variants={heroItemVariants} className="space-y-2">
-        <Typography variant="h1" gradient className="max-w-3xl text-balance">
+        <Typography variant="h1" className="max-w-3xl text-balance">
           {name}
         </Typography>
 

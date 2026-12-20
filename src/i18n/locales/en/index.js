@@ -287,6 +287,11 @@ export const en = {
     backToCertifications: 'Back to Certifications Section',
   },
   recruiter: {
+    mentorMembers: 'community members',
+    mentorGuided: 'applicants guided in 2026',
+    mentorSelected: 'primary selections',
+    mentorVisas: 'admissions with visas',
+    jumpNavLabel: 'Jump to section',
     pageTitle: 'Recruiter Quick Scan & Hiring Overview | {name} - Junior MERN Stack Developer',
     pageDescription:
       'Concise, high-signal recruiter evaluation overview for Md. Sabbir Hossen: verified top MERN projects, demonstrated skills, computer science education, and direct CV download.',
@@ -306,7 +311,7 @@ export const en = {
     metricDegree: 'Islamic Univ. of Madinah',
     metricMembers: 'Community Members',
     metricVerified: 'Verified Public Proof',
-    topProjectsTitle: 'Top 3 Flagship Projects',
+    topProjectsTitle: 'Top {count} Flagship Projects',
     topProjectsDesc:
       'Evaluated by architectural complexity, codebase maturity, and verified business problem solutions.',
     browseAllBtn: 'Browse All Projects ({count})',

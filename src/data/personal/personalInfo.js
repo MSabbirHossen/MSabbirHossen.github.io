@@ -22,7 +22,7 @@ export const personalInfo = {
   studyingAt: 'Islamic University of Madinah',
   email: 'mshossen724@gmail.com',
   whatsapp: '+8801773511874',
-  whatsappUrl: 'https://wa.me/+8801773511874',
+  whatsappUrl: 'https://wa.me/8801773511874',
   github: 'https://github.com/MSabbirHossen',
   linkedin: 'https://www.linkedin.com/in/sabb1rhossen/',
   facebook: 'https://web.facebook.com/sabb1rhossen/',
@@ -39,7 +39,7 @@ export const personalInfo = {
       role: 'Instant Messaging & Voice',
       description:
         'Direct WhatsApp connection for quick project inquiries, instant messaging, and consultations.',
-      link: 'https://wa.me/+8801773511874',
+      link: 'https://wa.me/8801773511874',
       color: '#25D366',
       bgBadge: 'bg-[#25D366]/10 text-[#25D366] border-[#25D366]/25',
       actionLabel: 'Chat on WhatsApp',

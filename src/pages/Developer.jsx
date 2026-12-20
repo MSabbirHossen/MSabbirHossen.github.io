@@ -42,7 +42,7 @@ export const DEVELOPER_CHANNELS = [
     role: 'Instant Messaging & Voice',
     description:
       'Direct WhatsApp connection for quick project inquiries, hiring discussions, instant messaging, and consultations.',
-    link: 'https://wa.me/+8801773511874',
+    link: 'https://wa.me/8801773511874',
     color: '#25D366',
     actionLabel: 'Chat on WhatsApp',
     icon: FaWhatsapp,
@@ -262,8 +262,8 @@ export default function DeveloperPage() {
   const getWhatsAppUrl = (text) => {
     const trimmed = text?.trim();
     return trimmed
-      ? `https://wa.me/+8801773511874?text=${encodeURIComponent(trimmed)}`
-      : 'https://wa.me/+8801773511874';
+      ? `https://wa.me/8801773511874?text=${encodeURIComponent(trimmed)}`
+      : 'https://wa.me/8801773511874';
   };
 
   const handleFeedbackSubmit = (e) => {
@@ -358,7 +358,7 @@ export default function DeveloperPage() {
                   variant="primary"
                   icon={FaWhatsapp}
                   onClick={() =>
-                    window.open('https://wa.me/+8801773511874', '_blank', 'noopener,noreferrer')
+                    window.open('https://wa.me/8801773511874', '_blank', 'noopener,noreferrer')
                   }
                   className="shadow-sm shadow-accent-primary/20"
                 >
@@ -401,7 +401,7 @@ export default function DeveloperPage() {
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
                 <div className="relative shrink-0">
                   <div className="flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-3xl bg-gradient-to-tr from-accent-primary via-indigo-600 to-purple-600 p-0.5 shadow-lg shadow-accent-primary/20">
-                    <div className="flex h-full w-full items-center justify-center rounded-[22px] bg-surface text-2xl font-black text-primary sm:text-3xl">
+                    <div className="flex h-full w-full items-center justify-center rounded-[22px] bg-surface text-2xl font-extrabold text-primary sm:text-3xl">
                       MS
                     </div>
                   </div>
@@ -415,7 +415,7 @@ export default function DeveloperPage() {
                   <div className="flex flex-wrap items-center gap-2.5">
                     <Typography
                       variant="h2"
-                      className="text-2xl font-black text-primary sm:text-3xl"
+                      className="text-2xl font-extrabold text-primary sm:text-3xl"
                     >
                       Md. Sabbir Hossen
                     </Typography>
@@ -450,7 +450,7 @@ export default function DeveloperPage() {
                       <span>{personalInfo.email}</span>
                     </a>
                     <a
-                      href="https://wa.me/+8801773511874"
+                      href="https://wa.me/8801773511874"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-xl border border-default bg-surface/80 px-2.5 py-1 text-primary transition-colors hover:border-[#25D366]/40 hover:text-[#25D366]"
@@ -508,13 +508,13 @@ export default function DeveloperPage() {
 
             {/* Core Toolkit Chips */}
             <div className="mt-6 border-t border-default/70 pt-5 flex flex-wrap items-center gap-2 text-xs">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-muted mr-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-muted mr-1">
                 {t('developer.coreToolkitTitle')}:
               </span>
               {CORE_TOOLKIT.map((tech) => (
                 <span
                   key={tech}
-                  className="rounded-xl border border-default bg-surface/80 px-2.5 py-1 text-[11px] font-semibold text-secondary"
+                  className="rounded-xl border border-default bg-surface/80 px-2.5 py-1 text-xs font-semibold text-secondary"
                 >
                   {tech}
                 </span>
@@ -638,7 +638,7 @@ export default function DeveloperPage() {
                     </div>
 
                     <div className="mt-4 flex items-center justify-between border-t border-default/60 pt-3 text-xs">
-                      <span className="text-[11px] font-semibold text-muted">{item.subHandle}</span>
+                      <span className="text-xs font-semibold text-muted">{item.subHandle}</span>
                       {item.isUpcoming ? (
                         <span className="text-xs font-semibold italic text-muted">
                           {item.statusText || t('common.comingSoon', {}, 'Coming Soon')}
@@ -692,10 +692,10 @@ export default function DeveloperPage() {
                 </p>
 
                 <div className="rounded-2xl border border-default bg-surface/80 p-3.5 space-y-1">
-                  <span className="block text-[11px] font-bold text-primary">
+                  <span className="block text-xs font-bold text-primary">
                     Fastest Response: WhatsApp
                   </span>
-                  <span className="block text-[11px] text-muted">
+                  <span className="block text-xs text-muted">
                     Messages submitted through the form open directly on WhatsApp with your topic
                     pre-filled for prompt replies.
                   </span>
