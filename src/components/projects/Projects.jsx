@@ -6,6 +6,7 @@ import SectionWrapper from '../common/SectionWrapper';
 import Button from '../common/Button';
 import ProjectFilters from '../projects/ProjectFilters';
 import ProjectGrid from '../projects/ProjectGrid';
+import CaseStudyExplorer from '../projects/CaseStudyExplorer';
 import { useTranslation } from '../../i18n';
 
 export default function Projects({ limit = 3 }) {
@@ -54,12 +55,16 @@ export default function Projects({ limit = 3 }) {
           />
         )}
 
-        <ProjectGrid
-          projects={displayedProjects}
-          activeCategory={limit ? 'featured' : activeCategory}
-          columns={2}
-          isFeatured={Boolean(limit)}
-        />
+        {limit ? (
+          <CaseStudyExplorer projects={displayedProjects} />
+        ) : (
+          <ProjectGrid
+            projects={displayedProjects}
+            activeCategory={activeCategory}
+            columns={2}
+            isFeatured={false}
+          />
+        )}
 
         {limit && projects.length > limit && (
           <div className="mt-10 flex justify-center">
