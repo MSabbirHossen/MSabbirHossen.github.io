@@ -24,10 +24,9 @@ export const getGuideSteps = () => {
       stepNumber: 1,
       badge: 'Welcome',
       title: 'Welcome to My Portfolio',
-      subtitle: `${personalInfo.title} • Crafting Full-Stack JavaScript Systems`,
+      subtitle: `${personalInfo.title} • Full-Stack JavaScript`,
       icon: FaCompass,
-      description:
-        'Explore verified production web applications, architectural case studies, multi-tenant monorepos, and academic credentials built by Md. Sabbir Hossen.',
+      description: 'A short tour of my projects, skills, education and contact details.',
       intentShortcuts: [
         {
           label: 'Recruiter Fast-Track',
@@ -67,30 +66,29 @@ export const getGuideSteps = () => {
       stepNumber: 2,
       badge: 'Architecture',
       title: 'Navigating the Portfolio',
-      subtitle: 'Single Page Cohesion + Specialized In-Depth Routes',
+      subtitle: 'One homepage, plus detail pages',
       icon: FaRoute,
-      description:
-        'This portfolio is structured as a client-side SPA combining a cohesive homepage with dedicated deep-dive pages for projects, credentials, and recruitment.',
+      description: 'The homepage gives an overview. These pages go into more detail.',
       highlights: [
         {
           route: '/#projects',
           label: 'Featured Projects Grid',
-          desc: 'Interactive case studies with live filtering and technology badges.',
+          desc: 'The three main projects.',
         },
         {
           route: '/recruiter',
-          label: 'Recruiter Candidate Dossier',
-          desc: 'Condensed technical overview, CV download, and role suitability matrix.',
+          label: 'Recruiter summary',
+          desc: 'One-page summary with CV download.',
         },
         {
           route: '/experience',
-          label: 'Engineering Journey Timeline',
-          desc: 'Chronological timeline of verified systems and community mentorship.',
+          label: 'Experience',
+          desc: 'Projects and volunteer mentoring, by date.',
         },
         {
           route: '/education & /certifications',
           label: 'Academic & Training Pages',
-          desc: 'Computer Science degree details and verifiable public credentials.',
+          desc: 'Degree details and links to each certificate.',
         },
       ],
       primaryAction: {
@@ -108,11 +106,10 @@ export const getGuideSteps = () => {
       id: 'projects',
       stepNumber: 3,
       badge: 'Case Studies',
-      title: 'Flagship MERN Monorepos & Projects',
-      subtitle: 'Engineered for Performance, Multi-Tenancy & Data Integrity',
+      title: 'Main projects',
+      subtitle: 'Report BD, ETA and Life OS',
       icon: FaCode,
-      description:
-        'Rather than superficial toy apps, these projects feature real architecture decisions, Zod schema validation, optimistic concurrency, and automated builds.',
+      description: 'Each one has a live demo, source code and a case study.',
       items: topProjects.map((p) => ({
         id: p.id,
         title: p.title,
@@ -128,7 +125,7 @@ export const getGuideSteps = () => {
       },
       destinationLink: {
         to: '/projects/report-bd',
-        label: 'Inspect Flagship: Report BD',
+        label: 'Read about Report BD',
       },
     },
 
@@ -137,11 +134,10 @@ export const getGuideSteps = () => {
       id: 'skills',
       stepNumber: 4,
       badge: 'Tech Stack',
-      title: 'Evidence-Driven Technical Stack',
-      subtitle: 'Connected to Active Codebases, Not Arbitrary Percentages',
+      title: 'Skills',
+      subtitle: 'Linked to the projects that use them',
       icon: FaLaptopCode,
-      description:
-        'Technical capabilities verified across completed and active production projects. Selecting any technology highlights genuine repositories using that tool.',
+      description: 'Pick a skill on the homepage to see which projects use it.',
       skillCategories: coreSkills.map((cat) => ({
         category: cat.category,
         count: cat.items.length,
@@ -153,7 +149,7 @@ export const getGuideSteps = () => {
       },
       destinationLink: {
         to: '/#skills',
-        label: 'Test Interactive Skills Grid',
+        label: 'See skills',
       },
     },
 
@@ -162,19 +158,18 @@ export const getGuideSteps = () => {
       id: 'experience',
       stepNumber: 5,
       badge: 'Timeline',
-      title: 'Engineering Journey & Leadership',
-      subtitle: 'Full-Stack Deliveries & High-Impact Community Mentorship',
+      title: 'Experience',
+      subtitle: 'Projects and volunteer mentoring',
       icon: FaBriefcase,
-      description:
-        'Sabbir combines technical craftsmanship with large-scale community leadership and collaborative developer communication.',
+      description: 'I build web apps and help run a scholarship community.',
       highlights: [
         {
-          title: 'Full-Stack JavaScript Engineering',
-          desc: 'Architecting RESTful APIs, React 19 UIs, MongoDB Atlas databases, and clean Git workflows.',
+          title: 'Full-stack projects',
+          desc: 'REST APIs, React interfaces and MongoDB databases.',
         },
         {
-          title: 'Community Leadership & Mentorship',
-          desc: 'Admin & mentor in a scholarship community of 8,000+ members. Guided 350+ applicants in the 2026 cycle (51 primary selections, 15 final acceptances).',
+          title: 'Volunteer mentoring',
+          desc: 'Admin & mentor in a scholarship community of 8,000+ members. I guided about 350 applicants in 2026. Across the community, 51 were selected and 15 received visas.',
         },
       ],
       primaryAction: {
@@ -183,7 +178,7 @@ export const getGuideSteps = () => {
       },
       destinationLink: {
         to: '/experience',
-        label: 'View Engineering Timeline',
+        label: 'View timeline',
       },
     },
 
@@ -192,11 +187,11 @@ export const getGuideSteps = () => {
       id: 'education-certifications',
       stepNumber: 6,
       badge: 'Qualifications',
-      title: 'Academic Foundations & Credentials',
-      subtitle: 'Computer Science Degree & Verifiable Certifications',
+      title: 'Education and certificates',
+      subtitle: 'Computer Science degree and course certificates',
       icon: FaGraduationCap,
       description:
-        'Academic discipline at the Islamic University of Madinah complemented by rigorous full-stack web certifications.',
+        'I am studying at the Islamic University of Madinah and have finished several online courses.',
       highlights: [
         {
           title: primaryDegree?.degree || 'Bachelor of Science in Computer Science',
@@ -204,9 +199,9 @@ export const getGuideSteps = () => {
           status: 'In Progress · Undergraduate Degree',
         },
         {
-          title: 'Verified Technical Certifications',
-          institution: `${certifications.length} Credentials • Programming Hero & Udemy`,
-          status: '100% Verifiable with Public Links',
+          title: 'Course certificates',
+          institution: `${certifications.length} certificates, mainly Programming Hero and Udemy`,
+          status: 'Public link for each',
         },
       ],
       primaryAction: {
@@ -215,7 +210,7 @@ export const getGuideSteps = () => {
       },
       destinationLink: {
         to: '/certifications',
-        label: 'Browse Verified Certifications',
+        label: 'See certificates',
       },
     },
 
@@ -224,11 +219,10 @@ export const getGuideSteps = () => {
       id: 'recruiter',
       stepNumber: 7,
       badge: 'Recruiter Portal',
-      title: 'Recruiter Fast-Track & Candidate Dossier',
-      subtitle: 'Evaluate Suitability & Review Technical Credentials in 2 Minutes',
+      title: 'For recruiters',
+      subtitle: 'The short version',
       icon: FaUserTie,
-      description:
-        'Designed specifically for hiring managers and technical recruiters. Includes role alignment, skills matrix, CV download, and immediate contact lines.',
+      description: 'One page with my projects, skills, CV and contact details.',
       highlights: [
         {
           title: 'Target Roles',
@@ -236,7 +230,7 @@ export const getGuideSteps = () => {
         },
         {
           title: 'Direct Resume Download',
-          desc: 'One-click PDF download for ATS screening and technical review.',
+          desc: 'PDF download.',
         },
       ],
       primaryAction: {
@@ -245,7 +239,7 @@ export const getGuideSteps = () => {
       },
       destinationLink: {
         to: '/recruiter',
-        label: 'Open Recruiter Candidate Dossier',
+        label: 'Open Recruiter summary',
       },
     },
 
@@ -254,11 +248,10 @@ export const getGuideSteps = () => {
       id: 'contact',
       stepNumber: 8,
       badge: 'Connect',
-      title: 'Let’s Build Something Meaningful',
+      title: 'Contact',
       subtitle: 'Available for Full-Time Roles, Remote Positions & Relocation',
       icon: FaWhatsapp,
-      description:
-        'Reach out directly to discuss job openings, technical inquiries, or full-stack web development collaborations.',
+      description: 'Message me about a job, a project or a question.',
       directChannels: [
         {
           label: 'WhatsApp (Fastest Response)',

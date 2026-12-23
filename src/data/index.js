@@ -15,6 +15,7 @@ export { currentFocus } from './focus/currentFocus';
 export { personalInfo, directContacts } from './personal/personalInfo';
 export { projects } from './projects';
 export { skills } from './skills';
+export { recruiterStack } from './skills/recruiterStack';
 
 export const portfolioData = {
   personalInfo,

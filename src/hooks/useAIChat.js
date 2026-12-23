@@ -9,7 +9,7 @@ const DEFAULT_WELCOME = {
   id: 1,
   role: 'assistant',
   content:
-    "👋 Assalamu Alaikum! I'm Sabbir's Portfolio Guide.\nI can walk you through his latest MERN stack projects (like Report BD & ETA), technical architecture, skills, and direct contact options.\n\nChoose a topic below or ask me any question!",
+    "Assalamu Alaikum! This is the guide to Sabbir's portfolio.\nIt gives prepared answers about his projects, skills and contact details.\n\nPick a topic below or type a question.",
   followUps: [
     'Tell me about Report BD',
     'Why should we hire Sabbir?',
@@ -58,7 +58,7 @@ export default function useAIChat() {
       content: t(
         'ai.welcomeMessage',
         {},
-        "👋 Assalamu Alaikum! I'm Sabbir's Portfolio Guide.\nI can walk you through his latest MERN stack projects (like Report BD & ETA), technical architecture, skills, and direct contact options.\n\nChoose a topic below or ask me any question!"
+        "Assalamu Alaikum! This is the guide to Sabbir's portfolio.\nIt gives prepared answers about his projects, skills and contact details.\n\nPick a topic below or type a question."
       ),
       followUps: [
         'Tell me about Report BD',
@@ -346,68 +346,68 @@ export default function useAIChat() {
       {
         id: 'quick-reportbd',
         kind: 'prompt',
-        label: t('ai.quickReportBd', {}, '🌟 Report BD (Latest)'),
+        label: t('ai.quickReportBd', {}, 'Report BD (Latest)'),
         prompt: 'Tell me about Report BD',
       },
       {
         id: 'quick-projects',
         kind: 'prompt',
-        label: t('ai.quickProjects', {}, '🚀 Top Projects'),
+        label: t('ai.quickProjects', {}, 'Top Projects'),
         prompt: 'Best projects',
       },
       {
         id: 'quick-why-hire',
         kind: 'prompt',
-        label: t('ai.quickWhyHire', {}, '💡 Why Hire Sabbir?'),
+        label: t('ai.quickWhyHire', {}, 'Why Hire Sabbir?'),
         prompt: 'Why should we hire Sabbir?',
       },
       {
         id: 'quick-skills',
         kind: 'prompt',
-        label: t('ai.quickSkills', {}, '⚡ MERN Stack'),
+        label: t('ai.quickSkills', {}, 'MERN Stack'),
         prompt: 'Show skills',
       },
       {
         id: 'quick-architecture',
         kind: 'prompt',
-        label: t('ai.quickArchitecture', {}, '🏛 Architecture'),
+        label: t('ai.quickArchitecture', {}, 'Architecture'),
         prompt: 'What architecture do you use?',
       },
       {
         id: 'quick-experience',
         kind: 'prompt',
-        label: t('ai.quickExperience', {}, '💼 Experience'),
+        label: t('ai.quickExperience', {}, 'Experience'),
         prompt: 'Show experience',
       },
       {
         id: 'quick-llms',
         kind: 'prompt',
-        label: t('ai.quickLlms', {}, '🤖 AI Profile (llms.txt)'),
+        label: t('ai.quickLlms', {}, 'AI Profile (llms.txt)'),
         prompt: 'Tell me about llms.txt',
       },
       {
         id: 'quick-certs',
         kind: 'prompt',
-        label: t('ai.quickCerts', {}, '🏆 Certifications'),
+        label: t('ai.quickCerts', {}, 'Certifications'),
         prompt: 'Show certifications',
       },
       {
         id: 'quick-contact',
         kind: 'prompt',
-        label: t('ai.quickContact', {}, '📞 WhatsApp & Contact'),
+        label: t('ai.quickContact', {}, 'WhatsApp & Contact'),
         prompt: 'How can I contact Sabbir on WhatsApp?',
       },
       {
         id: 'quick-resume',
         kind: 'prompt',
-        label: t('ai.quickResume', {}, '📄 Resume'),
+        label: t('ai.quickResume', {}, 'Resume'),
         prompt: 'Show resume',
       },
       {
         id: 'quick-guide',
         kind: 'route',
         target: '/guide?tour=true',
-        label: t('ai.quickGuide', {}, '📖 Interactive Guide'),
+        label: t('ai.quickGuide', {}, 'Interactive Guide'),
       },
     ],
     [t]

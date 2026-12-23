@@ -7,16 +7,14 @@ import {
   FaBookOpen,
   FaBriefcase,
   FaCertificate,
-  FaCheckCircle,
   FaGraduationCap,
-  FaUniversity,
 } from 'react-icons/fa';
 
 import { portfolioData } from '../data';
 import Typography from '../components/common/Typography';
-import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
+import TagList from '../components/common/TagList';
 import Reveal from '../components/animations/Reveal';
 import { useTranslation } from '../i18n';
 
@@ -79,12 +77,6 @@ export default function EducationPage() {
           </Reveal>
 
           <div className="space-y-3">
-            <Reveal delay={0.05}>
-              <Badge variant="primary" className="text-xs">
-                {t('education.eyebrow')}
-              </Badge>
-            </Reveal>
-
             <Reveal delay={0.1}>
               <Typography
                 variant="h1"
@@ -107,44 +99,29 @@ export default function EducationPage() {
 
         {/* Academic Highlights Ribbon */}
         <Reveal delay={0.2}>
-          <div className="mb-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <Card spotlight hover className="flex items-center gap-4 border-default p-4 sm:p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent-primary/10 text-accent-primary">
-                <FaGraduationCap className="h-6 w-6" aria-hidden="true" />
-              </div>
+          <div className="mb-12 grid grid-cols-1 gap-5 border-y border-slate-300 dark:border-slate-800 py-5 sm:grid-cols-3">
+            <div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-primary truncate">
-                  {t('education.ribbonDegree')}
-                </p>
-                <p className="text-xs text-muted truncate">{t('education.ribbonInstitution')}</p>
+                <p className="text-base font-bold text-primary">{t('education.ribbonDegree')}</p>
+                <p className="mt-1 text-sm text-muted">{t('education.ribbonInstitution')}</p>
               </div>
-            </Card>
+            </div>
 
-            <Card spotlight hover className="flex items-center gap-4 border-default p-4 sm:p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-400">
-                <FaAward className="h-6 w-6" aria-hidden="true" />
-              </div>
+            <div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-primary truncate">
-                  {t('education.ribbonGpa')}
-                </p>
-                <p className="text-xs text-muted truncate">{t('education.ribbonGpaDesc')}</p>
+                <p className="text-base font-bold text-primary">{t('education.ribbonGpa')}</p>
+                <p className="mt-1 text-sm text-muted">{t('education.ribbonGpaDesc')}</p>
               </div>
-            </Card>
+            </div>
 
-            <Card spotlight hover className="flex items-center gap-4 border-default p-4 sm:p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent-secondary/10 text-accent-secondary">
-                <FaBookOpen className="h-6 w-6" aria-hidden="true" />
-              </div>
+            <div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-primary truncate">
+                <p className="text-base font-bold text-primary">
                   {t('education.ribbonLinguistics')}
                 </p>
-                <p className="text-xs text-muted truncate">
-                  {t('education.ribbonLinguisticsDesc')}
-                </p>
+                <p className="mt-1 text-sm text-muted">{t('education.ribbonLinguisticsDesc')}</p>
               </div>
-            </Card>
+            </div>
           </div>
         </Reveal>
 
@@ -175,14 +152,14 @@ export default function EducationPage() {
                       <FaBookOpen className="h-4 w-4" aria-hidden="true" />
                     ) : (
                       <FaGraduationCap
-                        className={`h-4 w-4 ${isCurrent ? 'animate-pulse text-emerald-400' : ''}`}
+                        className={`h-4 w-4 ${isCurrent ? 'text-emerald-400' : ''}`}
                         aria-hidden="true"
                       />
                     )}
                   </div>
                   {index < education.length - 1 && (
                     <div
-                      className="w-0.5 grow bg-linear-to-b from-accent-primary via-accent-secondary to-accent-primary/20 my-2"
+                      className="w-0.5 grow bg-slate-300 dark:bg-slate-700 my-2"
                       aria-hidden="true"
                     />
                   )}
@@ -196,35 +173,26 @@ export default function EducationPage() {
                   delay={index * 0.08}
                   amount={0.15}
                 >
-                  <Card
-                    spotlight
-                    hover
-                    className="group space-y-4 border-default p-5 sm:p-7 transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-                  >
+                  <Card className="group space-y-4 border-default p-5 sm:p-7">
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-default/40 pb-3">
                       <div className="flex flex-wrap items-center gap-2">
                         {isCurrent ? (
-                          <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-400">
-                            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+                          <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400">
+                            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                             {t('education.inProgressBadge')}
                           </span>
                         ) : (
-                          <Badge variant="primary" className="text-xs">
+                          <span className="text-sm font-semibold text-accent-primary">
                             {item.period}
-                          </Badge>
+                          </span>
                         )}
                         {hasGpa && (
-                          <span className="inline-flex items-center gap-1 rounded-full border border-accent-secondary/25 bg-accent-secondary/10 px-2.5 py-0.5 text-xs font-semibold text-accent-secondary">
+                          <span className="inline-flex items-center gap-1 text-sm font-semibold text-accent-secondary">
                             <FaAward className="h-3 w-3" />
                             GPA 5.00 / 5.00
                           </span>
                         )}
                       </div>
-
-                      <span className="flex items-center gap-1.5 text-xs text-muted">
-                        <FaUniversity className="h-3.5 w-3.5 text-accent-secondary" />
-                        {item.institution}
-                      </span>
                     </div>
 
                     <div>
@@ -252,21 +220,7 @@ export default function EducationPage() {
                     )}
 
                     {/* Contextual Badges */}
-                    {item.topics && item.topics.length > 0 && (
-                      <div className="flex flex-wrap gap-1.5 pt-3 border-t border-default/40">
-                        {item.topics.map((topic) => (
-                          <span
-                            key={topic}
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-default bg-surface/80 px-2.5 py-1 text-xs font-medium text-secondary"
-                          >
-                            <FaCheckCircle
-                              className={`h-3 w-3 ${isCurrent ? 'text-emerald-400' : 'text-accent-secondary'}`}
-                            />
-                            {topic}
-                          </span>
-                        ))}
-                      </div>
-                    )}
+                    {item.topics && item.topics.length > 0 && <TagList items={item.topics} />}
                   </Card>
                 </Reveal>
               </div>
@@ -308,9 +262,7 @@ export default function EducationPage() {
               size="md"
               icon={FaArrowRight}
               iconPosition="right"
-              className={`w-full sm:w-auto shadow-md shadow-accent-primary/20 ${
-                isRTL ? '[&>svg]:rotate-180' : ''
-              }`}
+              className={`w-full sm:w-auto ${isRTL ? '[&>svg]:rotate-180' : ''}`}
             >
               {t('education.crossFeaturedProjects')}
             </Button>

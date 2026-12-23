@@ -272,9 +272,8 @@ export function createKnowledgeEngine(portfolio) {
     return portfolio.skills.map((category) => ({
       category: category.category,
       tools: category.items.slice(0, 6).map((item) => item.name),
-      proficiency:
-        category.category === 'Learning / Exploring' ? 'Actively improving' : 'Production-ready',
-      years: 'Demonstrated in active projects & production builds',
+      proficiency: category.category === 'Learning / Exploring' ? 'Learning' : 'Used in projects',
+      years: 'See the projects on this site',
     }));
   }
 

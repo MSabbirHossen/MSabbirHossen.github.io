@@ -1,18 +1,11 @@
 import { Link } from 'react-router-dom';
-import {
-  FaGraduationCap,
-  FaArrowRight,
-  FaUniversity,
-  FaCheckCircle,
-  FaBookOpen,
-} from 'react-icons/fa';
+import { FaGraduationCap, FaArrowRight, FaUniversity, FaBookOpen } from 'react-icons/fa';
 import { portfolioData } from '../../data';
 import Typography from '../common/Typography';
 import Card from '../common/Card';
-import Badge from '../common/Badge';
+import TagList from '../common/TagList';
 import Button from '../common/Button';
 import SectionWrapper from '../common/SectionWrapper';
-import Reveal from '../animations/Reveal';
 import { useTranslation } from '../../i18n';
 
 export default function Education({ limit = 2 }) {
@@ -23,7 +16,6 @@ export default function Education({ limit = 2 }) {
   return (
     <SectionWrapper
       id="education"
-      eyebrow={t('education.eyebrow')}
       title={t('education.title')}
       description={t('education.description')}
       className="mx-auto max-w-5xl px-4 sm:px-6"
@@ -37,18 +29,8 @@ export default function Education({ limit = 2 }) {
           const Icon = isArabic ? FaBookOpen : FaGraduationCap;
 
           return (
-            <Reveal
-              key={`${edu.degree}-${index}`}
-              y={18}
-              duration={0.45}
-              delay={index * 0.1}
-              amount={0.2}
-            >
-              <Card
-                spotlight
-                hover
-                className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7 transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-              >
+            <div key={`${edu.degree}-${index}`}>
+              <Card className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7">
                 <div>
                   <div className="mb-4 flex items-start justify-between gap-4">
                     <div className="flex items-center gap-3.5">
@@ -93,45 +75,17 @@ export default function Education({ limit = 2 }) {
 
                 <div>
                   {edu.topics && edu.topics.length > 0 && (
-                    <div className="mt-5 flex flex-wrap gap-1.5 border-t border-default/40 pt-4">
-                      {edu.topics.map((item) => (
-                        <span
-                          key={item}
-                          className="inline-flex items-center gap-1 rounded-lg border border-default/70 bg-surface/70 px-2.5 py-0.8 text-xs font-medium text-secondary"
-                        >
-                          <FaCheckCircle className="h-3 w-3 text-accent-secondary" />
-                          <span>{item}</span>
-                        </span>
-                      ))}
-                    </div>
+                    <TagList items={edu.topics} className="mt-5" />
                   )}
 
-                  <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-default/40 pt-3">
-                    <div className="flex items-center gap-2">
-                      {isCurrent ? (
-                        <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-400">
-                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
-                          {t('education.inProgressBadge')}
-                        </span>
-                      ) : (
-                        <span className="inline-flex items-center gap-1.5 rounded-full border border-accent-secondary/25 bg-accent-secondary/10 px-2.5 py-0.5 text-xs font-semibold text-accent-secondary">
-                          <FaCheckCircle className="h-3 w-3" />
-                          {t('education.completedBadge')}
-                        </span>
-                      )}
-                    </div>
-                    {edu.period && (
-                      <Badge
-                        variant={isCurrent ? 'secondary' : 'neutral'}
-                        className="text-xs font-medium"
-                      >
-                        {edu.period}
-                      </Badge>
-                    )}
-                  </div>
+                  <p
+                    className={`mt-4 text-sm font-medium ${isCurrent ? 'text-accent-success' : 'text-secondary'}`}
+                  >
+                    {isCurrent ? `${t('education.inProgressBadge')} · ${edu.period}` : edu.period}
+                  </p>
                 </div>
               </Card>
-            </Reveal>
+            </div>
           );
         })}
       </div>

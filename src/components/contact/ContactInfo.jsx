@@ -38,7 +38,7 @@ const ContactInfo = () => {
   ];
 
   return (
-    <Card hover className="h-full flex flex-col justify-between space-y-5">
+    <Card className="h-full flex flex-col justify-between space-y-5">
       {/* Symmetrical Top Header matching Left Card */}
       <div className="flex items-center justify-between gap-3 pb-3 border-b border-default/50">
         <div className="flex items-center gap-3 min-w-0">
@@ -52,10 +52,6 @@ const ContactInfo = () => {
             <p className="text-xs text-secondary truncate">{t('contact.directSubtitle')}</p>
           </div>
         </div>
-        <span className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-accent-secondary/10 text-accent-secondary border border-accent-secondary/25">
-          <span className="w-2 h-2 rounded-full bg-accent-secondary animate-pulse" />
-          {t('contact.availableBadge')}
-        </span>
       </div>
 
       <div className="space-y-3.5 flex-1 flex flex-col justify-between">
@@ -63,15 +59,12 @@ const ContactInfo = () => {
         <div className="rounded-2xl border border-[#25D366]/25 bg-[#25D366]/5 p-3.5 transition-all duration-300 hover:border-[#25D366]/40 hover:bg-[#25D366]/10">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3 min-w-0">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#25D366]/15 text-[#25D366]">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#25D366]/15 text-whatsapp">
                 <WhatsAppIcon />
               </div>
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
                   <span className="font-bold text-primary text-sm">WhatsApp</span>
-                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#25D366]/10 text-[#25D366] border border-[#25D366]/25">
-                    {t('contact.directChat')}
-                  </span>
                 </div>
                 <p className="text-xs text-secondary font-mono truncate">
                   {personalInfo.whatsapp || '+8801773511874'}
@@ -79,10 +72,10 @@ const ContactInfo = () => {
               </div>
             </div>
             <a
-              href={personalInfo.whatsappUrl || 'https://wa.me/+8801773511874'}
+              href={personalInfo.whatsappUrl || 'https://wa.me/8801773511874'}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#25D366] text-white hover:bg-[#20ba59] transition-all shadow-sm shadow-[#25D366]/20 cursor-pointer"
+              className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-whatsapp-ink text-white hover:brightness-110 transition-all shadow-sm shadow-[#25D366]/20 cursor-pointer"
             >
               {t('contact.chatNow')} <FaExternalLinkAlt className="w-2.5 h-2.5" />
             </a>

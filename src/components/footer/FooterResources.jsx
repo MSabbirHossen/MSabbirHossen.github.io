@@ -6,7 +6,7 @@ export default function FooterResources() {
   const { t } = useTranslation();
 
   return (
-    <nav aria-label={t('footer.connectCol', {}, 'Footer connect links')}>
+    <nav aria-label={t('footer.connectCol', {}, 'Connect')}>
       <Typography
         variant="subtitle"
         className="mb-4 text-xs font-bold uppercase tracking-wider text-primary"

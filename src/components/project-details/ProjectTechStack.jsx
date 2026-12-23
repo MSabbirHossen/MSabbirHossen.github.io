@@ -8,7 +8,7 @@ const ProjectTechStack = ({ technologies }) => {
   if (!technologies?.length) return null;
 
   return (
-    <Card spotlight hover className="space-y-5 border-default p-5 sm:p-6">
+    <Card className="space-y-5 border-default p-5 sm:p-6">
       <div className="flex items-center justify-between border-b border-default/50 pb-3">
         <Typography variant="subtitle" className="text-base font-bold text-primary sm:text-lg">
           {t('projectDetails.technologiesUsed')}
@@ -26,20 +26,14 @@ const ProjectTechStack = ({ technologies }) => {
           const Icon = tech.icon;
 
           return (
-            <li
-              key={tech.name}
-              className="group flex flex-col items-center justify-center gap-2.5 rounded-xl border border-default bg-surface/60 p-3.5 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-primary/40 hover:bg-surface hover:shadow-md"
-            >
+            <li key={tech.name} className="flex items-center gap-2.5">
               {Icon && (
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent-primary/10 text-accent-primary transition-transform duration-200 group-hover:scale-110">
+                <span className="text-accent-primary">
                   <Icon className="h-5 w-5" />
                 </span>
               )}
 
-              <Typography
-                variant="caption"
-                className="font-semibold text-secondary group-hover:text-primary"
-              >
+              <Typography variant="caption" className="font-semibold text-secondary">
                 {tech.name}
               </Typography>
             </li>

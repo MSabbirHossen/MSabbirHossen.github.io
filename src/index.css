@@ -26,6 +26,33 @@
   --color-accent-success: #10b981;
   --color-accent-warning: #f59e0b;
   --color-accent-danger: #ef4444;
+  --color-accent-secondary-ink: #0e7490;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-ink: #0f7a3d;
+
+  /* Accent text. Fills keep the brand palette; text gets its own values so it
+     stays at 4.5:1 or better. Light-theme values are set on html.light. */
+  --text-color-accent-primary: #8f98fa;
+  --text-color-accent-secondary: #22d3ee;
+  --text-color-accent-success: #34d399;
+  --text-color-accent-warning: #fbbf24;
+  --text-color-accent-danger: #f87171;
+  --text-color-whatsapp: #25d366;
+  --text-color-amber-400: var(--color-amber-400);
+  --text-color-amber-500: var(--color-amber-500);
+  --text-color-amber-600: var(--color-amber-600);
+  --text-color-cyan-400: var(--color-cyan-400);
+  --text-color-emerald-400: var(--color-emerald-400);
+  --text-color-emerald-500: var(--color-emerald-500);
+  --text-color-emerald-600: var(--color-emerald-600);
+  --text-color-indigo-400: var(--color-indigo-400);
+  --text-color-purple-400: var(--color-purple-400);
+  --text-color-purple-600: var(--color-purple-600);
+  --text-color-rose-400: var(--color-rose-400);
+  --text-color-rose-600: var(--color-rose-600);
+  --text-color-sky-400: var(--color-sky-400);
+  --text-color-sky-500: var(--color-sky-500);
+  --text-color-sky-600: var(--color-sky-600);
 
   /* Dark theme surfaces */
   --color-dark-bg: #0b0f19;
@@ -53,7 +80,7 @@
 
   --color-text-primary-light: #0f172a;
   --color-text-secondary-light: #334155;
-  --color-text-muted-light: #64748b;
+  --color-text-muted-light: #526075;
 
   /* Surfaces */
   --surface-base-dark: rgba(21, 27, 45, 0.78);
@@ -70,8 +97,23 @@
   --border-hover-light: rgba(99, 102, 241, 0.4);
 }
 
+:root {
+  --line-subtle: rgba(255, 255, 255, 0.1);
+}
+
+html.light {
+  --line-subtle: #dbe2ec;
+}
+
 /* ─── Base layer ─── */
 @layer base {
+  /* Dividers without an explicit color use the theme's quiet line. */
+  *,
+  ::before,
+  ::after {
+    border-color: var(--line-subtle);
+  }
+
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
@@ -85,6 +127,26 @@
 
   html[lang='bn'] {
     font-family: 'Hind Siliguri', var(--font-sans);
+  }
+
+  /* Connected scripts: Arabic letters join and Bengali letters share a
+     headstroke, so any tracking breaks words apart. */
+  html[lang='ar'] *,
+  html[lang='bn'] * {
+    letter-spacing: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  blockquote {
+    text-wrap: pretty;
   }
 
   [dir='rtl'] .rtl-flip {
@@ -207,26 +269,7 @@ html.light .surface {
 }
 
 .surface-hover:hover {
-  transform: translateY(-4px);
   border-color: var(--color-accent-primary);
-}
-
-.card-spotlight:not([class*='sticky']):not([class*='fixed']):not([class*='absolute']) {
-  position: relative;
-}
-
-html.light .card-spotlight div[aria-hidden='true'] {
-  background: radial-gradient(
-    450px circle at var(--mouse-x, -999px) var(--mouse-y, -999px),
-    rgba(99, 102, 241, 0.05),
-    transparent 75%
-  ) !important;
-}
-
-@media (pointer: coarse) {
-  .card-spotlight div[aria-hidden='true'] {
-    display: none !important;
-  }
 }
 
 .border-default {
@@ -279,6 +322,22 @@ html.light .dropdown-item:focus-visible {
   @apply surface rounded-2xl;
 } */
 
+/* Printing never waits for scroll-triggered entrances. */
+@media print {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Pages with a mobile bottom contact bar (e.g. /recruiter) set this class
+   so floating buttons clear the bar. */
+@media (max-width: 767px) {
+  html.has-mobile-cta {
+    --floating-offset: 4.5rem;
+  }
+}
+
 .page-shell {
   width: min(100%, 80rem);
   margin-inline: auto;
@@ -309,7 +368,7 @@ html.light .dropdown-item:focus-visible {
 .section-title {
   font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.05;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.04em;
 }
 
@@ -351,31 +410,33 @@ html.light .section-copy {
   text-wrap: balance;
 }
 
-/* ─── Gradient text utility ─── */
-.gradient-text {
-  background: linear-gradient(
-    135deg,
-    var(--color-accent-primary) 0%,
-    var(--color-accent-secondary) 100%
-  );
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-html.light .gradient-text {
-  background: linear-gradient(135deg, #4338ca 0%, #0e7490 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-html.light .text-accent-secondary {
-  color: #0e7490;
-}
-
 html.light .section-kicker {
   color: #0e7490;
+}
+
+/* ─── Accent text on light surfaces ─── */
+html.light {
+  --text-color-accent-primary: #4f46e5;
+  --text-color-accent-secondary: #0e7490;
+  --text-color-accent-success: #047857;
+  --text-color-accent-warning: #92400e;
+  --text-color-accent-danger: #b91c1c;
+  --text-color-whatsapp: #0f7a3d;
+  --text-color-amber-400: #92400e;
+  --text-color-amber-500: #92400e;
+  --text-color-amber-600: #92400e;
+  --text-color-cyan-400: #0e7490;
+  --text-color-emerald-400: #047857;
+  --text-color-emerald-500: #047857;
+  --text-color-emerald-600: #047857;
+  --text-color-indigo-400: #4338ca;
+  --text-color-purple-400: #7e22ce;
+  --text-color-purple-600: #7e22ce;
+  --text-color-rose-400: #be123c;
+  --text-color-rose-600: #be123c;
+  --text-color-sky-400: #0369a1;
+  --text-color-sky-500: #0369a1;
+  --text-color-sky-600: #0369a1;
 }
 
 /* ─── Glow effects ─── */
@@ -461,21 +522,6 @@ html.light .glow-secondary {
   100% {
     background-position: -200% 0;
   }
-}
-
-/* ─── Floating animation ─── */
-@keyframes float {
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
 }
 
 .animate-fade-up {

@@ -4,10 +4,10 @@ export const experience = [
     period: '2026 · Active Development',
     role: 'Solo Full-Stack Developer',
     company: 'Report BD (BPS Report) · Mentorship & Personal Reporting Platform',
-    desc: 'Architected and engineered a multi-tenant personal reporting and institutional mentorship monorepo with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
+    desc: 'Built a multi-tenant personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
     outcomes: [
-      'Implemented optimistic revision locking with incremental revision counters and atomic review state transitions, eliminating concurrent write collisions.',
-      'Constructed deterministic calculation engine in @reportbd/shared with 148 automated tests, A4 printable reports, and full trilingual i18n (Bengali, English, Arabic RTL).',
+      'Added revision counters and atomic review updates, so two people editing the same report cannot overwrite each other.',
+      'Wrote a shared calculation package with 148 automated tests, plus printable A4 reports in Bengali, English and Arabic.',
     ],
     technologies: [
       'TypeScript',
@@ -29,12 +29,12 @@ export const experience = [
   {
     id: 'eta-digital-education-platform',
     period: '2026 · Completed',
-    role: 'Full-Stack Architect & Solo Developer',
+    role: 'Solo Full-Stack Developer',
     company: 'Exploratory Training Academy (ETA) · EdTech Monorepo Architecture',
-    desc: 'Architected and deployed an enterprise-grade multi-tenant academic platform and training operating system consolidating curriculum planning, anti-cheat assessments, GPA publishing, guardian monitoring, and an educational AI assistant into a Turborepo monorepo.',
+    desc: 'Built and deployed a multi-tenant academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.',
     outcomes: [
-      'Engineered end-to-end type safety across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
-      'Built server-authoritative assessment integrity, bilingual English/Arabic (RTL) localization, and an educational RAG assistant ("Ask ETA").',
+      'Shared types across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
+      'Ran exam timing and scoring on the server, added English and Arabic (RTL) interfaces, and built a RAG study assistant ("Ask ETA").',
     ],
     technologies: [
       'TypeScript',
@@ -56,13 +56,13 @@ export const experience = [
   },
   {
     id: 'life-os',
-    period: '2026 · Production System',
+    period: '2026 · Completed',
     role: 'Full Stack MERN Developer',
     company: 'Life OS · Personal Productivity System',
-    desc: 'Designed and deployed a production-ready personal operating system integrating 10 tracking modules, automated health & finance analytics, and secure JWT authentication.',
+    desc: 'Built and deployed a personal dashboard with 10 tracking modules, health and finance charts, and JWT login.',
     outcomes: [
-      'Built high-performance MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.',
-      'Implemented enterprise-grade security practices including bcrypt password hashing, Helmet headers, rate limiting, and 1-click JSON data ownership export.',
+      'Wrote MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.',
+      'Added bcrypt password hashing, Helmet headers, rate limiting and a one-click JSON export.',
     ],
     technologies: [
       'React',
@@ -96,6 +96,35 @@ export const experience = [
       'Workflow Coordination',
       'Peer Mentoring',
     ],
+    // Headline numbers for the recruiter dossier; labels are i18n keys.
+    metrics: [
+      { value: 8000, suffix: '+', labelKey: 'recruiter.mentorMembers' },
+      { value: 350, prefix: '~', labelKey: 'recruiter.mentorGuided' },
+      { value: 51, labelKey: 'recruiter.mentorSelected' },
+      { value: 15, labelKey: 'recruiter.mentorVisas' },
+    ],
+    i18n: {
+      ar: {
+        role: 'مشرف مجتمع ومرشد أقران',
+        company: 'مجتمع المنح السعودية للطلاب البنغاليين · شبكة أقران غير ربحية',
+        period: '2025 – الآن · قيادة تطوعية',
+        desc: 'أشارك في إدارة مجتمع طلابي يضم أكثر من 8,000 عضو، يقدّم توجيهًا تطوعيًا منظّمًا للمتقدّمين البنغاليين المحتملين في إجراءات القبول بالجامعات السعودية والمنح الدراسية.',
+        outcomes: [
+          'أرشدتُ مباشرةً نحو 350 متقدّمًا خلال دورة القبول 2026 في معايير المستندات والمتطلبات المؤسسية وخطوات التقديم عبر البوابات.',
+          'سهّلتُ عمليات دعم الأقران في المجتمع، حيث حصل 51 متقدّمًا على القبول المبدئي، وحصل 15 على القبول الجامعي النهائي مع إصدار التأشيرة.',
+        ],
+      },
+      bn: {
+        role: 'কমিউনিটি অ্যাডমিনিস্ট্রেটর ও পিয়ার মেন্টর',
+        company: 'বাংলাদেশি সৌদি স্কলারশিপ কমিউনিটি · অলাভজনক পিয়ার নেটওয়ার্ক',
+        period: '২০২৫ – বর্তমান · স্বেচ্ছাসেবী নেতৃত্ব',
+        desc: '৮,০০০+ সদস্যের একটি শিক্ষার্থী কমিউনিটির সহ-পরিচালনা করি, যা সৌদি বিশ্ববিদ্যালয়ে ভর্তি ও স্কলারশিপ প্রক্রিয়ায় সম্ভাব্য বাংলাদেশি আবেদনকারীদের স্বেচ্ছাসেবী, কাঠামোবদ্ধ দিকনির্দেশনা দেয়।',
+        outcomes: [
+          '২০২৬ ভর্তি মৌসুমে প্রায় ৩৫০ জন আবেদনকারীকে ডকুমেন্টেশন মান, প্রাতিষ্ঠানিক শর্ত ও পোর্টালে আবেদন জমার প্রক্রিয়ায় সরাসরি নির্দেশনা দিয়েছি।',
+          'কমিউনিটিজুড়ে পিয়ার-সাপোর্ট কার্যক্রমে সহায়তা করেছি, যেখানে মোট ৫১ জন আবেদনকারী প্রাথমিক নির্বাচন পেয়েছেন এবং ১৫ জন ভিসাসহ চূড়ান্ত ভর্তি নিশ্চিত করেছেন।',
+        ],
+      },
+    },
     category: 'Leadership & Community Mentorship',
     projectSlug: null,
     liveUrl: null,
@@ -120,6 +149,28 @@ export const experience = [
       'Stripe API',
       'Tailwind CSS',
     ],
+    i18n: {
+      ar: {
+        role: 'مطوّر MERN متكامل',
+        company: 'Digital Life Lessons · منصة محتوى واشتراكات',
+        period: '2026 · بناء خلال أسبوعين',
+        desc: 'بنيتُ ونشرتُ منصة مجتمعية تفاعلية لمشاركة دروس الحياة العملية، مع إشراف إداري قائم على الأدوار، ودفع عبر Stripe، ومصادقة Firebase.',
+        outcomes: [
+          'دمجتُ جلسات الدفع وخطافات الويب (webhooks) في Stripe لفتح المحتوى التعليمي المميز بأمان.',
+          'نفّذتُ مصادقة Firebase على العميل والخادم، وصمّمتُ نماذج MongoDB منظّمة لتفاعل المجتمع.',
+        ],
+      },
+      bn: {
+        role: 'ফুল-স্ট্যাক MERN ডেভেলপার',
+        company: 'Digital Life Lessons · কনটেন্ট ও মনিটাইজেশন প্ল্যাটফর্ম',
+        period: '২০২৬ · ২ সপ্তাহে নির্মিত',
+        desc: 'বাস্তব জীবনের শিক্ষা শেয়ার করার একটি ইন্টারঅ্যাকটিভ কমিউনিটি প্ল্যাটফর্ম তৈরি ও ডেপ্লয় করেছি, যাতে আছে রোল-ভিত্তিক অ্যাডমিন মডারেশন, Stripe পেমেন্ট চেকআউট এবং Firebase অথেন্টিকেশন।',
+        outcomes: [
+          'প্রিমিয়াম শিক্ষামূলক কনটেন্ট নিরাপদে আনলক করতে Stripe চেকআউট সেশন ও ওয়েবহুক যুক্ত করেছি।',
+          'Firebase ক্লায়েন্ট/সার্ভার অথেন্টিকেশন এবং কমিউনিটি এনগেজমেন্টের জন্য কাঠামোবদ্ধ MongoDB মডেল তৈরি করেছি।',
+        ],
+      },
+    },
     category: 'MERN Stack',
     projectSlug: 'digital-life-lessons',
     liveUrl: 'https://digital-life-lessons-client.vercel.app/',
@@ -136,6 +187,28 @@ export const experience = [
       'Hardened cloud deployment with CORS whitelisting, rate limiting, and MongoDB Atlas database security.',
     ],
     technologies: ['MongoDB Atlas', 'Express.js', 'React', 'Node.js', 'Firebase Admin SDK', 'Vite'],
+    i18n: {
+      ar: {
+        role: 'مطوّر متكامل (Full Stack)',
+        company: 'Import Export Hub · عمل ذاتي على منتج',
+        period: '2026 · بناء خلال أسبوعين',
+        desc: 'سلّمتُ سوقًا منشورًا لسير عمل الاستيراد والتصدير، محوّلًا عملية تجارية متعددة الأطراف إلى منتج متكامل وآمن.',
+        outcomes: [
+          'بنيتُ واجهات Express REST بمعمارية MVC مع وسيط مصادقة JWT عبر Firebase.',
+          'عزّزتُ أمان النشر السحابي عبر قائمة CORS المسموح بها، وتحديد معدل الطلبات، وأمان قاعدة بيانات MongoDB Atlas.',
+        ],
+      },
+      bn: {
+        role: 'ফুল-স্ট্যাক ডেভেলপার',
+        company: 'Import Export Hub · স্ব-উদ্যোগী প্রোডাক্ট কাজ',
+        period: '২০২৬ · ২ সপ্তাহে নির্মিত',
+        desc: 'একটি ডেপ্লয় করা ইমপোর্ট/এক্সপোর্ট ওয়ার্কফ্লো মার্কেটপ্লেস তৈরি করেছি, যেখানে বহু-পক্ষের একটি ব্যবসায়িক প্রক্রিয়াকে নিরাপদ ফুল-স্ট্যাক প্রোডাক্টে রূপ দিয়েছি।',
+        outcomes: [
+          'MVC আর্কিটেকচার ও Firebase JWT অথেন্টিকেশন মিডলওয়্যারসহ Express REST API তৈরি করেছি।',
+          'CORS হোয়াইটলিস্টিং, রেট লিমিটিং ও MongoDB Atlas ডেটাবেস সিকিউরিটির মাধ্যমে ক্লাউড ডেপ্লয়মেন্ট সুরক্ষিত করেছি।',
+        ],
+      },
+    },
     category: 'MERN Stack',
     projectSlug: 'export-import-project',
     liveUrl: 'https://import-export-hub-client.vercel.app/',
@@ -146,10 +219,10 @@ export const experience = [
     period: '2026 · 2-week build',
     role: 'Frontend & API Integration Engineer',
     company: 'MovieExplorer · Media Discovery Engine',
-    desc: 'Developed a feature-rich entertainment discovery catalog with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.',
+    desc: 'Built a movie and TV catalogue with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.',
     outcomes: [
-      'Architected dedicated Context API state store separating data ingestion from presentation components.',
-      'Engineered responsive glassmorphism UI with debounced query optimization reducing unnecessary API calls.',
+      'Kept data fetching separate from the UI with a Context API store.',
+      'Built a responsive UI and debounced search to cut unnecessary API calls.',
     ],
     technologies: [
       'React 19',
@@ -169,7 +242,7 @@ export const experience = [
     period: '2026 · 2-week build',
     role: 'Full Stack Developer',
     company: 'GameHub · Online Game Library',
-    desc: 'Built a vibrant game discovery SPA with authenticated user sessions, real-time Firestore database integration, and fluid Framer Motion micro-interactions.',
+    desc: 'Built a game library app with login, a Firestore database and Framer Motion animations.',
     outcomes: [
       'Integrated Firebase OAuth multi-provider authentication with protected routes for user collections.',
       'Achieved WCAG 2.1 Level A compliance with responsive glassmorphism and high-contrast dark theme.',
@@ -185,10 +258,10 @@ export const experience = [
     period: '2026 · 3-week build',
     role: 'Frontend Engineer',
     company: 'Personal App Store · Discovery Platform',
-    desc: 'Created an app ecosystem interface featuring multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.',
+    desc: 'Built an app store interface with multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.',
     outcomes: [
       'Implemented Google, GitHub, and email authentication via Firebase Auth and React Context.',
-      'Engineered zero-backend persistent installation tracking using browser localStorage state synchronizers.',
+      'Saved installed apps in localStorage, with no backend.',
     ],
     technologies: [
       'React 19',

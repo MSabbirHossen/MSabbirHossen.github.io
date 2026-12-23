@@ -24,19 +24,16 @@ const Button = forwardRef(function Button(
   ref
 ) {
   const baseStyle =
-    'inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-all duration-300 cursor-pointer select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg disabled:opacity-50 disabled:cursor-not-allowed';
+    'inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-colors duration-200 cursor-pointer select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg disabled:opacity-50 disabled:cursor-not-allowed';
 
   const variants = {
-    primary:
-      'bg-accent-primary text-white shadow-lg shadow-accent-primary/20 hover:-translate-y-0.5 hover:bg-accent-primary-dark hover:shadow-accent-primary/30 active:translate-y-0 active:bg-accent-primary-dark',
-    secondary:
-      'bg-accent-secondary text-white shadow-lg shadow-accent-secondary/20 hover:-translate-y-0.5 hover:bg-accent-secondary-dark hover:shadow-accent-secondary/30 active:translate-y-0 active:bg-accent-secondary-dark',
+    primary: 'bg-accent-primary-dark text-white hover:bg-indigo-700 active:bg-indigo-800',
+    secondary: 'bg-accent-secondary-ink text-white hover:bg-cyan-800 active:bg-cyan-900',
     outline:
       'border border-default bg-transparent text-secondary hover:border-accent-primary/50 hover:bg-accent-primary/5 hover:text-accent-primary active:bg-accent-primary/10',
     ghost:
       'bg-transparent text-secondary hover:bg-accent-primary/5 hover:text-accent-primary active:bg-accent-primary/10',
-    danger:
-      'bg-accent-danger hover:bg-red-600 active:bg-red-700 text-white shadow-lg shadow-red-500/20',
+    danger: 'bg-red-700 hover:bg-red-800 active:bg-red-900 text-white',
   };
 
   const sizes = {

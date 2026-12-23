@@ -31,7 +31,7 @@ export default function AIButton({ onClick, isOpen }) {
       aria-expanded={isOpen}
       aria-controls="ai-assistant-dialog"
       aria-keyshortcuts="Control+K Meta+K"
-      className={`fixed bottom-5 right-4 rtl:right-auto rtl:left-4 z-40 inline-flex items-center gap-3 rounded-full border border-default surface px-4 py-3 text-sm font-semibold text-primary shadow-2xl shadow-black/20 backdrop-blur-xl transition-colors hover:bg-accent-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg sm:bottom-6 sm:right-6 sm:rtl:left-6 cursor-pointer ${
+      className={`fixed bottom-[calc(1.25rem+var(--floating-offset,0px))] right-4 rtl:right-auto rtl:left-4 z-40 inline-flex items-center gap-3 rounded-full border border-default surface px-4 py-3 text-sm font-semibold text-primary shadow-2xl shadow-black/20 backdrop-blur-xl transition-colors hover:bg-accent-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg sm:bottom-[calc(1.5rem+var(--floating-offset,0px))] sm:right-6 sm:rtl:left-6 cursor-pointer ${
         showAttention && !shouldReduceMotion ? 'animate-[pulse_1.5s_ease-in-out_1]' : ''
       }`}
       initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}

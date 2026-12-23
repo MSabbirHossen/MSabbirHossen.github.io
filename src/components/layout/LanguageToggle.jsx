@@ -86,7 +86,7 @@ export default function LanguageToggle() {
                 >
                   <span className="flex flex-col text-start">
                     <span className="font-semibold text-sm">{lang.nativeName}</span>
-                    <span className="text-[10px] text-muted">{lang.name}</span>
+                    <span className="text-xs text-muted">{lang.name}</span>
                   </span>
 
                   {isSelected && <HiCheck className="h-4 w-4 shrink-0 text-accent-primary" />}

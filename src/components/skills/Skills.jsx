@@ -34,17 +34,16 @@ export default function Skills({ limit }) {
   return (
     <SectionWrapper
       id="skills"
-      eyebrow={t('skills.eyebrow', {}, 'Core Competencies')}
-      title={t('skills.title', {}, 'Technical Stack & Architecture')}
+      title={t('skills.title', {}, 'Skills')}
       description={t(
         'skills.description',
         {},
-        'An evidence-based directory of full-stack technologies with verified real-world project applications.'
+        'The tools I use, and the projects where I used them.'
       )}
       className="mx-auto max-w-5xl px-4 sm:px-6"
     >
       {/* Recruiter Instruction & Filter Bar */}
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-default/60 bg-surface/60 px-4 py-3 backdrop-blur-sm sm:px-5">
+      <div className="mb-6 flex min-h-8 flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 text-xs text-secondary sm:text-sm">
           <FaLaptopCode className="h-4 w-4 shrink-0 text-accent-primary" aria-hidden="true" />
           <span>
@@ -58,11 +57,7 @@ export default function Skills({ limit }) {
               </span>
             ) : (
               <span>
-                {t(
-                  'skills.filterPrompt',
-                  {},
-                  'Click any technology chip to inspect verified project implementation evidence.'
-                )}
+                {t('skills.filterPrompt', {}, 'Pick a skill to see the projects that use it.')}
               </span>
             )}
           </span>
@@ -87,7 +82,7 @@ export default function Skills({ limit }) {
           <SkillCategoryCard
             key={category.category}
             category={category}
-            index={idx}
+
             isFullWidth={idx === displayedSkills.length - 1 && displayedSkills.length % 2 !== 0}
             selectedSkill={selectedSkill}
             onSelectSkill={handleSelectSkill}

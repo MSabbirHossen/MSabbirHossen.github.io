@@ -10,7 +10,7 @@ const ProjectPreview = ({ title, screenshots }) => {
     : `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`;
 
   return (
-    <Card spotlight className="space-y-4 border-default p-5">
+    <Card className="space-y-4 border-default p-5">
       <Typography
         variant="subtitle"
         className="text-sm font-bold uppercase tracking-wider text-muted"

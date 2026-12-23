@@ -19,7 +19,7 @@ export default function FocusCard({ item, index }) {
 
   return (
     <Reveal y={18} duration={0.45} delay={index * 0.08} amount={0.2}>
-      <Card className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-8 transition-all duration-300 hover:border-accent-primary/40">
+      <Card className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-8">
         <div>
           <div className="mb-4 flex items-start justify-between gap-4">
             <div className="flex items-center gap-3.5">
@@ -29,7 +29,7 @@ export default function FocusCard({ item, index }) {
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-400">
-                    <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     {isOngoing ? 'Active Focus' : 'Target Area'}
                   </span>
                   <Badge variant="secondary">{item.period}</Badge>
@@ -50,7 +50,7 @@ export default function FocusCard({ item, index }) {
               {item.organization}
             </Typography>
 
-            <Typography variant="body" className="text-sm leading-relaxed text-muted text-justify">
+            <Typography variant="body" className="text-sm leading-relaxed text-muted">
               {item.description}
             </Typography>
           </div>

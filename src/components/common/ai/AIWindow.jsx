@@ -147,14 +147,14 @@ export default function AIWindow({
                     <Typography id="ai-chat-title" variant="subtitle" className="text-primary">
                       {t('ai.guideTitle', {}, 'Portfolio Guide')}
                     </Typography>
-                    <p className="mt-0.5 text-[11px] font-medium text-emerald-500">
+                    <p className="mt-0.5 text-xs font-medium text-emerald-500">
                       {t('ai.onlineStatus', {}, 'Online guide')}
                     </p>
                     <Typography id="ai-chat-description" variant="caption" className="text-muted">
                       {t(
                         'ai.guideSubtitle',
                         {},
-                        'Your guided recruiter view of projects, skills, and contact options.'
+                        'Prepared answers about projects, skills and contact.'
                       )}
                     </Typography>
                   </div>
@@ -164,7 +164,7 @@ export default function AIWindow({
                     type="button"
                     onClick={onNewChat}
                     className="rounded-full p-2 text-muted transition-colors hover:bg-accent-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary/40 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
-                    aria-label={t('ai.newChat', {}, 'Start a new chat')}
+                    aria-label={t('ai.newChat', {}, 'New chat')}
                     title={t('ai.newChat', {}, 'New chat')}
                   >
                     <FaPlus className="h-3.5 w-3.5" aria-hidden="true" />

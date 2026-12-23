@@ -89,7 +89,7 @@ export default function ProjectDetails() {
         <div className="grid gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-8">
           <article className="min-w-0 space-y-6" aria-label={`${project.title} project details`}>
             <Reveal>
-              <Card spotlight hover className="space-y-4 border-default p-5 sm:p-6">
+              <Card className="space-y-4 border-default p-5 sm:p-6">
                 <div className="flex items-center justify-between border-b border-default/50 pb-3">
                   <div className="flex items-center gap-2.5">
                     <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-accent-primary/10 text-accent-primary">
@@ -192,11 +192,7 @@ export default function ProjectDetails() {
                   className="group block rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary"
                   aria-label={`View previous project: ${prevProject.title}`}
                 >
-                  <Card
-                    spotlight
-                    hover
-                    className="flex h-full flex-col justify-between border-default p-5 transition-all duration-300 group-hover:border-accent-primary/40"
-                  >
+                  <Card className="flex h-full flex-col justify-between border-default p-5 transition-all duration-300 group-hover:border-accent-primary/40">
                     <div className="flex items-center gap-2 text-xs font-semibold text-muted group-hover:text-accent-primary transition-colors">
                       <FaArrowLeft
                         className={`h-3 w-3 transition-transform duration-200 ${
@@ -227,8 +223,6 @@ export default function ProjectDetails() {
                   aria-label={`View next project: ${nextProject.title}`}
                 >
                   <Card
-                    spotlight
-                    hover
                     className={`flex h-full flex-col justify-between border-default p-5 transition-all duration-300 group-hover:border-accent-primary/40 ${
                       isRTL ? 'text-left sm:items-start' : 'text-right sm:items-end'
                     }`}
@@ -265,10 +259,7 @@ export default function ProjectDetails() {
 
         {/* Recruiter Conversion CTA */}
         <Reveal delay={0.1}>
-          <Card
-            spotlight
-            className="mt-8 border-accent-primary/30 bg-gradient-to-br from-surface via-surface to-accent-primary/5 p-6 sm:p-8"
-          >
+          <Card className="mt-8 border-accent-primary/30 bg-gradient-to-br from-surface via-surface to-accent-primary/5 p-6 sm:p-8">
             <div className="flex flex-col items-center justify-between gap-6 md:flex-row text-center md:text-left rtl:md:text-right">
               <div className="space-y-2">
                 <Badge variant="primary" className="text-xs">
@@ -283,14 +274,7 @@ export default function ProjectDetails() {
               </div>
 
               <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
-                <Button
-                  as={Link}
-                  to="/contact"
-                  variant="primary"
-                  size="md"
-                  icon={FaComments}
-                  className="shadow-md shadow-accent-primary/20"
-                >
+                <Button as={Link} to="/contact" variant="primary" size="md" icon={FaComments}>
                   {t('projectDetails.discussBtn')}
                 </Button>
                 <Button as={Link} to="/recruiter" variant="outline" size="md" icon={FaBriefcase}>

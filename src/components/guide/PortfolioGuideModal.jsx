@@ -241,7 +241,7 @@ export default function PortfolioGuideModal() {
               </span>
               <div>
                 <div className="flex items-center gap-2">
-                  <Badge variant="primary" className="text-[10px] font-semibold">
+                  <Badge variant="primary" className="text-xs font-semibold">
                     {step.badge}
                   </Badge>
                   <span className="text-xs font-semibold text-muted">
@@ -283,7 +283,7 @@ export default function PortfolioGuideModal() {
                   <Typography
                     id="guide-dialog-title"
                     variant="h2"
-                    className="text-lg sm:text-2xl font-black text-primary tracking-tight"
+                    className="text-lg sm:text-2xl font-extrabold text-primary tracking-tight"
                   >
                     {step.title}
                   </Typography>
@@ -301,7 +301,7 @@ export default function PortfolioGuideModal() {
                 {/* Step 0: Welcome Screen Intent Shortcuts */}
                 {step.intentShortcuts && (
                   <div className="pt-1">
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-muted mb-2">
+                    <p className="text-xs font-bold uppercase tracking-wider text-muted mb-2">
                       Choose Your Focus Track:
                     </p>
                     <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
@@ -318,7 +318,7 @@ export default function PortfolioGuideModal() {
                               <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-accent-primary/10 text-accent-primary group-hover:bg-accent-primary group-hover:text-white transition-colors">
                                 <ShortcutIcon className="h-4 w-4" />
                               </span>
-                              <span className="rounded-full bg-surface-hover px-2 py-0.5 text-[10px] font-semibold text-muted">
+                              <span className="rounded-full bg-surface-hover px-2 py-0.5 text-xs font-semibold text-muted">
                                 {shortcut.badge}
                               </span>
                             </div>
@@ -346,7 +346,7 @@ export default function PortfolioGuideModal() {
                           </code>
                         </div>
                         <p className="text-xs font-bold text-primary">{h.label}</p>
-                        <p className="text-[11px] text-muted leading-relaxed">{h.desc}</p>
+                        <p className="text-xs text-muted leading-relaxed">{h.desc}</p>
                       </div>
                     ))}
                   </div>
@@ -365,7 +365,7 @@ export default function PortfolioGuideModal() {
                             <span className="text-xs sm:text-sm font-bold text-primary">
                               {proj.title}
                             </span>
-                            <Badge variant="primary" className="text-[10px]">
+                            <Badge variant="primary" className="text-xs">
                               {proj.category}
                             </Badge>
                           </div>
@@ -374,7 +374,7 @@ export default function PortfolioGuideModal() {
                             {proj.technologies.map((t) => (
                               <span
                                 key={t}
-                                className="rounded px-1.5 py-0.2 text-[10px] font-medium bg-surface-hover text-muted"
+                                className="rounded px-1.5 py-0.2 text-xs font-medium bg-surface-hover text-muted"
                               >
                                 {t}
                               </span>
@@ -405,7 +405,7 @@ export default function PortfolioGuideModal() {
                       >
                         <div className="flex items-center justify-between">
                           <span className="text-xs font-bold text-primary">{cat.category}</span>
-                          <span className="text-[10px] font-semibold text-muted bg-surface-hover px-2 py-0.5 rounded-full">
+                          <span className="text-xs font-semibold text-muted bg-surface-hover px-2 py-0.5 rounded-full">
                             {cat.count} Technologies
                           </span>
                         </div>
@@ -413,7 +413,7 @@ export default function PortfolioGuideModal() {
                           {cat.items.map((item) => (
                             <span
                               key={item}
-                              className="rounded-md border border-default/70 bg-surface/80 px-2 py-0.5 text-[11px] font-medium text-secondary"
+                              className="rounded-md border border-default/70 bg-surface/80 px-2 py-0.5 text-xs font-medium text-secondary"
                             >
                               {item}
                             </span>
@@ -437,7 +437,7 @@ export default function PortfolioGuideModal() {
                             {h.title}
                           </span>
                           {h.status && (
-                            <Badge variant="neutral" className="text-[10px]">
+                            <Badge variant="neutral" className="text-xs">
                               {h.status}
                             </Badge>
                           )}
@@ -517,7 +517,7 @@ export default function PortfolioGuideModal() {
                 <button
                   type="button"
                   onClick={restartGuide}
-                  className="ml-2 inline-flex items-center gap-1 text-[11px] font-semibold text-muted hover:text-accent-primary transition-colors"
+                  className="ml-2 inline-flex items-center gap-1 text-xs font-semibold text-muted hover:text-accent-primary transition-colors"
                   title={t('guide.restart')}
                 >
                   <FaRedo className="h-2.5 w-2.5" />
@@ -546,7 +546,7 @@ export default function PortfolioGuideModal() {
                   size="sm"
                   icon={FaCheck}
                   onClick={finishGuide}
-                  className="text-xs px-4 shadow-md shadow-accent-primary/25"
+                  className="text-xs px-4"
                 >
                   {t('guide.finishTour')}
                 </Button>
@@ -557,9 +557,7 @@ export default function PortfolioGuideModal() {
                   icon={FaArrowRight}
                   iconPosition="right"
                   onClick={nextStep}
-                  className={`text-xs px-4 shadow-md shadow-accent-primary/25 ${
-                    isRTL ? '[&>svg]:rotate-180' : ''
-                  }`}
+                  className={`text-xs px-4 ${isRTL ? '[&>svg]:rotate-180' : ''}`}
                 >
                   {isFirstStep ? t('guide.startTour') : t('guide.nextStep')}
                 </Button>

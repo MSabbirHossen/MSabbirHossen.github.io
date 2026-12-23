@@ -33,7 +33,7 @@ export default function FooterMore() {
   };
 
   return (
-    <nav aria-label={t('footer.pagesCol', {}, 'Footer additional pages')}>
+    <nav aria-label={t('footer.pagesCol', {}, 'Pages')}>
       <Typography
         variant="subtitle"
         className="mb-4 text-xs font-bold uppercase tracking-wider text-primary"

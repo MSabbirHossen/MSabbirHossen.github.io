@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from '../../i18n';
 import ProjectMeta from '../projects/ProjectMeta';
 import Typography from '../common/Typography';
-import Badge from '../common/Badge';
+import ProjectStatusBadge from '../projects/ProjectStatusBadge';
+import TagList from '../common/TagList';
 import Button from '../common/Button';
 import Card from '../common/Card';
 import Reveal from '../animations/Reveal';
@@ -24,7 +25,7 @@ const ProjectHero = ({ project }) => {
       <Reveal>
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
           <nav
-            aria-label={t('navigation.home', {}, 'Breadcrumb')}
+            aria-label={t('navigation.home', {}, 'Home')}
             className="flex items-center gap-2 text-xs text-muted"
           >
             <Link to="/" className="hover:text-accent-primary transition-colors">
@@ -55,15 +56,11 @@ const ProjectHero = ({ project }) => {
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:items-center">
         <div className="min-w-0 space-y-5">
           <Reveal delay={0.05}>
-            <div className="flex flex-wrap items-center gap-2">
-              <Badge variant="primary" className="px-3 py-1 text-xs font-semibold">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="text-sm font-semibold text-accent-secondary">
                 {project.category}
-              </Badge>
-              {project.status && (
-                <span className="inline-flex items-center rounded-full border border-default bg-surface/80 px-2.5 py-0.5 text-xs text-muted">
-                  {project.status}
-                </span>
-              )}
+              </span>
+              <ProjectStatusBadge status={project.status} />
             </div>
           </Reveal>
 
@@ -82,21 +79,7 @@ const ProjectHero = ({ project }) => {
 
           {heroTech.length > 0 && (
             <Reveal delay={0.25}>
-              <div className="flex flex-wrap items-center gap-2 pt-1">
-                {heroTech.map((tech) => {
-                  const TechIcon = tech.icon;
-                  return (
-                    <Badge
-                      key={tech.name}
-                      variant="neutral"
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium"
-                    >
-                      {TechIcon && <TechIcon className="h-3 w-3 text-accent-primary" />}
-                      <span>{tech.name}</span>
-                    </Badge>
-                  );
-                })}
-              </div>
+              <TagList items={heroTech} />
             </Reveal>
           )}
 
@@ -110,7 +93,7 @@ const ProjectHero = ({ project }) => {
                     size="md"
                     icon={FaExternalLinkAlt}
                     iconPosition="right"
-                    className="w-full sm:w-auto shadow-md shadow-accent-primary/25"
+                    className="w-full sm:w-auto"
                   >
                     {t('projectDetails.liveApplication')}
                   </Button>
@@ -133,11 +116,7 @@ const ProjectHero = ({ project }) => {
 
         {imageSrc && (
           <Reveal delay={0.2}>
-            <Card
-              spotlight
-              hover
-              className="group overflow-hidden p-0 border-default shadow-xl shadow-black/10"
-            >
+            <Card className="group overflow-hidden p-0 border-default shadow-xl shadow-black/10">
               <img
                 src={imageSrc}
                 alt={`${project.title} banner preview`}
@@ -145,7 +124,7 @@ const ProjectHero = ({ project }) => {
                 fetchPriority="high"
                 decoding="async"
                 sizes="(min-width: 1024px) 40vw, 100vw"
-                className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                className="aspect-[16/10] w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.02]"
               />
             </Card>
           </Reveal>

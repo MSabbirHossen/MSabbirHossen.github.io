@@ -1,4 +1,3 @@
-import { motion, useReducedMotion } from 'framer-motion';
 import Typography from './Typography';
 
 export default function SectionWrapper({
@@ -12,17 +11,8 @@ export default function SectionWrapper({
   innerClassName = '',
   headerClassName = '',
 }) {
-  const shouldReduceMotion = useReducedMotion();
-
   return (
-    <motion.section
-      id={id}
-      className={`section-shell ${className}`}
-      initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: shouldReduceMotion ? 0 : 0.6, ease: 'easeOut' }}
-    >
+    <section id={id} className={`section-shell ${className}`}>
       {(eyebrow || title || description || tagline) && (
         <div className={`section-heading mb-12 ${headerClassName}`}>
           {eyebrow && (
@@ -49,6 +39,6 @@ export default function SectionWrapper({
       )}
 
       <div className={innerClassName}>{children}</div>
-    </motion.section>
+    </section>
   );
 }

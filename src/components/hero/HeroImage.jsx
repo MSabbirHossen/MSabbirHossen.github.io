@@ -24,10 +24,7 @@ const HeroImage = () => {
         animate={shouldReduceMotion ? undefined : floatingAnimation.animate}
         transition={shouldReduceMotion ? undefined : floatingAnimation.transition}
       >
-        <Card
-          spotlight
-          className="relative overflow-hidden border-default p-5 transition-all duration-300 hover:border-accent-primary/40 sm:p-6 shadow-xl shadow-black/10"
-        >
+        <Card className="relative overflow-hidden border-default p-5 transition-all duration-300 hover:border-accent-primary/40 sm:p-6 shadow-xl shadow-black/10">
           <div className="overflow-hidden rounded-xl border border-default surface">
             <picture>
               <source srcSet={heroWebp} type="image/webp" />

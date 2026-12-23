@@ -23,6 +23,36 @@ export const reportbdProject = {
   category: 'Full-Stack Monorepo & Mentorship Platform',
   overview:
     'A multi-tenant, mobile-first personal reporting and mentorship platform built as an npm workspace monorepo with TypeScript, Node.js/Express, MongoDB Atlas, React 19, and Firebase Authentication. Engineered for structured self-discipline and institutional mentorship, Report BD enables students to record daily spiritual, academic, and personal metrics, define monthly plans with dedicated A4 printable layouts, and submit immutable monthly outcome snapshots. The platform features strict role-based access control (RBAC), atomic supervisor review concurrency with optimistic revision locking, two-way threaded advice conversations, idempotent notification dispatching, an administrative audit log explorer with recursive metadata sanitization, dynamic user typography scaling, and complete trilingual internationalization (Bengali, English, Arabic RTL).',
+  // One-sentence summary for the recruiter dossier (condensed from overview).
+  summary:
+    'A multi-tenant, mobile-first reporting and mentorship platform built as a TypeScript monorepo, with supervisor review workflows and full trilingual i18n (Bengali, English, Arabic RTL).',
+  recruiterHighlights: [
+    'Atomic supervisor review concurrency with optimistic revision locking',
+    'Native Node.js test harness with 148 automated unit and integration tests',
+  ],
+  // Arabic and Bengali copies of the fields the recruiter dossier shows.
+  i18n: {
+    ar: {
+      category: 'منصة متابعة وإرشاد متكاملة (Monorepo)',
+      status: 'قيد التطوير',
+      summary:
+        'منصة تقارير وإرشاد متعددة المستأجرين مصمَّمة للجوال أولًا، مبنية كمستودع TypeScript موحّد (monorepo)، مع مسارات مراجعة للمشرفين ودعم كامل لثلاث لغات (البنغالية والإنجليزية والعربية من اليمين إلى اليسار).',
+      recruiterHighlights: [
+        'تزامن ذرّي لمراجعات المشرفين مع قفل تفاؤلي للمراجعات (optimistic locking)',
+        'بيئة اختبار أصلية في Node.js تضم 148 اختبار وحدة وتكامل آليًا',
+      ],
+    },
+    bn: {
+      category: 'ফুল-স্ট্যাক মনোরেপো ও মেন্টরশিপ প্ল্যাটফর্ম',
+      status: 'চলমান',
+      summary:
+        'TypeScript মনোরেপো হিসেবে তৈরি একটি মাল্টি-টেন্যান্ট, মোবাইল-ফার্স্ট রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম, যাতে আছে সুপারভাইজার রিভিউ ওয়ার্কফ্লো এবং পূর্ণ তিন-ভাষার i18n (বাংলা, ইংরেজি, আরবি RTL)।',
+      recruiterHighlights: [
+        'অপটিমিস্টিক রিভিশন লকিংসহ অ্যাটমিক সুপারভাইজার রিভিউ কনকারেন্সি',
+        '১৪৮টি স্বয়ংক্রিয় ইউনিট ও ইন্টিগ্রেশন টেস্টসহ নেটিভ Node.js টেস্ট হারনেস',
+      ],
+    },
+  },
   technologies: [
     {
       name: 'TypeScript',
@@ -181,7 +211,8 @@ export const reportbdProject = {
   ],
   githubUrl: 'https://github.com/MSabbirHossen/personalreport',
   liveUrl: 'https://personalreport-iota.vercel.app/',
-  screenshots: ['/screenshots/reportbd-daily-flow.png'],
+  screenshots: ['/screenshots/reportbd-daily-report.png'],
+  previewImage: 'screenshots/previews/reportbd-daily-report',
   deployment: 'Vercel (Frontend SPA) + Node.js / Docker (Backend API) + MongoDB Atlas',
   performanceMetrics: {
     lighthousePerformance:

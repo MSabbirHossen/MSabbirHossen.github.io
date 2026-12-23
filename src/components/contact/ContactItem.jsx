@@ -49,7 +49,7 @@ export default function ContactItem({
           </Typography>
           {badge && (
             <span
-              className={`text-[10px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass || 'bg-accent-primary/10 text-accent-primary border-accent-primary/20'}`}
+              className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${badgeClass || 'bg-accent-primary/10 text-accent-primary border-accent-primary/20'}`}
             >
               {badge}
             </span>
@@ -67,7 +67,7 @@ export default function ContactItem({
           )}
         </div>
 
-        {subHandle && <p className="text-[11px] text-muted">{subHandle}</p>}
+        {subHandle && <p className="text-xs text-muted">{subHandle}</p>}
 
         <div className="mt-0.5">
           {href ? (

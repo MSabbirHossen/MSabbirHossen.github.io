@@ -19,7 +19,34 @@ export const lifeOsProject = {
   title: 'Life OS',
   category: 'Full-Stack Personal Productivity System',
   overview:
-    'Life OS is a production-ready, single-user personal operating system that combines journaling, finance, habits, fitness, goals, Islamic tracking, study management, and reporting into one unified dashboard.',
+    'Life OS is a single-user dashboard for journaling, finance, habits, fitness, goals, Islamic tracking, study and reports.',
+  recruiterHighlights: [
+    'MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs',
+    'One-click JSON export for complete user data ownership and backup',
+  ],
+  // Arabic and Bengali copies of the fields the recruiter dossier shows.
+  i18n: {
+    ar: {
+      category: 'نظام إنتاجية شخصي متكامل',
+      status: 'مكتمل',
+      overview:
+        'Life OS لوحة شخصية لمستخدم واحد، تجمع اليوميات والمالية والعادات واللياقة والأهداف والمتابعة الإسلامية وإدارة الدراسة والتقارير في مكان واحد.',
+      recruiterHighlights: [
+        'خطوط تجميع MongoDB لخرائط العادات الحرارية وتصنيف المصروفات وسجلات الدراسة',
+        'تصدير JSON بنقرة واحدة لملكية كاملة للبيانات ونسخها احتياطيًا',
+      ],
+    },
+    bn: {
+      category: 'ফুল-স্ট্যাক পার্সোনাল প্রোডাক্টিভিটি সিস্টেম',
+      status: 'সম্পন্ন',
+      overview:
+        'Life OS একক-ব্যবহারকারীর একটি পার্সোনাল ড্যাশবোর্ড, যা জার্নাল, অর্থ, অভ্যাস, ফিটনেস, লক্ষ্য, ইসলামিক ট্র্যাকিং, পড়াশোনা ব্যবস্থাপনা ও রিপোর্টিং একটি ড্যাশবোর্ডে একত্র করে।',
+      recruiterHighlights: [
+        'হ্যাবিট হিটম্যাপ, খরচ বিভাজন ও স্টাডি লগের জন্য MongoDB অ্যাগ্রিগেশন পাইপলাইন',
+        'সম্পূর্ণ ডেটা মালিকানা ও ব্যাকআপের জন্য এক ক্লিকে JSON এক্সপোর্ট',
+      ],
+    },
+  },
   technologies: [
     { name: 'React', icon: SiReact },
     { name: 'Vite', icon: SiVite },
@@ -59,6 +86,7 @@ export const lifeOsProject = {
   githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
   liveUrl: 'https://lifeosclient.vercel.app',
   screenshots: ['/screenshots/life-os-dashboard.png'],
+  previewImage: 'screenshots/previews/life-os-dashboard',
   featured: true,
   status: 'Completed',
   year: '2026',

@@ -12,7 +12,6 @@ export default function ProjectLinkCard({ icon: Icon, title, href }) {
       className="block rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary/35 focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg"
     >
       <Card
-        spotlight
         hover
         className="group mt-3 flex items-center justify-between rounded-xl border-default p-4 hover:border-accent-primary/40"
       >

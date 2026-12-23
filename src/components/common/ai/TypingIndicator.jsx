@@ -5,7 +5,7 @@ export default function TypingIndicator() {
   const { t } = useTranslation();
   const shouldReduceMotion = useReducedMotion();
 
-  const typingText = t('ai.typing', {}, 'Assistant is typing');
+  const typingText = t('ai.typing', {}, 'Guide is replying');
   const thinkingText = t('ai.thinking', {}, 'Thinking');
 
   return (

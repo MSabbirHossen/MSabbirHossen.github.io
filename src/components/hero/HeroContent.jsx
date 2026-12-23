@@ -3,7 +3,7 @@ import { FaArrowDown, FaDownload, FaEnvelope, FaMapMarkerAlt } from 'react-icons
 
 import Typography from '../common/Typography';
 import Button from '../common/Button';
-import Badge from '../common/Badge';
+import TagList from '../common/TagList';
 import HeroActions from './HeroActions';
 import { heroContainerVariants, heroItemVariants } from './heroVariants';
 import { useTranslation } from '../../i18n';
@@ -26,13 +26,14 @@ const HeroContent = ({ personalInfo, onContact, onProjects }) => {
       {/* Top Badges: Availability Status & Location */}
       <motion.div
         variants={heroItemVariants}
-        className="flex flex-wrap items-center justify-center gap-2.5 lg:justify-start"
+        className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1.5 text-sm lg:justify-start"
       >
-        <Badge variant="success" presentation="dot" className="px-3.5 py-1 text-xs">
+        <span className="inline-flex items-center gap-2 font-medium text-accent-success">
+          <span className="h-2 w-2 rounded-full bg-accent-success" aria-hidden="true" />
           {t('hero.availability', {}, 'Available for new opportunities')}
-        </Badge>
+        </span>
 
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-default bg-surface/70 px-3 py-1 text-xs font-medium text-secondary">
+        <span className="inline-flex items-center gap-1.5 text-secondary">
           <FaMapMarkerAlt className="h-3 w-3 text-accent-secondary" aria-hidden="true" />
           <span>{t('hero.location', {}, shortLocation)}</span>
         </span>
@@ -40,7 +41,7 @@ const HeroContent = ({ personalInfo, onContact, onProjects }) => {
 
       {/* Name and Professional Title */}
       <motion.div variants={heroItemVariants} className="space-y-2">
-        <Typography variant="h1" gradient className="max-w-3xl text-balance">
+        <Typography variant="h1" className="max-w-3xl text-balance">
           {name}
         </Typography>
 
@@ -51,10 +52,7 @@ const HeroContent = ({ personalInfo, onContact, onProjects }) => {
           >
             {t('hero.title', {}, title)}
           </Typography>
-          <Typography
-            variant="subtitle"
-            className="text-sm font-medium uppercase tracking-wider text-accent-secondary sm:text-base"
-          >
+          <Typography variant="subtitle" className="text-base font-medium text-muted sm:text-lg">
             {t('hero.secondaryTitle', {}, secondaryTitle)}
           </Typography>
         </div>
@@ -70,24 +68,13 @@ const HeroContent = ({ personalInfo, onContact, onProjects }) => {
         </Typography>
       </motion.div>
 
-      {/* Core Technology Pills */}
-      <motion.div
-        variants={heroItemVariants}
-        className="flex flex-wrap items-center justify-center gap-2 lg:justify-start"
-      >
-        <span className="text-xs font-semibold uppercase tracking-wider text-muted me-1">
-          {t('hero.stackLabel', {}, 'Stack:')}
-        </span>
-        {['React 19', 'TypeScript', 'Node.js', 'Express', 'MongoDB Atlas', 'Tailwind CSS'].map(
-          (tech) => (
-            <span
-              key={tech}
-              className="inline-flex items-center rounded-lg border border-default bg-surface/80 px-2.5 py-1 text-xs font-medium text-secondary transition-colors hover:border-accent-primary/40 hover:text-primary"
-            >
-              {tech}
-            </span>
-          )
-        )}
+      {/* Core stack */}
+      <motion.div variants={heroItemVariants}>
+        <TagList
+          items={['React 19', 'TypeScript', 'Node.js', 'Express', 'MongoDB Atlas', 'Tailwind CSS']}
+          aria-label={t('hero.stackLabel', {}, 'Stack:')}
+          className="justify-center lg:justify-start"
+        />
       </motion.div>
 
       {/* Recruiter CTA Hierarchy: View Projects (Primary) -> Download CV (Secondary) -> Contact Me (Tertiary) */}
@@ -96,13 +83,7 @@ const HeroContent = ({ personalInfo, onContact, onProjects }) => {
         className="flex flex-wrap items-center justify-center gap-3 pt-2 lg:justify-start"
       >
         {/* Primary CTA */}
-        <Button
-          variant="primary"
-          size="md"
-          onClick={onProjects}
-          icon={FaArrowDown}
-          className="shadow-lg shadow-accent-primary/25"
-        >
+        <Button variant="primary" size="md" onClick={onProjects} icon={FaArrowDown}>
           {t('hero.viewProjects', {}, 'View Projects')}
         </Button>
 

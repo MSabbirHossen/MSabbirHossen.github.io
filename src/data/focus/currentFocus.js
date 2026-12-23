@@ -3,8 +3,7 @@ export const currentFocus = [
     title: 'Full Stack MERN Development',
     organization: 'Personal & Open Source Projects',
     period: '2025 – Present',
-    description:
-      'Building scalable full-stack web applications using MongoDB, Express.js, React, and Node.js while following modern development practices.',
+    description: 'Building full-stack web apps with MongoDB, Express.js, React and Node.js.',
     icon: 'code',
     topics: ['React 19', 'Node.js', 'Express.js', 'MongoDB', 'Docker', 'REST APIs'],
   },

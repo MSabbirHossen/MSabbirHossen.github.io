@@ -527,9 +527,9 @@ test('multilingual AI: error fallback and unknown responses are localized', () =
 });
 
 test('multilingual AI: card badges and action labels support RTL and localized copy', () => {
-  assert.equal(getCardBadge(true, true, 'Full-Stack', 'en'), '🌟 Flagship MERN');
-  assert.equal(getCardBadge(true, true, 'Full-Stack', 'ar'), '🌟 تطبيق MERN الرئيسي');
-  assert.equal(getCardBadge(true, true, 'Full-Stack', 'bn'), '🌟 ফ্ল্যাগশিপ MERN');
+  assert.equal(getCardBadge(true, true, 'Full-Stack', 'en'), 'Flagship MERN');
+  assert.equal(getCardBadge(true, true, 'Full-Stack', 'ar'), 'تطبيق MERN الرئيسي');
+  assert.equal(getCardBadge(true, true, 'Full-Stack', 'bn'), 'ফ্ল্যাগশিপ MERN');
 
   const labelsAr = getActionLabels('ar');
   assert.equal(labelsAr.caseStudy, 'دراسة الحالة');

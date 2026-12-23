@@ -6,6 +6,7 @@ import { NAV_LINKS } from '../../data/navigation';
 import NavLinks from '../layout/NavLinks.jsx';
 import ThemeToggle from '../layout/ThemeToggle';
 import LanguageToggle from '../layout/LanguageToggle';
+import CommandPalette from '../layout/CommandPalette';
 import { useTranslation } from '../../i18n';
 import MobileMenu from '../layout/MobileMenu.jsx';
 import { scrollToSection } from '../../lib/navigation';
@@ -174,11 +175,13 @@ export default function Header() {
         >
           <NavLinks activeSection={activeSection} onNavigate={handleNavClick} />
           <div className="h-4 w-px bg-default/60" />
+          <CommandPalette enableShortcut />
           <LanguageToggle />
           <ThemeToggle />
         </nav>
 
         <div className="flex items-center gap-2 md:hidden">
+          <CommandPalette />
           <LanguageToggle />
           <ThemeToggle />
 

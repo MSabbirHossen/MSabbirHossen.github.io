@@ -45,7 +45,6 @@ export default function FlagshipProjectCard({ project }) {
       className="w-full"
     >
       <Card
-        spotlight
         hover
         className="group relative overflow-hidden border-default p-6 sm:p-8 transition-all duration-300 hover:border-accent-primary/50 shadow-xl shadow-black/10"
       >
@@ -79,7 +78,7 @@ export default function FlagshipProjectCard({ project }) {
                 aria-hidden="true"
               >
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-white drop-shadow-md">
-                  <span>{t('projects.inspectCaseStudy', {}, 'Inspect Case Study')}</span>
+                  <span>{t('projects.inspectCaseStudy', {}, 'Read case study')}</span>
                   <FaArrowRight className={`h-3 w-3 ${isRTL ? 'rotate-180' : ''}`} />
                 </span>
               </div>
@@ -92,7 +91,7 @@ export default function FlagshipProjectCard({ project }) {
               {/* Badges Row: Flagship + Status + Role */}
               <div className="flex flex-wrap items-center gap-2 pb-1">
                 <Badge variant="primary" className="text-xs font-bold px-3 py-1">
-                  {t('projects.flagshipBadge', {}, '⭐ Flagship Monorepo')}
+                  {t('projects.flagshipBadge', {}, 'Largest project')}
                 </Badge>
 
                 <ProjectStatusBadge status={status} />
@@ -133,8 +132,8 @@ export default function FlagshipProjectCard({ project }) {
               {/* Verified Key Engineering Highlights */}
               {highlights.length > 0 && (
                 <div className="mt-4 space-y-2 border-t border-default/40 pt-3">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-muted">
-                    {t('projects.keyHighlights', {}, 'Key Engineering Highlights:')}
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted">
+                    {t('projects.keyHighlights', {}, 'Highlights:')}
                   </p>
                   <ul className="space-y-1.5 text-xs text-secondary">
                     {highlights.map((highlight) => (
@@ -156,7 +155,7 @@ export default function FlagshipProjectCard({ project }) {
                   {topTech.map((tech) => (
                     <span
                       key={tech.name}
-                      className="inline-flex items-center gap-1 rounded-md border border-default bg-surface/70 px-2 py-0.5 text-[11px] font-medium text-secondary"
+                      className="inline-flex items-center gap-1 rounded-md border border-default bg-surface/70 px-2 py-0.5 text-xs font-medium text-secondary"
                     >
                       {tech.icon && (
                         <tech.icon className="h-3 w-3 text-accent-secondary" aria-hidden="true" />
@@ -177,7 +176,6 @@ export default function FlagshipProjectCard({ project }) {
                 size="sm"
                 icon={FaArrowRight}
                 iconPosition={isRTL ? 'left' : 'right'}
-                className="shadow-md shadow-accent-primary/25"
               >
                 {t('common.caseStudy', {}, 'Case Study')}
               </Button>
@@ -203,7 +201,7 @@ export default function FlagshipProjectCard({ project }) {
                   icon={FaGithub}
                   className="text-secondary hover:text-accent-primary hover:border-accent-primary/50"
                 >
-                  {t('common.sourceCode', {}, 'GitHub')}
+                  {t('common.sourceCode', {}, 'Source Code')}
                 </Button>
               )}
             </div>

@@ -22,7 +22,7 @@ export default function ProjectImage({ project, priority = false }) {
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"
         sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw"
-        className="aspect-video w-full object-cover transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
+        className="aspect-video w-full object-cover object-left-top transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
       />
 
       {/* Subtle bottom gradient for contrast */}

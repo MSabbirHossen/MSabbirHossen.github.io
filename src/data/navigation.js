@@ -66,7 +66,6 @@ export const MORE_NAV_LINKS = [
 
 export const NAV_LINKS = [
   { name: 'Home', href: 'hero' },
-  { name: 'Highlights', href: 'highlights' },
   { name: 'Projects', href: 'projects' },
   { name: 'About', href: 'about' },
   { name: 'Experience', href: 'experience' },

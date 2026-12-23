@@ -468,7 +468,7 @@ _Computer Science Student at the Islamic University of Madinah, Saudi Arabia_
 - 🌐 **Portfolio:** [https://msabbirhossen.github.io](https://msabbirhossen.github.io)
 - 💼 **LinkedIn:** [linkedin.com/in/sabb1rhossen](https://www.linkedin.com/in/sabb1rhossen/)
 - 💻 **GitHub:** [github.com/MSabbirHossen](https://github.com/MSabbirHossen)
-- 💬 **WhatsApp:** [+8801773511874](https://wa.me/+8801773511874)
+- 💬 **WhatsApp:** [+8801773511874](https://wa.me/8801773511874)
 - 📧 **Email:** [mshossen724@gmail.com](mailto:mshossen724@gmail.com)
 
 ---

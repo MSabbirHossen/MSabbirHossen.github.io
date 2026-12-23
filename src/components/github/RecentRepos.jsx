@@ -1,4 +1,3 @@
-import Reveal from '../animations/Reveal';
 import { FaBook, FaCodeBranch, FaExternalLinkAlt, FaStar } from 'react-icons/fa';
 import Card from '../common/Card';
 import Typography from '../common/Typography';
@@ -36,8 +35,8 @@ export default function RecentRepos({ repos }) {
       </Typography>
 
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {repos.map((repo, index) => (
-          <Reveal key={repo.name} delay={index * 0.08} className="h-full">
+        {repos.map((repo) => (
+          <div key={repo.name} className="h-full">
             <a
               href={repo.url}
               target="_blank"
@@ -46,9 +45,8 @@ export default function RecentRepos({ repos }) {
               className="block h-full"
             >
               <Card
-                spotlight
                 hover
-                className="group flex h-full flex-col justify-between border-default p-5 sm:p-6 transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
+                className="group flex h-full flex-col justify-between border-default p-5 sm:p-6 transition-all duration-300 hover:border-accent-primary/40"
               >
                 <div>
                   <div className="flex items-center gap-3">
@@ -75,13 +73,12 @@ export default function RecentRepos({ repos }) {
                 <div className="mt-5 border-t border-default/40 pt-3">
                   <div className="flex items-center justify-between text-xs">
                     <div className="flex items-center gap-2.5">
-                      <span
-                        className="rounded-md px-2 py-0.5 text-[11px] font-bold"
-                        style={{
-                          backgroundColor: `${colors[repo.language] || '#3B82F6'}22`,
-                          color: colors[repo.language] || '#3B82F6',
-                        }}
-                      >
+                      <span className="inline-flex items-center gap-1.5 font-medium text-secondary">
+                        <span
+                          className="h-2.5 w-2.5 rounded-full"
+                          style={{ backgroundColor: colors[repo.language] || '#3B82F6' }}
+                          aria-hidden="true"
+                        />
                         {repo.language}
                       </span>
 
@@ -100,22 +97,22 @@ export default function RecentRepos({ repos }) {
                       )}
                     </div>
 
-                    <div className="flex items-center gap-1.5 font-medium text-accent-primary text-xs transition-transform group-hover:translate-x-1">
+                    <div className="flex items-center gap-1.5 font-medium text-accent-primary text-xs">
                       <span>View Repo</span>
-                      <FaExternalLinkAlt className="text-[10px]" />
+                      <FaExternalLinkAlt className="text-xs" />
                     </div>
                   </div>
 
                   <Typography
                     variant="caption"
-                    className="mt-2 block text-center text-[11px] text-muted"
+                    className="mt-2 block text-center text-xs text-muted"
                   >
                     {timeAgo(repo.updated)}
                   </Typography>
                 </div>
               </Card>
             </a>
-          </Reveal>
+          </div>
         ))}
       </div>
     </div>
