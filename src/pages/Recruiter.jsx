@@ -15,6 +15,7 @@ import {
 import { portfolioData, recruiterStack } from '../data';
 import { localize } from '../lib/localize';
 import Typography from '../components/common/Typography';
+import TagList from '../components/common/TagList';
 import Card from '../components/common/Card';
 import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
@@ -157,15 +158,12 @@ export default function Recruiter() {
 
         {/* 1. Candidate Identity & Immediate Value Block */}
         <Reveal fade={false}>
-          <Card
-            hover={false}
-            className="border-accent-primary/40 p-6 sm:p-8 bg-surface/90 shadow-xl shadow-accent-primary/5"
-          >
+          <Card hover={false} className="border-accent-primary/40 p-6 sm:p-8 bg-surface/90">
             <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
               <div className="space-y-3 max-w-2xl">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-400">
-                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400">
+                    <span className="h-2 w-2 rounded-full bg-emerald-400" />
                     {t('recruiter.availableFullTime')}
                   </span>
                 </div>
@@ -385,16 +383,7 @@ export default function Recruiter() {
 
                         {/* Tech Pills & Actions */}
                         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-default/40 pt-3">
-                          <div className="flex flex-wrap gap-1.5">
-                            {(project.technologies || []).slice(0, 5).map((tech) => (
-                              <span
-                                key={tech.name || tech}
-                                className="rounded-md border border-default/70 bg-surface/70 px-2 py-0.5 text-xs font-medium text-secondary"
-                              >
-                                {tech.name || tech}
-                              </span>
-                            ))}
-                          </div>
+                          <TagList items={(project.technologies || []).slice(0, 5)} />
 
                           <div className="flex items-center gap-2">
                             {project.liveUrl && (
@@ -641,7 +630,7 @@ export default function Recruiter() {
 
         {/* 7. Fast-Action Recruiter Footer */}
         <Reveal fade={false} delay={0.2}>
-          <div className="mt-14 rounded-2xl border border-accent-primary/40 bg-surface/90 p-6 sm:p-8 text-center space-y-4 shadow-xl shadow-accent-primary/5">
+          <div className="mt-14 rounded-2xl border border-accent-primary/40 bg-surface/90 p-6 sm:p-8 text-center space-y-4">
             <Typography variant="h2" className="text-xl sm:text-2xl font-bold text-primary">
               {t('recruiter.readyToDiscussTitle')}
             </Typography>

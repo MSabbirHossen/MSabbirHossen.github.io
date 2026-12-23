@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { FaGithub } from 'react-icons/fa';
-import Reveal from '../animations/Reveal';
 import Card from '../common/Card';
 import Typography from '../common/Typography';
 import Button from '../common/Button';
@@ -15,7 +14,7 @@ const GitHubAnalytics = () => {
   const [streakFailed, setStreakFailed] = useState(false);
 
   return (
-    <Reveal delay={0.35}>
+    <>
       <div className="mt-12 space-y-6">
         <Typography variant="h3" className="text-center text-primary">
           Commit & Contribution Trends
@@ -23,11 +22,7 @@ const GitHubAnalytics = () => {
 
         {/* Streak Stats (with graceful error handling) */}
         {!streakFailed && (
-          <Card
-            spotlight
-            hover
-            className="mx-auto max-w-2xl p-4 sm:p-5 border-default transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-          >
+          <Card className="mx-auto max-w-2xl p-4 sm:p-5 border-default">
             <img
               src="https://streak-stats.demolab.com?user=MSabbirHossen&theme=github-dark&hide_border=true"
               onError={() => setStreakFailed(true)}
@@ -41,11 +36,7 @@ const GitHubAnalytics = () => {
         )}
 
         {/* Contribution Graph (with multi-tier fallback) */}
-        <Card
-          spotlight
-          hover
-          className="mx-auto max-w-4xl p-4 sm:p-5 border-default transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-        >
+        <Card className="mx-auto max-w-4xl p-4 sm:p-5 border-default">
           {!graphFailed ? (
             <img
               src={graphSrc}
@@ -81,7 +72,7 @@ const GitHubAnalytics = () => {
           )}
         </Card>
       </div>
-    </Reveal>
+    </>
   );
 };
 

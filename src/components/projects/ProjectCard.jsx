@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import { motion, useReducedMotion } from 'framer-motion';
 import { FaCheckCircle } from 'react-icons/fa';
 
 import Card from '../common/Card';
+import TagList from '../common/TagList';
 import Typography from '../common/Typography';
 import ProjectImage from './ProjectImage';
 import ProjectStatusBadge from './ProjectStatusBadge';
@@ -11,22 +11,14 @@ import { useTranslation } from '../../i18n';
 
 export default function ProjectCard({ project }) {
   const { t } = useTranslation();
-  const shouldReduceMotion = useReducedMotion();
-  const { id, title, category, overview, role, status, keyFeatures, technologies } = project;
+  const { id, title, category, overview, status, keyFeatures, technologies } = project;
 
   const topTech = technologies?.slice(0, 6) ?? [];
   const highlights = keyFeatures?.slice(0, 2) ?? [];
 
   return (
-    <motion.div
-      initial="rest"
-      whileHover="hover"
-      variants={{ rest: { y: 0 }, hover: { y: shouldReduceMotion ? 0 : -5 } }}
-      transition={{ duration: shouldReduceMotion ? 0 : 0.25, ease: 'easeOut' }}
-      className="h-full flex flex-col"
-    >
+    <div className="flex h-full flex-col">
       <Card
-        spotlight
         hover
         className="group flex h-full flex-col justify-between overflow-hidden border-default p-5 sm:p-6 transition-all duration-300 hover:border-accent-primary/45 shadow-lg shadow-black/5"
       >
@@ -42,18 +34,10 @@ export default function ProjectCard({ project }) {
           </Link>
 
           {/* Badges: Category + Status + Role */}
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-full border border-accent-secondary/30 bg-accent-secondary/10 px-2.5 py-0.5 text-xs font-semibold text-accent-secondary">
-              {category}
-            </span>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-sm font-medium text-accent-secondary">{category}</span>
 
             <ProjectStatusBadge status={status} />
-
-            {role && (
-              <span className="inline-flex items-center rounded-full border border-default bg-surface/80 px-2 py-0.5 text-xs font-medium text-muted">
-                {role}
-              </span>
-            )}
           </div>
 
           {/* Title */}
@@ -100,23 +84,12 @@ export default function ProjectCard({ project }) {
           )}
 
           {/* Technology Badges */}
-          {topTech.length > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5 pt-1">
-              {topTech.map((tech) => (
-                <span
-                  key={tech.name || tech}
-                  className="rounded-md border border-default/70 bg-surface/70 px-2 py-0.5 text-xs font-medium text-secondary"
-                >
-                  {tech.name || tech}
-                </span>
-              ))}
-            </div>
-          )}
+          {topTech.length > 0 && <TagList items={topTech} />}
         </div>
 
         {/* Project Links & Details Action */}
         <ProjectLinks project={project} />
       </Card>
-    </motion.div>
+    </div>
   );
 }

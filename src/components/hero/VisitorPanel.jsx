@@ -49,10 +49,7 @@ export default function VisitorPanel({ personalInfo }) {
 
   const renderAction = (action, index) => {
     const variant = index === 0 ? 'primary' : 'outline';
-    const className =
-      index === 0
-        ? 'shadow-lg shadow-accent-primary/20'
-        : 'border-default hover:border-accent-primary/50';
+    const className = index === 0 ? '' : 'border-default hover:border-accent-primary/50';
 
     if (action.type === 'resume') {
       return (
@@ -106,7 +103,7 @@ export default function VisitorPanel({ personalInfo }) {
       initial={shouldReduceMotion ? false : 'hidden'}
       animate="visible"
     >
-      <p className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.3em] text-accent-secondary lg:text-start">
+      <p className="mb-3 text-center text-sm font-medium text-muted lg:text-start">
         {t('interactive.visitor.prompt', {}, "I'm here as")}
       </p>
 
@@ -148,7 +145,6 @@ export default function VisitorPanel({ personalInfo }) {
       </div>
 
       <Card
-        spotlight
         id="visitor-panel"
         role="tabpanel"
         aria-labelledby={`visitor-tab-${active.id}`}
@@ -168,10 +164,7 @@ export default function VisitorPanel({ personalInfo }) {
             />
           </picture>
           <div className="min-w-0">
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-accent-secondary">
-              {active.eyebrow}
-            </p>
-            <h2 className="mt-1 font-display text-2xl font-semibold leading-tight text-primary">
+            <h2 className="font-display text-2xl font-semibold leading-tight text-primary">
               {active.title}
             </h2>
           </div>

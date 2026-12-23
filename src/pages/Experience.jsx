@@ -1,14 +1,12 @@
 import { useMemo, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import { motion, useReducedMotion } from 'framer-motion';
 import {
   FaArrowLeft,
   FaBriefcase,
   FaExternalLinkAlt,
   FaGithub,
   FaGraduationCap,
-  FaLayerGroup,
   FaRocket,
 } from 'react-icons/fa';
 
@@ -17,15 +15,14 @@ import Typography from '../components/common/Typography';
 import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
+import TagList from '../components/common/TagList';
 import Reveal from '../components/animations/Reveal';
-import { EASINGS } from '../lib/motion';
 import { useTranslation } from '../i18n';
 
 export default function ExperiencePage() {
   const { t, isRTL } = useTranslation();
   const { experience, education, personalInfo } = portfolioData;
   const [activeFilter, setActiveFilter] = useState('All');
-  const shouldReduceMotion = useReducedMotion();
 
   const siteUrl = personalInfo.website.replace(/\/$/, '');
   const canonicalUrl = `${siteUrl}/experience`;
@@ -100,42 +97,29 @@ export default function ExperiencePage() {
 
         {/* Timeline Metrics Ribbon */}
         <Reveal delay={0.2}>
-          <div className="mb-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <Card spotlight hover className="flex items-center gap-4 py-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent-primary/10 text-accent-primary">
-                <FaRocket className="h-5 w-5" />
-              </div>
+          <div className="mb-12 grid grid-cols-1 gap-5 border-y border-slate-300 dark:border-slate-800 py-5 sm:grid-cols-3">
+            <div>
               <div>
-                <p className="text-2xl font-bold text-primary">
+                <p className="text-base font-bold text-primary">
                   {experience.filter((item) => item.projectSlug).length}
                 </p>
-                <p className="text-xs text-muted">{t('experience.shippedMilestones')}</p>
+                <p className="mt-1 text-sm text-muted">{t('experience.shippedMilestones')}</p>
               </div>
-            </Card>
+            </div>
 
-            <Card spotlight hover className="flex items-center gap-4 py-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent-secondary/10 text-accent-secondary">
-                <FaLayerGroup className="h-5 w-5" />
-              </div>
+            <div>
               <div>
-                <p className="text-sm font-semibold text-primary">
-                  {t('experience.techStackLabel')}
-                </p>
-                <p className="text-xs text-muted">{t('experience.techStackSub')}</p>
+                <p className="text-base font-bold text-primary">{t('experience.techStackLabel')}</p>
+                <p className="mt-1 text-sm text-muted">{t('experience.techStackSub')}</p>
               </div>
-            </Card>
+            </div>
 
-            <Card spotlight hover className="flex items-center gap-4 py-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-400">
-                <FaBriefcase className="h-5 w-5" />
-              </div>
+            <div>
               <div>
-                <p className="text-sm font-semibold text-primary">
-                  {t('experience.deployedLabel')}
-                </p>
-                <p className="text-xs text-muted">{t('experience.deployedSub')}</p>
+                <p className="text-base font-bold text-primary">{t('experience.deployedLabel')}</p>
+                <p className="mt-1 text-sm text-muted">{t('experience.deployedSub')}</p>
               </div>
-            </Card>
+            </div>
           </div>
         </Reveal>
 
@@ -160,7 +144,7 @@ export default function ExperiencePage() {
         <div className="relative">
           {/* Continuous Vertical Glowing Line */}
           <div
-            className={`absolute top-0 h-full w-0.5 bg-linear-to-b from-accent-primary via-accent-secondary to-accent-primary/20 ${
+            className={`absolute top-0 h-full w-0.5 bg-slate-300 dark:bg-slate-700 ${
               isRTL ? 'right-4 md:right-6' : 'left-4 md:left-6'
             }`}
           />
@@ -176,45 +160,29 @@ export default function ExperiencePage() {
               amount={0.15}
             >
               {/* Timeline Chain Node */}
-              <motion.div
-                className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-accent-primary bg-surface shadow-md shadow-accent-primary/20 ${
+              <div
+                className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-accent-primary bg-surface ${
                   isRTL ? 'md:right-2 md:translate-x-1/2' : 'md:left-2 md:-translate-x-1/2'
                 }`}
-                initial={shouldReduceMotion ? false : { scale: 0.7, opacity: 0 }}
-                whileInView={{ scale: 1, opacity: 1 }}
-                viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: shouldReduceMotion ? 0 : 0.35, ease: EASINGS.smooth }}
                 aria-hidden="true"
               >
                 {index === 0 ? (
-                  <FaRocket className="h-4 w-4 text-accent-primary animate-pulse" />
+                  <FaRocket className="h-4 w-4 text-accent-primary" />
                 ) : (
                   <FaBriefcase className="h-3.5 w-3.5 text-accent-secondary" />
                 )}
-              </motion.div>
+              </div>
 
               {/* Milestone Card */}
               <div className="w-full">
-                <Card
-                  spotlight
-                  hover
-                  className="group space-y-5 border-default transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-                >
+                <Card className="group space-y-5 border-default">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div className="flex flex-wrap items-center gap-2">
-                      <Badge variant="primary">{item.period}</Badge>
+                      <span className="text-sm font-semibold text-accent-primary">
+                        {item.period}
+                      </span>
                       {item.category && <Badge variant="neutral">{item.category}</Badge>}
                     </div>
-
-                    {item.projectSlug && (
-                      <Link
-                        to={`/projects/${item.projectSlug}`}
-                        className="text-xs font-semibold text-accent-primary hover:underline inline-flex items-center gap-1"
-                      >
-                        <span>{t('common.caseStudy')}</span>
-                        <span aria-hidden="true">{isRTL ? '←' : '→'}</span>
-                      </Link>
-                    )}
                   </div>
 
                   <div>
@@ -236,7 +204,7 @@ export default function ExperiencePage() {
                   {/* Measurable Outcomes */}
                   {item.outcomes && (
                     <div className="space-y-2 pt-1">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-accent-secondary">
+                      <p className="text-sm font-semibold text-primary">
                         {t('experience.keyOutcomes')}
                       </p>
                       <ul className="space-y-2">
@@ -252,16 +220,7 @@ export default function ExperiencePage() {
 
                   {/* Technology Tags */}
                   {item.technologies?.length > 0 && (
-                    <div className="flex flex-wrap items-center gap-1.5 pt-2">
-                      {item.technologies.map((tech) => (
-                        <span
-                          key={tech}
-                          className="rounded-lg border border-default bg-surface/80 px-2.5 py-1 text-xs text-secondary font-medium"
-                        >
-                          {tech}
-                        </span>
-                      ))}
-                    </div>
+                    <TagList items={item.technologies} className="pt-1" />
                   )}
 
                   {/* Action Link Row */}
@@ -308,25 +267,17 @@ export default function ExperiencePage() {
             delay={0.2}
             amount={0.15}
           >
-            <motion.div
-              className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-emerald-400 bg-surface shadow-md shadow-emerald-400/20 ${
+            <div
+              className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-emerald-400 bg-surface ${
                 isRTL ? 'md:right-2 md:translate-x-1/2' : 'md:left-2 md:-translate-x-1/2'
               }`}
-              initial={shouldReduceMotion ? false : { scale: 0.7, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: shouldReduceMotion ? 0 : 0.35, ease: EASINGS.smooth }}
               aria-hidden="true"
             >
               <FaGraduationCap className="h-4 w-4 text-emerald-400" />
-            </motion.div>
+            </div>
 
             <div className="w-full">
-              <Card
-                spotlight
-                hover
-                className="space-y-4 border-dashed border-accent-secondary/30 bg-surface/50"
-              >
+              <Card className="space-y-4 border-dashed border-accent-secondary/30 bg-surface/50">
                 <div className="flex flex-wrap items-center gap-2">
                   <Badge variant="neutral">{t('experience.foundationsBadge')}</Badge>
                   <span className="text-xs text-muted">{t('experience.foundationsSub')}</span>

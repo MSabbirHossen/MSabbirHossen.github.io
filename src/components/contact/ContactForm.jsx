@@ -56,7 +56,7 @@ const ContactForm = () => {
   };
 
   return (
-    <Card hover className="h-full flex flex-col justify-between space-y-5">
+    <Card className="h-full flex flex-col justify-between space-y-5">
       {/* Symmetrical Top Header */}
       <div className="flex items-center justify-between gap-3 pb-3 border-b border-default/50">
         <div className="flex items-center gap-3 min-w-0">
@@ -70,15 +70,11 @@ const ContactForm = () => {
             <p className="text-xs text-secondary truncate">{t('contact.sendNoteSubtitle')}</p>
           </div>
         </div>
-        <span className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-[#25D366]/10 text-[#25D366] border border-[#25D366]/25">
-          <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
-          {t('contact.whatsAppDirect')}
-        </span>
       </div>
 
       {feedbackSent ? (
         <div className="my-auto p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/25 flex flex-col items-center justify-center text-center space-y-3 animate-fade-in">
-          <div className="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-md shadow-emerald-500/30">
+          <div className="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center">
             <FaCheck className="w-6 h-6" />
           </div>
           <h4 className="text-base font-bold text-primary">{t('contact.openingWhatsApp')}</h4>
@@ -133,7 +129,7 @@ const ContactForm = () => {
                       onClick={() => handleTopicClick(topic.label)}
                       className={`group flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold border transition-all duration-200 cursor-pointer ${
                         isSelected
-                          ? 'bg-accent-primary/20 border-accent-primary text-primary shadow-sm shadow-accent-primary/20'
+                          ? 'bg-accent-primary/20 border-accent-primary text-primary'
                           : 'border-default bg-surface/60 hover:bg-surface hover:border-accent-primary/40 text-secondary hover:text-primary'
                       }`}
                     >
@@ -197,7 +193,7 @@ const ContactForm = () => {
           {/* Symmetrical Bottom Actions Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 border-t border-default/50">
             <div className="flex items-center gap-2 text-xs text-secondary font-medium">
-              <FaUserCheck className="w-4 h-4 text-[#25D366]" />
+              <FaUserCheck className="w-4 h-4 text-whatsapp" />
               <span>{t('contact.directChannelNote')}</span>
             </div>
             <Button
@@ -205,7 +201,7 @@ const ContactForm = () => {
               variant="primary"
               size="md"
               icon={FaPaperPlane}
-              className="shadow-sm shadow-accent-primary/20 w-full sm:w-auto"
+              className=" w-full sm:w-auto"
             >
               {t('contact.sendNoteBtn')}
             </Button>

@@ -47,7 +47,7 @@ export default function ProjectLinks({ project, className = '' }) {
         variant="primary"
         size="sm"
         ariaLabel={`Read detailed case study for ${title}`}
-        className="text-xs shadow-sm shadow-accent-primary/20 group/btn"
+        className="text-xs group/btn"
       >
         <span>{t('common.caseStudy', {}, 'Case Study')}</span>
         <FaArrowRight

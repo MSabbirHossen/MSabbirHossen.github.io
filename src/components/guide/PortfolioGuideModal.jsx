@@ -546,7 +546,7 @@ export default function PortfolioGuideModal() {
                   size="sm"
                   icon={FaCheck}
                   onClick={finishGuide}
-                  className="text-xs px-4 shadow-md shadow-accent-primary/25"
+                  className="text-xs px-4"
                 >
                   {t('guide.finishTour')}
                 </Button>
@@ -557,9 +557,7 @@ export default function PortfolioGuideModal() {
                   icon={FaArrowRight}
                   iconPosition="right"
                   onClick={nextStep}
-                  className={`text-xs px-4 shadow-md shadow-accent-primary/25 ${
-                    isRTL ? '[&>svg]:rotate-180' : ''
-                  }`}
+                  className={`text-xs px-4 ${isRTL ? '[&>svg]:rotate-180' : ''}`}
                 >
                   {isFirstStep ? t('guide.startTour') : t('guide.nextStep')}
                 </Button>

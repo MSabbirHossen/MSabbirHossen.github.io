@@ -28,7 +28,7 @@ colors:
   ink-muted-night: "#94a3b8"
   ink-primary-day: "#0f172a"
   ink-secondary-day: "#334155"
-  ink-muted-day: "#64748b"
+  ink-muted-day: "#526075"
 typography:
   display:
     fontFamily: "Plus Jakarta Sans, system-ui, -apple-system, sans-serif"

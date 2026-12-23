@@ -18,7 +18,7 @@ export default function FooterBrand() {
 
       <div className="flex flex-col gap-2 pt-1 text-xs text-muted">
         <span className="inline-flex items-center gap-1.5 font-medium text-emerald-400">
-          <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+          <span className="h-2 w-2 rounded-full bg-emerald-400" />
           {t('footer.statusBadge')}
         </span>
         <span className="inline-flex items-center gap-1.5 text-secondary">

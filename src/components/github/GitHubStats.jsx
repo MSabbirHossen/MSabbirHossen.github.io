@@ -9,7 +9,6 @@ import GitHubProfile from './GitHubProfile';
 import StatsCards from './StatsCards';
 import LanguagesChart from './LanguagesChart';
 import RecentRepos from './RecentRepos';
-import Reveal from '../animations/Reveal';
 import Snake from './Snake';
 import ProfileViews from './ProfileViews';
 import GitHubAnalytics from './GitHubAnalytics';
@@ -111,20 +110,20 @@ export default function GitHubStats() {
       description={t('github.description')}
       className="mx-auto max-w-6xl px-4 sm:px-6"
     >
-      <Reveal>
+      <div>
         <StatsCards stats={stats} />
-      </Reveal>
+      </div>
 
       {stats.topLanguages && stats.topLanguages.length > 0 && (
-        <Reveal delay={0.15}>
+        <div>
           <LanguagesChart languages={stats.topLanguages} />
-        </Reveal>
+        </div>
       )}
 
       {stats.recentRepos && stats.recentRepos.length > 0 && (
-        <Reveal delay={0.25}>
+        <div>
           <RecentRepos repos={stats.recentRepos} />
-        </Reveal>
+        </div>
       )}
 
       <GitHubAnalytics />

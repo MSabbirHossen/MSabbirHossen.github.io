@@ -1,11 +1,9 @@
-import { motion, useReducedMotion } from 'framer-motion';
 import Card from '../common/Card';
 import Typography from '../common/Typography';
 import { useTranslation } from '../../i18n';
 
-export default function LanguageProgress({ languages }) {
+export default function LanguagesCard({ languages }) {
   const { t } = useTranslation();
-  const shouldReduceMotion = useReducedMotion();
 
   const getLocalizedLevel = (level) => {
     const l = level.toLowerCase();
@@ -32,32 +30,14 @@ export default function LanguageProgress({ languages }) {
       </Typography>
 
       <Card>
-        <div className="space-y-5">
+        <dl className="grid gap-x-10 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
           {languages.map((lang) => (
-            <div key={lang.name}>
-              <div className="mb-2 flex justify-between">
-                <span className="font-medium text-primary">{getLocalizedLangName(lang.name)}</span>
-
-                <span className="text-sm text-accent-secondary">
-                  {getLocalizedLevel(lang.level)}
-                </span>
-              </div>
-
-              <div className="h-2 overflow-hidden rounded-full bg-surface/70">
-                <motion.div
-                  initial={shouldReduceMotion ? false : { width: 0 }}
-                  whileInView={{ width: `${lang.percentage}%` }}
-                  viewport={{ once: true }}
-                  transition={{
-                    duration: shouldReduceMotion ? 0 : 1,
-                    ease: 'easeOut',
-                  }}
-                  className="h-full rounded-full bg-accent-secondary"
-                />
-              </div>
+            <div key={lang.name} className="flex items-baseline justify-between gap-3">
+              <dt className="font-medium text-primary">{getLocalizedLangName(lang.name)}</dt>
+              <dd className="text-sm text-muted">{getLocalizedLevel(lang.level)}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </Card>
     </div>
   );

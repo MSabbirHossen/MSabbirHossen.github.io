@@ -1,12 +1,11 @@
 import { Link } from 'react-router-dom';
-import { FaCertificate, FaExternalLinkAlt, FaArrowRight, FaCheckCircle } from 'react-icons/fa';
+import { FaCertificate, FaExternalLinkAlt, FaArrowRight } from 'react-icons/fa';
 import { portfolioData } from '../../data';
 import Typography from '../common/Typography';
 import Card from '../common/Card';
-import Badge from '../common/Badge';
+import TagList from '../common/TagList';
 import Button from '../common/Button';
 import SectionWrapper from '../common/SectionWrapper';
-import Reveal from '../animations/Reveal';
 import { useTranslation } from '../../i18n';
 
 export default function Certifications({ limit = 2 }) {
@@ -26,19 +25,8 @@ export default function Certifications({ limit = 2 }) {
           const isFullStack = cert.type?.toLowerCase().includes('professional');
 
           return (
-            <Reveal
-              key={cert.id || `${cert.title}-${index}`}
-              y={18}
-              duration={0.45}
-              delay={index * 0.1}
-              amount={0.2}
-              className="h-full"
-            >
-              <Card
-                spotlight
-                hover
-                className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7 transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-              >
+            <div key={cert.id || `${cert.title}-${index}`}>
+              <Card className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7">
                 <div>
                   <div className="mb-4 flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3.5 min-w-0">
@@ -74,29 +62,10 @@ export default function Certifications({ limit = 2 }) {
                         </div>
                       </div>
                     </div>
-
-                    {cert.type && (
-                      <Badge
-                        variant={isFullStack ? 'primary' : 'neutral'}
-                        className="text-xs shrink-0 font-medium"
-                      >
-                        {isFullStack ? 'Full-Stack' : 'Course'}
-                      </Badge>
-                    )}
                   </div>
 
                   {cert.skills && cert.skills.length > 0 && (
-                    <div className="mt-4 flex flex-wrap gap-1.5 border-t border-default/40 pt-3.5">
-                      {cert.skills.map((skill) => (
-                        <span
-                          key={skill}
-                          className="inline-flex items-center gap-1 rounded-lg border border-default/70 bg-surface/70 px-2.5 py-0.8 text-xs font-medium text-secondary"
-                        >
-                          <FaCheckCircle className="h-3 w-3 text-accent-secondary" />
-                          <span>{skill}</span>
-                        </span>
-                      ))}
-                    </div>
+                    <TagList items={cert.skills} className="mt-5" />
                   )}
                 </div>
 
@@ -119,7 +88,7 @@ export default function Certifications({ limit = 2 }) {
                   )}
                 </div>
               </Card>
-            </Reveal>
+            </div>
           );
         })}
       </div>

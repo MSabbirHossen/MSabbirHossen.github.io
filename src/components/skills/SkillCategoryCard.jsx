@@ -1,5 +1,4 @@
 import { FaCheckCircle } from 'react-icons/fa';
-import Reveal from '../animations/Reveal';
 import Card from '../common/Card';
 import Typography from '../common/Typography';
 import { categoryMeta } from './categoryIcons';
@@ -7,7 +6,6 @@ import { useTranslation } from '../../i18n';
 
 export default function SkillCategoryCard({
   category,
-  index = 0,
   isFullWidth = false,
   selectedSkill,
   onSelectSkill,
@@ -23,18 +21,8 @@ export default function SkillCategoryCard({
   const SubIcon = meta.subIcon;
 
   return (
-    <Reveal
-      y={18}
-      duration={0.45}
-      delay={index * 0.07}
-      amount={0.15}
-      className={`h-full ${isFullWidth ? 'md:col-span-2' : ''}`}
-    >
-      <Card
-        spotlight
-        hover
-        className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7 transition-all duration-300 hover:border-accent-primary/40"
-      >
+    <div className={`h-full ${isFullWidth ? 'md:col-span-2' : ''}`}>
+      <Card className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7">
         <div>
           {/* Header of Category */}
           <div className="flex items-center justify-between gap-3 mb-4">
@@ -63,17 +51,11 @@ export default function SkillCategoryCard({
                 )}
               </div>
             </div>
-
-            {meta.badge && (
-              <span className="shrink-0 rounded-full border border-default bg-surface/80 px-2.5 py-0.5 text-xs font-medium text-muted">
-                {meta.badge}
-              </span>
-            )}
           </div>
 
           {/* Interactive Skill Chips */}
           {category.items && category.items.length > 0 && (
-            <div className="mt-5 flex flex-wrap gap-2 border-t border-default/50 pt-4">
+            <div className="mt-5 flex flex-wrap gap-2">
               {category.items.map((item) => {
                 const SkillIcon = item.icon;
                 const isSelected = selectedSkill?.name === item.name;
@@ -102,7 +84,7 @@ export default function SkillCategoryCard({
                   >
                     {SkillIcon ? (
                       <SkillIcon
-                        className="h-3.5 w-3.5 shrink-0 transition-transform duration-200 group-hover/chip:scale-115"
+                        className="h-3.5 w-3.5 shrink-0"
                         style={{ color: isSelected ? 'inherit' : brandColor }}
                         aria-hidden="true"
                       />
@@ -115,10 +97,8 @@ export default function SkillCategoryCard({
                     {/* Small count pill for demonstrated skills */}
                     {projectCount > 0 && (
                       <span
-                        className={`ml-0.5 rounded-full px-1.5 py-0.2 text-xs font-semibold ${
-                          isSelected
-                            ? 'bg-accent-primary text-white'
-                            : 'bg-surface text-muted group-hover/chip:text-primary'
+                        className={`text-xs font-semibold ${
+                          isSelected ? 'text-accent-primary' : 'text-muted'
                         }`}
                       >
                         {projectCount}
@@ -130,15 +110,7 @@ export default function SkillCategoryCard({
             </div>
           )}
         </div>
-
-        {/* Footer Hint */}
-        <div className="mt-4 pt-3 border-t border-default/30 flex items-center justify-between text-xs text-muted">
-          <span>{t('skills.clickSkillHint', {}, 'Pick a skill to see its projects')}</span>
-          <span className="text-accent-secondary font-medium">
-            {t('common.interactive', {}, 'Interactive')}
-          </span>
-        </div>
       </Card>
-    </Reveal>
+    </div>
   );
 }

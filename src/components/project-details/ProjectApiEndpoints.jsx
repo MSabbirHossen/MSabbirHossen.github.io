@@ -95,7 +95,7 @@ const ProjectApiEndpoints = ({ endpoints }) => {
       : t('projectDetails.endpointCountPlural', { count: endpoints.length });
 
   return (
-    <Card spotlight hover className="space-y-4 border-default p-5 sm:p-6">
+    <Card className="space-y-4 border-default p-5 sm:p-6">
       <div className="flex items-center justify-between border-b border-default/50 pb-3">
         <div className="flex items-center gap-2.5">
           <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-accent-primary/10 text-accent-primary">

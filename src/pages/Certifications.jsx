@@ -4,10 +4,8 @@ import { Link } from 'react-router-dom';
 import {
   FaArrowLeft,
   FaArrowRight,
-  FaAward,
   FaBriefcase,
   FaCertificate,
-  FaCheckCircle,
   FaCode,
   FaExternalLinkAlt,
   FaGitAlt,
@@ -18,9 +16,9 @@ import {
 
 import { portfolioData } from '../data';
 import Typography from '../components/common/Typography';
-import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
+import TagList from '../components/common/TagList';
 import Reveal from '../components/animations/Reveal';
 import { useTranslation } from '../i18n';
 
@@ -174,46 +172,35 @@ export default function CertificationsPage() {
 
         {/* Highlights Ribbon */}
         <Reveal delay={0.2}>
-          <div className="mb-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <Card spotlight hover className="flex items-center gap-4 border-default p-4 sm:p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent-primary/10 text-accent-primary">
-                <FaLaptopCode className="h-6 w-6" aria-hidden="true" />
-              </div>
+          <div className="mb-10 grid grid-cols-1 gap-5 border-y border-slate-300 dark:border-slate-800 py-5 sm:grid-cols-3">
+            <div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-primary truncate">
-                  {t('certifications.ribbonMern')}
-                </p>
-                <p className="text-xs text-muted truncate">{t('certifications.ribbonMernDesc')}</p>
+                <p className="text-base font-bold text-primary">{t('certifications.ribbonMern')}</p>
+                <p className="mt-1 text-sm text-muted">{t('certifications.ribbonMernDesc')}</p>
               </div>
-            </Card>
+            </div>
 
-            <Card spotlight hover className="flex items-center gap-4 border-default p-4 sm:p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent-secondary/10 text-accent-secondary">
-                <FaAward className="h-6 w-6" aria-hidden="true" />
-              </div>
+            <div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-primary truncate">
+                <p className="text-base font-bold text-primary">
                   {t('certifications.ribbonCredentials', { count: certifications.length })}
                 </p>
-                <p className="text-xs text-muted truncate">
+                <p className="mt-1 text-sm text-muted">
                   {t('certifications.ribbonCredentialsDesc')}
                 </p>
               </div>
-            </Card>
+            </div>
 
-            <Card spotlight hover className="flex items-center gap-4 border-default p-4 sm:p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-400">
-                <FaCheckCircle className="h-6 w-6" aria-hidden="true" />
-              </div>
+            <div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-primary truncate">
+                <p className="text-base font-bold text-primary">
                   {t('certifications.ribbonVerifiable')}
                 </p>
-                <p className="text-xs text-muted truncate">
+                <p className="mt-1 text-sm text-muted">
                   {t('certifications.ribbonVerifiableDesc')}
                 </p>
               </div>
-            </Card>
+            </div>
           </div>
         </Reveal>
 
@@ -234,17 +221,13 @@ export default function CertificationsPage() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`inline-flex items-center gap-2 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary ${
                     isActive
-                      ? 'bg-accent-primary text-white shadow-md shadow-accent-primary/25'
+                      ? 'bg-accent-primary-dark text-white'
                       : 'border border-default bg-surface/70 text-secondary hover:border-accent-primary/40 hover:bg-surface hover:text-primary'
                   }`}
                   aria-pressed={isActive}
                 >
                   <span>{cat.label}</span>
-                  <span
-                    className={`rounded-full px-1.5 py-0.2 text-xs font-bold ${
-                      isActive ? 'bg-white/20 text-white' : 'bg-surface-hover text-muted'
-                    }`}
-                  >
+                  <span className={`text-xs font-bold ${isActive ? 'text-white' : 'text-muted'}`}>
                     {count}
                   </span>
                 </button>
@@ -267,11 +250,7 @@ export default function CertificationsPage() {
                 duration={0.4}
                 className="h-full"
               >
-                <Card
-                  spotlight
-                  hover
-                  className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7 transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-                >
+                <Card className="flex h-full flex-col justify-between overflow-hidden border-default p-6 sm:p-7">
                   <div>
                     {/* Header Row */}
                     <div className="mb-4 flex items-start justify-between gap-4">
@@ -281,9 +260,9 @@ export default function CertificationsPage() {
                         </div>
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-2 mb-1">
-                            <Badge variant="primary" className="text-xs font-semibold">
+                            <span className="text-xs font-semibold text-accent-primary">
                               {badgeLabel}
-                            </Badge>
+                            </span>
                             <span className="text-xs text-muted font-medium">{cert.date}</span>
                           </div>
                           <Typography
@@ -311,17 +290,7 @@ export default function CertificationsPage() {
                     )}
 
                     {cert.skills && cert.skills.length > 0 && (
-                      <div className="mt-4 flex flex-wrap gap-1.5 border-t border-default/40 pt-4">
-                        {cert.skills.map((skill) => (
-                          <span
-                            key={skill}
-                            className="inline-flex items-center gap-1 rounded-lg border border-default bg-surface/80 px-2.5 py-1 text-xs font-medium text-secondary"
-                          >
-                            <FaCheckCircle className="h-3 w-3 text-accent-secondary" />
-                            {skill}
-                          </span>
-                        ))}
-                      </div>
+                      <TagList items={cert.skills} className="mt-4" />
                     )}
                   </div>
 
@@ -340,7 +309,6 @@ export default function CertificationsPage() {
                         size="sm"
                         icon={FaExternalLinkAlt}
                         iconPosition="right"
-                        className="shadow-sm shadow-accent-primary/20"
                       >
                         {t('common.verifyCredential')}
                       </Button>
@@ -386,9 +354,7 @@ export default function CertificationsPage() {
               size="md"
               icon={FaArrowRight}
               iconPosition="right"
-              className={`w-full sm:w-auto shadow-md shadow-accent-primary/20 ${
-                isRTL ? '[&>svg]:rotate-180' : ''
-              }`}
+              className={`w-full sm:w-auto ${isRTL ? '[&>svg]:rotate-180' : ''}`}
             >
               {t('certifications.crossFeaturedProjects')}
             </Button>

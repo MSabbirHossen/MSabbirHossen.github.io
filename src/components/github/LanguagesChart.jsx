@@ -1,10 +1,7 @@
-import { motion, useReducedMotion } from 'framer-motion';
 import Typography from '../common/Typography';
 import Card from '../common/Card';
 
 export default function LanguagesChart({ languages }) {
-  const shouldReduceMotion = useReducedMotion();
-
   if (!languages?.length) return null;
 
   const total = languages.reduce((sum, lang) => sum + lang.count, 0);
@@ -29,11 +26,7 @@ export default function LanguagesChart({ languages }) {
         Top Languages
       </Typography>
 
-      <Card
-        spotlight
-        hover
-        className="space-y-5 border-default p-6 sm:p-7 transition-all duration-300 hover:border-accent-primary/40 hover:shadow-lg hover:shadow-accent-primary/5"
-      >
+      <Card className="space-y-5 border-default p-6 sm:p-7">
         <div className="mb-4 border-b border-default/40 pb-3.5">
           <Typography variant="subtitle" className="font-semibold text-primary">
             Language Distribution
@@ -44,7 +37,7 @@ export default function LanguagesChart({ languages }) {
           </Typography>
         </div>
 
-        {languages.map((lang, index) => {
+        {languages.map((lang) => {
           const percent = (lang.count / total) * 100;
 
           return (
@@ -77,16 +70,9 @@ export default function LanguagesChart({ languages }) {
               </div>
 
               <div className="h-2.5 overflow-hidden rounded-full bg-surface/80 border border-default/30">
-                <motion.div
-                  initial={shouldReduceMotion ? false : { width: 0 }}
-                  whileInView={{ width: `${percent}%` }}
-                  viewport={{ once: true }}
-                  transition={{
-                    duration: shouldReduceMotion ? 0 : 0.8,
-                    delay: shouldReduceMotion ? 0 : index * 0.1,
-                    ease: 'easeOut',
-                  }}
+                <div
                   style={{
+                    width: `${percent}%`,
                     backgroundColor: colors[lang.name] || '#3B82F6',
                   }}
                   className="h-full rounded-full"

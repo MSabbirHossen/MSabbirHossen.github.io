@@ -54,10 +54,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
         `Evidence and project applications for ${selectedSkill.name}`
       )}
     >
-      <Card
-        spotlight
-        className="relative overflow-hidden border-accent-primary/40 bg-surface/95 p-6 sm:p-8 shadow-2xl shadow-accent-primary/10"
-      >
+      <Card className="relative overflow-hidden border-accent-primary/40 bg-surface/95 p-6 sm:p-8 shadow-2xl shadow-accent-primary/10">
         {/* Top Header of Evidence Panel */}
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-default/50 pb-5">
           <div className="flex items-center gap-3.5 min-w-0">

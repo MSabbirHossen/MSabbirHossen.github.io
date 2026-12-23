@@ -13,6 +13,10 @@ export default function Typography({ variant = 'body', as, children, className =
     lead: 'text-secondary text-lg leading-relaxed sm:text-xl',
   };
 
+  // A size passed by the caller replaces the subtitle's responsive sizes.
+  const hasOwnSize = /(^|\s)text-(xs|sm|base|lg|xl|\dxl)\b/.test(className);
+  if (hasOwnSize) styles.subtitle = 'text-secondary font-medium';
+
   const semanticTag = as || (variant in styles ? variant : 'p');
   const Tag = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6'].includes(semanticTag) ? semanticTag : 'p';
   return (

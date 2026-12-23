@@ -33,7 +33,7 @@ export default function Logo({ size = 'md', showText = true, showTitle = false, 
     <div className={`inline-flex items-center gap-3 select-none group ${className}`}>
       {/* Visual Logo Emblem */}
       <div
-        className={`relative ${sizeClasses.box} flex items-center justify-center shrink-0 overflow-hidden border border-accent-primary/25 bg-linear-to-br from-accent-primary/15 via-surface to-accent-secondary/15 shadow-sm shadow-accent-primary/10 transition-all duration-300 group-hover:border-accent-primary/50 group-hover:shadow-[0_0_22px_rgba(99,102,241,0.35)] group-hover:scale-105`}
+        className={`relative ${sizeClasses.box} flex items-center justify-center shrink-0 overflow-hidden border border-accent-primary/25 bg-linear-to-br from-accent-primary/15 via-surface to-accent-secondary/15 transition-all duration-300 group-hover:border-accent-primary/50`}
         aria-hidden="true"
       >
         {/* Subtle background ambient mesh glow */}
@@ -44,7 +44,7 @@ export default function Logo({ size = 'md', showText = true, showTitle = false, 
           viewBox="0 0 36 36"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className={`${sizeClasses.svg} relative z-10 transition-transform duration-300 group-hover:scale-110`}
+          className={`${sizeClasses.svg} relative z-10`}
         >
           <defs>
             <linearGradient id="logoGradPrimary" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -88,7 +88,7 @@ export default function Logo({ size = 'md', showText = true, showTitle = false, 
           />
 
           {/* Center Code Dot / Pulse */}
-          <circle cx="18" cy="18" r="1" fill="#67e8f9" className="animate-pulse" />
+          <circle cx="18" cy="18" r="1" fill="#67e8f9" className="" />
         </svg>
       </div>
 

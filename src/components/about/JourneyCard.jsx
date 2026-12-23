@@ -11,7 +11,7 @@ export default function JourneyCard({ journey }) {
         {t('about.journeyTitle', {}, 'My Journey')}
       </Typography>
 
-      <Typography variant="body" className="leading-8 text-secondary md:text-justify">
+      <Typography variant="body" className="leading-8 text-secondary">
         {journey}
       </Typography>
     </Card>

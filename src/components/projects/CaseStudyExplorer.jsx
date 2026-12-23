@@ -4,6 +4,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { FaArrowRight, FaCheckCircle, FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
 
 import Card from '../common/Card';
+import TagList from '../common/TagList';
 import Button from '../common/Button';
 import ProjectStatusBadge from './ProjectStatusBadge';
 import { localize } from '../../lib/localize';
@@ -114,7 +115,7 @@ export default function CaseStudyExplorer({ projects }) {
               onClick={() => selectProject(index)}
               className={`min-w-60 cursor-pointer rounded-2xl border p-4 text-start transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary lg:min-w-0 ${
                 selected
-                  ? 'border-accent-primary/60 bg-surface shadow-lg shadow-accent-primary/10'
+                  ? 'border-accent-primary/60 bg-surface'
                   : 'border-default bg-surface/60 hover:border-accent-primary/40'
               }`}
             >
@@ -218,16 +219,7 @@ export default function CaseStudyExplorer({ projects }) {
             </AnimatePresence>
           </div>
 
-          <div className="mt-6 flex flex-wrap gap-2">
-            {(project.technologies ?? []).slice(0, 7).map((tech) => (
-              <span
-                key={tech.name}
-                className="rounded-full border border-default bg-surface/80 px-3 py-1 font-mono text-xs text-secondary"
-              >
-                {tech.name}
-              </span>
-            ))}
-          </div>
+          <TagList items={project.technologies?.slice(0, 7)} className="mt-6" />
 
           <div className="mt-7 flex flex-wrap gap-3">
             <Button
@@ -237,7 +229,6 @@ export default function CaseStudyExplorer({ projects }) {
               size="md"
               icon={FaArrowRight}
               iconPosition={isRTL ? 'left' : 'right'}
-              className="shadow-lg shadow-accent-primary/20"
             >
               {t('interactive.caseStudy.readFull', {}, 'Read the full case study')}
             </Button>

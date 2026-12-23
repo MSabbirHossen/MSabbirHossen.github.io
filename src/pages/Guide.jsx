@@ -39,27 +39,25 @@ import { usePortfolioGuide } from '../contexts/PortfolioGuideContext';
 import { useTranslation } from '../i18n';
 
 const GUIDE_SECTIONS = [
-  { id: 'welcome', title: '01. Welcome & Introduction', icon: FaCompass, badge: 'Overview' },
-  { id: 'quick-start', title: '02. Quick Start Paths', icon: FaRocket, badge: 'Fast Track' },
-  { id: 'navigation', title: '03. Navigating the Portfolio', icon: FaRoute, badge: 'Structure' },
-  { id: 'projects', title: '04. Discovering Projects', icon: FaCode, badge: 'Case Studies' },
-  { id: 'skills', title: '05. Skills & Technologies', icon: FaLaptopCode, badge: 'Tech Stack' },
+  { id: 'welcome', title: '01. Welcome & Introduction', icon: FaCompass },
+  { id: 'quick-start', title: '02. Quick Start Paths', icon: FaRocket },
+  { id: 'navigation', title: '03. Navigating the Portfolio', icon: FaRoute },
+  { id: 'projects', title: '04. Discovering Projects', icon: FaCode },
+  { id: 'skills', title: '05. Skills & Technologies', icon: FaLaptopCode },
   {
     id: 'background',
     title: '06. Background & Credentials',
     icon: FaGraduationCap,
-    badge: 'Timeline',
   },
-  { id: 'interactive', title: '07. Interactive Features', icon: FaSlidersH, badge: 'Tools' },
-  { id: 'contact', title: '08. Contact & Communication', icon: FaWhatsapp, badge: 'Connect' },
-  { id: 'faq', title: '09. Frequently Asked Questions', icon: FaQuestionCircle, badge: 'FAQ' },
+  { id: 'interactive', title: '07. Interactive Features', icon: FaSlidersH },
+  { id: 'contact', title: '08. Contact & Communication', icon: FaWhatsapp },
+  { id: 'faq', title: '09. Frequently Asked Questions', icon: FaQuestionCircle },
   {
     id: 'accessibility',
     title: '10. Accessibility & Tips',
     icon: FaUniversalAccess,
-    badge: 'A11y',
   },
-  { id: 'troubleshooting', title: '11. Troubleshooting', icon: FaTools, badge: 'Support' },
+  { id: 'troubleshooting', title: '11. Troubleshooting', icon: FaTools },
 ];
 
 function Accordion({ title, children, defaultOpen = false, badge = null, icon: Icon = null }) {
@@ -229,7 +227,6 @@ export default function GuidePage() {
               icon={FaCompass}
               onClick={() => openGuide(0)}
               title="Launch Guided Onboarding Tour (8 Steps)"
-              className="shadow-sm shadow-accent-primary/20"
             >
               {t('guide.startTour')}
             </Button>
@@ -280,7 +277,7 @@ export default function GuidePage() {
               </div>
 
               {/* Fast Jump Card */}
-              <Card spotlight className="shrink-0 border-default p-5 lg:w-80">
+              <Card className="shrink-0 border-default p-5 lg:w-80">
                 <p className="text-xs font-bold uppercase tracking-wider text-muted mb-3">
                   Quick Navigation
                 </p>
@@ -291,7 +288,7 @@ export default function GuidePage() {
                     variant="primary"
                     size="sm"
                     icon={FaUserTie}
-                    className="w-full justify-start text-xs shadow-sm shadow-accent-primary/20"
+                    className="w-full justify-start text-xs"
                   >
                     Recruiter summary
                   </Button>
@@ -347,7 +344,7 @@ export default function GuidePage() {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Table of Contents Sticky Sidebar */}
           <aside className="lg:col-span-4 xl:col-span-3">
-            <Card spotlight className="lg:sticky lg:top-24 space-y-4 border-default p-5 shadow-lg">
+            <Card className="lg:sticky lg:top-24 space-y-4 border-default p-5 shadow-lg">
               <div className="flex items-center justify-between border-b border-default pb-3">
                 <span className="text-xs font-bold uppercase tracking-wider text-muted">
                   Guide Sections
@@ -369,7 +366,7 @@ export default function GuidePage() {
                       onClick={() => scrollToSection(sec.id)}
                       className={`flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left text-xs font-semibold transition-all ${
                         isActive
-                          ? 'bg-accent-primary text-white shadow-sm'
+                          ? 'bg-accent-primary-dark text-white shadow-sm'
                           : 'text-secondary hover:bg-surface-hover hover:text-primary'
                       }`}
                     >
@@ -377,13 +374,6 @@ export default function GuidePage() {
                         <Icon className="h-3.5 w-3.5 shrink-0" />
                         <span className="truncate">{sec.title}</span>
                       </div>
-                      <span
-                        className={`text-xs rounded px-1.5 py-0.5 font-mono ${
-                          isActive ? 'bg-white/20 text-white' : 'bg-surface-hover text-muted'
-                        }`}
-                      >
-                        {sec.badge}
-                      </span>
                     </button>
                   );
                 })}
@@ -395,7 +385,7 @@ export default function GuidePage() {
                   size="sm"
                   icon={FaCompass}
                   onClick={() => openGuide(0)}
-                  className="w-full text-xs shadow-sm shadow-accent-primary/20"
+                  className="w-full text-xs"
                 >
                   Start Interactive Tour
                 </Button>
@@ -436,20 +426,20 @@ export default function GuidePage() {
                   </p>
                   <p>Every project here has a live demo and public source code.</p>
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 pt-2">
-                    <Card spotlight hover className="border-default p-4">
+                    <Card className="border-default p-4">
                       <h4 className="mt-2 text-xs font-bold text-primary">Projects</h4>
                       <p className="mt-1 text-xs text-muted">
                         Eight web apps, from small React builds to two monorepos.
                       </p>
                     </Card>
-                    <Card spotlight hover className="border-default p-4">
+                    <Card className="border-default p-4">
                       <h4 className="mt-2 text-xs font-bold text-primary">Security</h4>
                       <p className="mt-1 text-xs text-muted">
                         Server-checked logins, edit-conflict protection and cleaned audit logs in
                         Report BD.
                       </p>
                     </Card>
-                    <Card spotlight hover className="border-default p-4">
+                    <Card className="border-default p-4">
                       <h4 className="mt-2 text-xs font-bold text-primary">Stack</h4>
                       <p className="mt-1 text-xs text-muted">
                         React 19, TypeScript, Node.js/Express, MongoDB Atlas, and Tailwind CSS v4.
@@ -477,11 +467,7 @@ export default function GuidePage() {
 
                 <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   {/* Interactive Guided Tour Card */}
-                  <Card
-                    spotlight
-                    hover
-                    className="flex flex-col justify-between border-default p-5"
-                  >
+                  <Card className="flex flex-col justify-between border-default p-5">
                     <div className="space-y-2">
                       <span className="inline-block rounded-full bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-0.5 text-xs font-bold text-indigo-400">
                         Interactive Onboarding
@@ -497,7 +483,7 @@ export default function GuidePage() {
                         size="sm"
                         icon={FaCompass}
                         onClick={() => openGuide(0)}
-                        className="w-full text-xs shadow-sm shadow-accent-primary/20"
+                        className="w-full text-xs"
                       >
                         Start Guided Tour
                       </Button>
@@ -505,11 +491,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Recruiter Fast Track */}
-                  <Card
-                    spotlight
-                    hover
-                    className="flex flex-col justify-between border-default p-5"
-                  >
+                  <Card className="flex flex-col justify-between border-default p-5">
                     <div className="space-y-2">
                       <span className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 text-xs font-bold text-emerald-500">
                         2-Minute Skim
@@ -542,11 +524,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Technical Architect Path */}
-                  <Card
-                    spotlight
-                    hover
-                    className="flex flex-col justify-between border-default p-5"
-                  >
+                  <Card className="flex flex-col justify-between border-default p-5">
                     <div className="space-y-2">
                       <span className="inline-block rounded-full bg-sky-500/10 border border-sky-500/20 px-2.5 py-0.5 text-xs font-bold text-sky-400">
                         5-Minute Deep Dive
@@ -583,11 +561,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Credentials & Timeline */}
-                  <Card
-                    spotlight
-                    hover
-                    className="flex flex-col justify-between border-default p-5"
-                  >
+                  <Card className="flex flex-col justify-between border-default p-5">
                     <div className="space-y-2">
                       <span className="inline-block rounded-full bg-amber-500/10 border border-amber-500/20 px-2.5 py-0.5 text-xs font-bold text-amber-500">
                         3-Minute Review
@@ -834,7 +808,7 @@ export default function GuidePage() {
 
                 <div className="space-y-6 mt-4">
                   {/* Report BD Showcase Card */}
-                  <Card spotlight hover className="border-default p-6">
+                  <Card className="border-default p-6">
                     <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
                       <div className="space-y-2">
                         <div className="flex items-center gap-2 flex-wrap">
@@ -939,7 +913,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* ETA Showcase Card */}
-                  <Card spotlight hover className="border-default p-6">
+                  <Card className="border-default p-6">
                     <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
                       <div className="space-y-2">
                         <div className="flex items-center gap-2 flex-wrap">
@@ -1041,7 +1015,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Life OS Showcase Card (Featured 03) */}
-                  <Card spotlight hover className="border-default p-6">
+                  <Card className="border-default p-6">
                     <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
                       <div className="space-y-2">
                         <div className="flex items-center gap-2 flex-wrap">
@@ -1167,12 +1141,7 @@ export default function GuidePage() {
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
                   {skills.map((category) => (
-                    <Card
-                      key={category.category}
-                      spotlight
-                      hover
-                      className="border-default p-5 space-y-3"
-                    >
+                    <Card key={category.category} className="border-default p-5 space-y-3">
                       <div className="flex items-center justify-between">
                         <h3 className="text-sm font-bold text-primary">{category.category}</h3>
                         <span className="text-xs font-semibold text-muted bg-surface-hover px-2 py-0.5 rounded">
@@ -1214,7 +1183,7 @@ export default function GuidePage() {
 
                 <div className="space-y-4 mt-4">
                   {/* Academic Record */}
-                  <Card spotlight hover className="border-default p-5 space-y-3">
+                  <Card className="border-default p-5 space-y-3">
                     <div className="flex items-start justify-between">
                       <div>
                         <h3 className="text-sm font-bold text-primary">Academic Foundation</h3>
@@ -1243,7 +1212,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Community Leadership */}
-                  <Card spotlight hover className="border-default p-5 space-y-3">
+                  <Card className="border-default p-5 space-y-3">
                     <div className="flex items-start justify-between">
                       <div>
                         <h3 className="text-sm font-bold text-primary">
@@ -1275,7 +1244,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Verified Certifications */}
-                  <Card spotlight hover className="border-default p-5 space-y-3">
+                  <Card className="border-default p-5 space-y-3">
                     <div className="flex items-start justify-between">
                       <div>
                         <h3 className="text-sm font-bold text-primary">Course certificates</h3>
@@ -1323,7 +1292,7 @@ export default function GuidePage() {
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
                   {/* Guided Tour Feature */}
-                  <Card spotlight hover className="border-default p-5 space-y-2.5">
+                  <Card className="border-default p-5 space-y-2.5">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <FaCompass className="h-4 w-4 text-accent-primary" />
                       <span>Interactive Guided Tour (8 Steps)</span>
@@ -1336,7 +1305,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* Theme System */}
-                  <Card spotlight hover className="border-default p-5 space-y-2.5">
+                  <Card className="border-default p-5 space-y-2.5">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <FaSun className="h-4 w-4 text-amber-500" />
                       <span>Theme System (Dark / Light / System)</span>
@@ -1348,7 +1317,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* AI Assistant */}
-                  <Card spotlight hover className="border-default p-5 space-y-2.5">
+                  <Card className="border-default p-5 space-y-2.5">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <HiSparkles className="h-4 w-4 text-accent-primary" />
                       <span>Portfolio guide (Ctrl+K)</span>
@@ -1360,7 +1329,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* GitHub stats */}
-                  <Card spotlight hover className="border-default p-5 space-y-2.5">
+                  <Card className="border-default p-5 space-y-2.5">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <FaGithub className="h-4 w-4 text-purple-400" />
                       <span>GitHub Analytics Engine</span>
@@ -1373,7 +1342,7 @@ export default function GuidePage() {
                   </Card>
 
                   {/* llms.txt */}
-                  <Card spotlight hover className="border-default p-5 space-y-2.5 sm:col-span-2">
+                  <Card className="border-default p-5 space-y-2.5 sm:col-span-2">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <HiMiniBolt className="h-4 w-4 text-emerald-400" />
                       <span>Machine-Readable /llms.txt</span>
@@ -1577,7 +1546,7 @@ export default function GuidePage() {
                 <p className="text-sm text-secondary">Shortcuts and accessibility features:</p>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
-                  <Card spotlight hover className="border-default p-5 space-y-3">
+                  <Card className="border-default p-5 space-y-3">
                     <div className="flex items-center gap-2 font-bold text-sm text-primary">
                       <FaKeyboard className="h-4 w-4 text-accent-primary" />
                       <span>Keyboard Navigation Shortcuts</span>
@@ -1610,7 +1579,7 @@ export default function GuidePage() {
                     </ul>
                   </Card>
 
-                  <Card spotlight hover className="border-default p-5 space-y-3">
+                  <Card className="border-default p-5 space-y-3">
                     <div className="flex items-center gap-2 font-bold text-sm text-primary">
                       <FaEye className="h-4 w-4 text-emerald-500" />
                       <span>Inclusive UX Design</span>

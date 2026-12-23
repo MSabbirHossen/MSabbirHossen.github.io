@@ -28,6 +28,7 @@ import { portfolioData } from '../data';
 import Typography from '../components/common/Typography';
 import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
+import TagList from '../components/common/TagList';
 import Card from '../components/common/Card';
 import Reveal from '../components/animations/Reveal';
 import { useTranslation } from '../i18n';
@@ -355,7 +356,6 @@ export default function DeveloperPage() {
                   onClick={() =>
                     window.open('https://wa.me/8801773511874', '_blank', 'noopener,noreferrer')
                   }
-                  className="shadow-sm shadow-accent-primary/20"
                 >
                   WhatsApp
                 </Button>
@@ -388,20 +388,17 @@ export default function DeveloperPage() {
 
         {/* Hero Showcase Card */}
         <Reveal delay={0.25}>
-          <Card
-            spotlight
-            className="relative mb-12 overflow-hidden rounded-3xl border border-accent-primary/25 bg-gradient-to-br from-accent-primary/10 via-surface to-surface p-6 sm:p-8 shadow-xl shadow-black/5"
-          >
+          <Card className="relative mb-12 overflow-hidden rounded-3xl border border-accent-primary/25 bg-gradient-to-br from-accent-primary/10 via-surface to-surface p-6 sm:p-8 shadow-xl shadow-black/5">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
                 <div className="relative shrink-0">
-                  <div className="flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-3xl bg-gradient-to-tr from-accent-primary via-indigo-600 to-purple-600 p-0.5 shadow-lg shadow-accent-primary/20">
+                  <div className="flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-3xl bg-gradient-to-tr from-accent-primary via-indigo-600 to-purple-600 p-0.5">
                     <div className="flex h-full w-full items-center justify-center rounded-[22px] bg-surface text-2xl font-extrabold text-primary sm:text-3xl">
                       MS
                     </div>
                   </div>
                   <span
-                    className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-surface bg-emerald-500 animate-pulse"
+                    className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-surface bg-emerald-500"
                     title={t('common.online', {}, 'Online')}
                   />
                 </div>
@@ -421,7 +418,7 @@ export default function DeveloperPage() {
                     >
                       Part-Time Coder
                     </Badge>
-                    <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-500">
+                    <span className="inline-flex items-center gap-1 text-sm font-semibold text-emerald-500">
                       <HiMiniShieldCheck className="h-3.5 w-3.5" /> Available for Hire
                     </span>
                   </div>
@@ -448,9 +445,9 @@ export default function DeveloperPage() {
                       href="https://wa.me/8801773511874"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-default bg-surface/80 px-2.5 py-1 text-primary transition-colors hover:border-[#25D366]/40 hover:text-[#25D366]"
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-default bg-surface/80 px-2.5 py-1 text-primary transition-colors hover:border-[#25D366]/40 hover:text-whatsapp"
                     >
-                      <FaWhatsapp className="h-3 w-3 text-[#25D366]" />
+                      <FaWhatsapp className="h-3 w-3 text-whatsapp" />
                       <span>WhatsApp: +8801773511874</span>
                     </a>
                     <a
@@ -502,18 +499,11 @@ export default function DeveloperPage() {
             </div>
 
             {/* Core Toolkit Chips */}
-            <div className="mt-6 border-t border-default/70 pt-5 flex flex-wrap items-center gap-2 text-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-muted mr-1">
+            <div className="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-default/70 pt-5">
+              <span className="text-sm font-semibold text-primary">
                 {t('developer.coreToolkitTitle')}:
               </span>
-              {CORE_TOOLKIT.map((tech) => (
-                <span
-                  key={tech}
-                  className="rounded-xl border border-default bg-surface/80 px-2.5 py-1 text-xs font-semibold text-secondary"
-                >
-                  {tech}
-                </span>
-              ))}
+              <TagList items={CORE_TOOLKIT} />
             </div>
           </Card>
         </Reveal>
@@ -548,7 +538,7 @@ export default function DeveloperPage() {
                       onClick={() => setFilterCategory(cat.id)}
                       className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-bold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary ${
                         isActive
-                          ? 'bg-accent-primary text-white shadow-md shadow-accent-primary/20'
+                          ? 'bg-accent-primary-dark text-white'
                           : 'text-secondary hover:text-primary hover:bg-surface'
                       }`}
                     >
@@ -567,7 +557,6 @@ export default function DeveloperPage() {
               return (
                 <Reveal key={item.name} delay={0.05 * (index % 6)}>
                   <Card
-                    spotlight
                     hover
                     className="flex h-full flex-col justify-between border-default transition-all duration-200 hover:border-accent-primary/40 p-5"
                   >
@@ -671,7 +660,7 @@ export default function DeveloperPage() {
         <Reveal delay={0.35}>
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
             {/* Vision & Info Card */}
-            <Card spotlight className="border-default p-6 lg:col-span-1" hover={false}>
+            <Card className="border-default p-6 lg:col-span-1" hover={false}>
               <div className="space-y-4 text-xs font-medium leading-relaxed text-secondary">
                 <div className="flex items-center gap-2">
                   <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-accent-primary/10 text-accent-primary">
@@ -699,13 +688,13 @@ export default function DeveloperPage() {
             </Card>
 
             {/* Direct Message Form */}
-            <Card spotlight className="border-default p-6 lg:col-span-2" hover={false}>
+            <Card className="border-default p-6 lg:col-span-2" hover={false}>
               <h3 className="text-sm font-bold text-primary">{t('developer.sendFeedbackTitle')}</h3>
               <p className="mt-0.5 text-xs text-muted">{t('developer.sendFeedbackDesc')}</p>
 
               {feedbackSent ? (
                 <div className="my-4 flex flex-col items-center justify-center space-y-2 rounded-2xl border border-emerald-500/25 bg-emerald-500/10 p-6 text-center">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500 text-white shadow-md shadow-emerald-500/30">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500 text-white">
                     <FaCheck className="h-5 w-5" />
                   </div>
                   <h4 className="text-sm font-bold text-primary">{t('contact.openingWhatsApp')}</h4>

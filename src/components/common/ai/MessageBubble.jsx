@@ -127,7 +127,7 @@ function ResponseCard({ card, onAction }) {
               size="sm"
               variant="outline"
               icon={FaWhatsapp}
-              className="text-[#25D366] hover:border-[#25D366]/40 hover:text-[#25D366]"
+              className="text-whatsapp hover:border-[#25D366]/40 hover:text-whatsapp"
               onClick={() => onAction({ kind: 'external', target: card.whatsappUrl })}
             >
               WhatsApp
@@ -232,7 +232,9 @@ function MessageBubble({ message, onAction, showInteractiveControls = false }) {
     <article className={`flex ${isUser ? 'justify-end' : 'justify-start'}`}>
       <div
         className={`max-w-[90%] rounded-2xl px-4 py-3 text-sm leading-relaxed ${
-          isUser ? 'bg-accent-primary text-white' : 'surface border border-default text-secondary'
+          isUser
+            ? 'bg-accent-primary-dark text-white'
+            : 'surface border border-default text-secondary'
         }`}
       >
         {message.content && (
@@ -267,7 +269,7 @@ function MessageBubble({ message, onAction, showInteractiveControls = false }) {
                   onClick={() => onAction(action)}
                   className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary/35 cursor-pointer ${
                     isAction
-                      ? 'bg-accent-primary text-white hover:bg-accent-primary-dark'
+                      ? 'bg-accent-primary-dark text-white hover:bg-accent-primary-dark'
                       : 'border border-default/80 text-muted hover:border-accent-primary/40 hover:text-accent-primary'
                   }`}
                 >

@@ -44,7 +44,7 @@ export default function BackToTopButton() {
             fixed bottom-[calc(1.25rem+var(--floating-offset,0px))] left-4 rtl:left-auto rtl:right-4 z-40 sm:bottom-[calc(1.5rem+var(--floating-offset,0px))] sm:left-6 sm:rtl:right-6
             flex h-12 w-12 items-center justify-center
             rounded-full
-            bg-accent-primary text-white
+            bg-accent-primary-dark text-white
             shadow-lg
             transition-all duration-300
             hover:-translate-y-1 hover:shadow-xl

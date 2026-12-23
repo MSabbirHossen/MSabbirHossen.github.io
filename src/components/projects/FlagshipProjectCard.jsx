@@ -45,7 +45,6 @@ export default function FlagshipProjectCard({ project }) {
       className="w-full"
     >
       <Card
-        spotlight
         hover
         className="group relative overflow-hidden border-default p-6 sm:p-8 transition-all duration-300 hover:border-accent-primary/50 shadow-xl shadow-black/10"
       >
@@ -177,7 +176,6 @@ export default function FlagshipProjectCard({ project }) {
                 size="sm"
                 icon={FaArrowRight}
                 iconPosition={isRTL ? 'left' : 'right'}
-                className="shadow-md shadow-accent-primary/25"
               >
                 {t('common.caseStudy', {}, 'Case Study')}
               </Button>
