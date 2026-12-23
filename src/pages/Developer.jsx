@@ -95,9 +95,8 @@ export const DEVELOPER_CHANNELS = [
     handle: 'MSabbirHossen',
     subHandle: 'Code Repository & Monorepos',
     category: 'Platforms',
-    role: 'Open-Source & Codebase Evidence',
-    description:
-      'Inspect production monorepos, atomic git commits, automated tests, and project architectures.',
+    role: 'Source Code',
+    description: 'Source code for every project on this site.',
     link: 'https://github.com/MSabbirHossen',
     color: '#24292E',
     actionLabel: 'Visit GitHub Profile',
@@ -109,8 +108,7 @@ export const DEVELOPER_CHANNELS = [
     subHandle: 'Professional Network',
     category: 'Platforms',
     role: 'Professional Network & Career',
-    description:
-      'Career milestones, professional background, developer endorsements, and industry network connections.',
+    description: 'My professional profile and background.',
     link: 'https://www.linkedin.com/in/sabb1rhossen/',
     color: '#0A66C2',
     actionLabel: 'Connect on LinkedIn',
@@ -121,9 +119,8 @@ export const DEVELOPER_CHANNELS = [
     handle: 'msabbirhossen.github.io',
     subHandle: 'Full-Stack Showcase',
     category: 'Platforms',
-    role: 'Production Web Portfolio',
-    description:
-      'Comprehensive interactive portfolio showcase highlighting MERN stack projects, skills, education, and credentials.',
+    role: 'Portfolio Site',
+    description: 'This site: projects, skills, education and certificates.',
     link: 'https://msabbirhossen.github.io/',
     color: '#6366F1',
     actionLabel: 'Explore Homepage',
@@ -152,7 +149,7 @@ export const DEVELOPER_CHANNELS = [
     category: 'Ventures',
     role: 'Tech Training & Mentorship',
     description:
-      'Complete digital education management platform (LMS) with multi-role dashboards, interactive quizzes, video tracking, and Redux Toolkit state.',
+      'Multi-tenant academic platform with server-run exams, GPA publishing and an AI study assistant, built with Next.js 15 and Express.',
     link: 'https://eta-web-omega.vercel.app/',
     isUpcoming: false,
     color: '#0284C7',
@@ -165,8 +162,7 @@ export const DEVELOPER_CHANNELS = [
     subHandle: 'Tech Studio & Products',
     category: 'Ventures',
     role: 'Software Studio & Products',
-    description:
-      'Engineering scalable software systems, personal productivity suites, and bespoke digital solutions for intentional growth.',
+    description: 'The name I plan to use for my own software products.',
     link: null,
     isUpcoming: true,
     statusText: 'Coming Soon',
@@ -225,7 +221,6 @@ const CORE_TOOLKIT = [
   'MongoDB Atlas',
   'Tailwind CSS v4',
   'Zod Validation',
-  'Redux Toolkit',
   'TanStack Query',
   'Framer Motion',
   'Firebase Auth',
@@ -407,7 +402,7 @@ export default function DeveloperPage() {
                   </div>
                   <span
                     className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-surface bg-emerald-500 animate-pulse"
-                    title={t('common.online', {}, 'Active Developer')}
+                    title={t('common.online', {}, 'Online')}
                   />
                 </div>
 
@@ -650,7 +645,7 @@ export default function DeveloperPage() {
                           className="cursor-pointer inline-flex items-center gap-1 text-xs font-bold text-accent-primary hover:underline"
                         >
                           {copiedEmail
-                            ? t('common.copied', {}, 'Copied')
+                            ? t('common.copied', {}, 'Copied!')
                             : t('ai.copyEmail', {}, 'Copy Email')}{' '}
                           <FaCopy className="h-3 w-3" />
                         </button>
@@ -730,10 +725,10 @@ export default function DeveloperPage() {
                 <form onSubmit={handleFeedbackSubmit} className="mt-4 space-y-4">
                   <div className="flex flex-wrap gap-2">
                     {[
-                      '🚀 Project Inquiry',
-                      '🤝 Full-Time / Hire',
-                      '💡 Collaboration Idea',
-                      '💬 General Feedback',
+                      'Project Inquiry',
+                      'Full-Time / Hire',
+                      'Collaboration Idea',
+                      'General Feedback',
                     ].map((tag) => (
                       <button
                         key={tag}

@@ -16,10 +16,10 @@ const ContactForm = () => {
   const [feedbackSent, setFeedbackSent] = useState(false);
 
   const topicOptions = [
-    { key: 'topicFreelance', label: t('contact.topicFreelance'), emoji: '🤝' },
-    { key: 'topicJob', label: t('contact.topicJob'), emoji: '💼' },
-    { key: 'topicCollab', label: t('contact.topicCollab'), emoji: '🚀' },
-    { key: 'topicFeedback', label: t('contact.topicFeedback'), emoji: '💡' },
+    { key: 'topicFreelance', label: t('contact.topicFreelance') },
+    { key: 'topicJob', label: t('contact.topicJob') },
+    { key: 'topicCollab', label: t('contact.topicCollab') },
+    { key: 'topicFeedback', label: t('contact.topicFeedback') },
   ];
 
   const getWhatsAppUrl = (text, name = '', email = '') => {
@@ -43,10 +43,10 @@ const ContactForm = () => {
     setFeedbackSent(true);
   };
 
-  const handleTopicClick = (label, emoji) => {
+  const handleTopicClick = (label) => {
     setSelectedTopic(label);
     setFeedbackText((prev) => {
-      const topicPrefix = `[Topic: ${emoji} ${label}] `;
+      const topicPrefix = `[Topic: ${label}] `;
       if (!prev) return topicPrefix;
       if (/^\[Topic: [^\]]+\]\s*/.test(prev)) {
         return prev.replace(/^\[Topic: [^\]]+\]\s*/, topicPrefix);
@@ -130,14 +130,13 @@ const ContactForm = () => {
                     <button
                       key={topic.key}
                       type="button"
-                      onClick={() => handleTopicClick(topic.label, topic.emoji)}
+                      onClick={() => handleTopicClick(topic.label)}
                       className={`group flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold border transition-all duration-200 cursor-pointer ${
                         isSelected
                           ? 'bg-accent-primary/20 border-accent-primary text-primary shadow-sm shadow-accent-primary/20'
                           : 'border-default bg-surface/60 hover:bg-surface hover:border-accent-primary/40 text-secondary hover:text-primary'
                       }`}
                     >
-                      <span className="text-sm shrink-0">{topic.emoji}</span>
                       <span className="truncate">{topic.label}</span>
                     </button>
                   );

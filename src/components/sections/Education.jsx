@@ -23,7 +23,6 @@ export default function Education({ limit = 2 }) {
   return (
     <SectionWrapper
       id="education"
-      eyebrow={t('education.eyebrow')}
       title={t('education.title')}
       description={t('education.description')}
       className="mx-auto max-w-5xl px-4 sm:px-6"

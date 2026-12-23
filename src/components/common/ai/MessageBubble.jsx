@@ -35,7 +35,7 @@ function ResponseCard({ card, onAction }) {
           </ul>
         )}
         <p className="text-xs text-muted">
-          <span className="font-semibold text-secondary">{t('skills.title', {}, 'Tech')}:</span>{' '}
+          <span className="font-semibold text-secondary">{t('skills.title', {}, 'Skills')}:</span>{' '}
           {card.techStack.join(', ')}
         </p>
         <div className="flex flex-wrap gap-2 pt-1">
@@ -63,7 +63,7 @@ function ResponseCard({ card, onAction }) {
               icon={FaGithub}
               onClick={() => onAction({ kind: 'external', target: card.links.github })}
             >
-              {t('common.sourceCode', {}, 'GitHub Code')}
+              {t('common.sourceCode', {}, 'Source Code')}
             </Button>
           )}
         </div>
@@ -99,13 +99,15 @@ function ResponseCard({ card, onAction }) {
         </div>
         <div className="space-y-1 text-xs text-secondary">
           <p>
-            <span className="font-medium text-muted">{t('contact.emailHandle', {}, 'Email')}:</span>{' '}
+            <span className="font-medium text-muted">
+              {t('contact.emailHandle', {}, 'Email / Handle')}:
+            </span>{' '}
             {card.email}
           </p>
           {card.whatsapp && (
             <p>
               <span className="font-medium text-muted">
-                {t('contact.whatsAppDirect', {}, 'WhatsApp')}:
+                {t('contact.whatsAppDirect', {}, 'WhatsApp Direct')}:
               </span>{' '}
               {card.whatsapp}
             </p>
@@ -113,7 +115,7 @@ function ResponseCard({ card, onAction }) {
           {card.location && (
             <p>
               <span className="font-medium text-muted">
-                {t('contact.collabLocation', {}, 'Location')}:
+                {t('contact.collabLocation', {}, 'Remote Worldwide or On-Site Relocation')}:
               </span>{' '}
               {card.location}
             </p>
@@ -173,7 +175,7 @@ function ResponseCard({ card, onAction }) {
             icon={FaExternalLinkAlt}
             onClick={() => onAction({ kind: 'external', target: card.link })}
           >
-            {t('common.verifyCredential', {}, 'Verify Credential')}
+            {t('common.verifyCredential', {}, 'View certificate')}
           </Button>
         )}
       </Card>
@@ -184,13 +186,13 @@ function ResponseCard({ card, onAction }) {
     return (
       <Card className="mt-3 space-y-2 border-default p-4" hover={false}>
         <p className="text-sm font-semibold text-primary">
-          {card.title} {t('ai.quickArchitecture', {}, 'Backend Architecture')}
+          {card.title} {t('ai.quickArchitecture', {}, 'Architecture')}
         </p>
         <p className="text-xs text-secondary">{card.stack.join(', ')}</p>
         {!!card.endpoints?.length && (
           <div className="pt-1">
             <p className="text-xs font-semibold text-muted">
-              {t('projectDetails.apiSurface', {}, 'Sample API Endpoints')}:
+              {t('projectDetails.apiSurface', {}, 'API Surface')}:
             </p>
             <ul className="mt-1 space-y-1 font-mono text-xs text-secondary">
               {card.endpoints.map((endpoint) => (

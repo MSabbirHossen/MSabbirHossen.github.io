@@ -17,7 +17,7 @@ export const etaProject = {
   title: 'Exploratory Training Academy (ETA)',
   category: 'Full-Stack EdTech Monorepo',
   overview:
-    'An enterprise-grade, multi-tenant academic and training operating system consolidating curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") into a unified Turborepo monorepo.',
+    'A multi-tenant academic and training platform covering curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") in one Turborepo monorepo.',
   // One-sentence summary for the recruiter dossier (condensed from overview).
   summary:
     'A multi-tenant academic platform in a Turborepo monorepo: curriculum planning, server-authoritative exams, GPA publishing, guardian monitoring and bilingual English/Arabic (RTL) UI.',

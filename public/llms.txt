@@ -1,10 +1,10 @@
 # Md. Sabbir Hossen - Junior MERN Stack Developer
 
-Junior MERN Stack Developer building responsive, secure, and production-ready web applications.
+Junior MERN stack developer in Madinah.
 
 ## About
 
-Computer Science student at the Islamic University of Madinah engineering practical web applications with React 19, TypeScript, Node.js, Express, and MongoDB. Combining solid frontend craftsmanship with end-to-end JavaScript problem-solving. Focused on clean component architecture, deterministic business logic, and reliable user experiences.
+Computer Science student at the Islamic University of Madinah who builds full-stack web apps with React, TypeScript, Node.js, Express and MongoDB. Main projects: Report BD, ETA and Life OS.
 
 ## Skills
 
@@ -21,11 +21,11 @@ A multi-tenant, mobile-first personal reporting and mentorship platform built as
 - Tech stack: TypeScript, React 19, Node.js, Express, MongoDB Driver, Firebase Auth, Tailwind CSS, Vite, React Router 7, Docker, Vercel, Zod Validation, TanStack Query, Node Test Runner, Lucide Icons, Calendar & i18n
 - Links: [Live site](https://personalreport-iota.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/personalreport) | [Case study](/projects/report-bd)
 ### Exploratory Training Academy (ETA)
-An enterprise-grade, multi-tenant academic and training operating system consolidating curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") into a unified Turborepo monorepo.
+A multi-tenant academic and training platform covering curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") in one Turborepo monorepo.
 - Tech stack: TypeScript, Next.js 15, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo, Vercel, OpenAI (RAG)
 - Links: [Live site](https://eta-web-omega.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/ETA) | [Case study](/projects/eta-digital-education-platform)
 ### Life OS
-Life OS is a production-ready, single-user personal operating system that combines journaling, finance, habits, fitness, goals, Islamic tracking, study management, and reporting into one unified dashboard.
+Life OS is a single-user dashboard for journaling, finance, habits, fitness, goals, Islamic tracking, study and reports.
 - Tech stack: React, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Recharts, Lucide React, Firebase, Vercel
 - Links: [Live site](https://lifeosclient.vercel.app) | [GitHub](https://github.com/MSabbirHossen/Life-OS) | [Case study](/projects/life-os)
 ### Digital Life Lessons
@@ -51,15 +51,15 @@ Built a responsive app discovery platform with search, sorting, protected routes
 
 ## Experience
 
-- **Solo Full-Stack Developer at Report BD (BPS Report) · Mentorship & Personal Reporting Platform (2026 · Active Development):** Architected and engineered a multi-tenant personal reporting and institutional mentorship monorepo with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.
-- **Full-Stack Architect & Solo Developer at Exploratory Training Academy (ETA) · EdTech Monorepo Architecture (2026 · Completed):** Architected and deployed an enterprise-grade multi-tenant academic platform and training operating system consolidating curriculum planning, anti-cheat assessments, GPA publishing, guardian monitoring, and an educational AI assistant into a Turborepo monorepo.
-- **Full Stack MERN Developer at Life OS · Personal Productivity System (2026 · Production System):** Designed and deployed a production-ready personal operating system integrating 10 tracking modules, automated health & finance analytics, and secure JWT authentication.
+- **Solo Full-Stack Developer at Report BD (BPS Report) · Mentorship & Personal Reporting Platform (2026 · Active Development):** Built a multi-tenant personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.
+- **Solo Full-Stack Developer at Exploratory Training Academy (ETA) · EdTech Monorepo Architecture (2026 · Completed):** Built and deployed a multi-tenant academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.
+- **Full Stack MERN Developer at Life OS · Personal Productivity System (2026 · Completed):** Built and deployed a personal dashboard with 10 tracking modules, health and finance charts, and JWT login.
 - **Community Administrator & Peer Mentor at Bangladeshi Saudi Scholarship Community · Non-Profit Peer Network (2025 – Present · Voluntary Leadership):** Co-administer an 8,000+ member student community providing voluntary, structured orientation for prospective Bangladeshi applicants navigating Saudi university admissions and academic scholarship procedures.
 - **Full Stack MERN Developer at Digital Life Lessons · Content & Monetization Platform (2026 · 2-week build):** Built and deployed an interactive community platform for sharing practical life lessons, featuring role-based admin moderation, Stripe payment checkout, and Firebase authentication.
 - **Full Stack Developer at Import Export Hub · Self-initiated product work (2026 · 2-week build):** Delivered a deployed import/export workflow marketplace, translating a multi-stakeholder business process into a secured full-stack product.
-- **Frontend & API Integration Engineer at MovieExplorer · Media Discovery Engine (2026 · 2-week build):** Developed a feature-rich entertainment discovery catalog with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.
-- **Full Stack Developer at GameHub · Online Game Library (2026 · 2-week build):** Built a vibrant game discovery SPA with authenticated user sessions, real-time Firestore database integration, and fluid Framer Motion micro-interactions.
-- **Frontend Engineer at Personal App Store · Discovery Platform (2026 · 3-week build):** Created an app ecosystem interface featuring multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.
+- **Frontend & API Integration Engineer at MovieExplorer · Media Discovery Engine (2026 · 2-week build):** Built a movie and TV catalogue with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.
+- **Full Stack Developer at GameHub · Online Game Library (2026 · 2-week build):** Built a game library app with login, a Firestore database and Framer Motion animations.
+- **Frontend Engineer at Personal App Store · Discovery Platform (2026 · 3-week build):** Built an app store interface with multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.
 
 ## Education
 

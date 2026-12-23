@@ -66,7 +66,6 @@ export default function GitHubStats() {
     return (
       <SectionWrapper
         id="github-stats"
-        eyebrow={t('github.eyebrow')}
         title={t('github.title')}
         description={t('github.description')}
         className="mx-auto max-w-6xl px-4 sm:px-6"
@@ -84,7 +83,6 @@ export default function GitHubStats() {
     return (
       <SectionWrapper
         id="github-stats"
-        eyebrow={t('github.eyebrow')}
         title={t('github.title')}
         description={t('github.description')}
         className="mx-auto max-w-6xl px-4 sm:px-6"
@@ -109,7 +107,6 @@ export default function GitHubStats() {
   return (
     <SectionWrapper
       id="github-stats"
-      eyebrow={t('github.eyebrow')}
       title={t('github.title')}
       description={t('github.description')}
       className="mx-auto max-w-6xl px-4 sm:px-6"

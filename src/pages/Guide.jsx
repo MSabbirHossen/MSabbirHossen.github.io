@@ -28,11 +28,10 @@ import {
   FaUserTie,
   FaWhatsapp,
 } from 'react-icons/fa';
-import { HiMiniBolt, HiMiniShieldCheck, HiSparkles } from 'react-icons/hi2';
+import { HiMiniBolt, HiSparkles } from 'react-icons/hi2';
 
 import { portfolioData } from '../data';
 import Typography from '../components/common/Typography';
-import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
 import Reveal from '../components/animations/Reveal';
@@ -239,13 +238,10 @@ export default function GuidePage() {
               size="sm"
               icon={HiSparkles}
               onClick={triggerAIAssistant}
-              title="Launch AI Portfolio Assistant (Ctrl+K)"
+              title="Open the portfolio guide (Ctrl+K)"
             >
-              Ask AI Guide
+              Ask the guide
             </Button>
-            <Badge variant="outline" size="sm">
-              ✦ Interactive Companion
-            </Badge>
           </div>
         </div>
 
@@ -256,28 +252,22 @@ export default function GuidePage() {
               <div className="space-y-3 max-w-3xl">
                 <div className="inline-flex items-center gap-2 rounded-full border border-accent-primary/30 bg-accent-primary/10 px-3 py-1 text-xs font-bold text-accent-primary">
                   <FaBookOpen className="h-3.5 w-3.5" />
-                  <span>Interactive Walkthrough &amp; Guide</span>
+                  <span>Site guide</span>
                 </div>
 
                 <Typography
                   variant="h1"
                   className="text-balance text-3xl font-extrabold text-primary sm:text-4xl md:text-5xl"
                 >
-                  Portfolio User Guide
+                  How to use this site
                 </Typography>
 
                 <Typography variant="lead" className="text-secondary text-sm sm:text-base">
-                  Welcome! This interactive guide walks you through every section, production
-                  project, architectural pattern, and accessibility feature across Md. Sabbir
-                  Hossen’s MERN stack portfolio. Designed to help recruiters, engineering leads, and
-                  visitors get the most out of their exploration.
+                  Where to find things on this site, how the projects are built, and answers to
+                  common questions.
                 </Typography>
 
                 <div className="flex flex-wrap items-center gap-3 pt-2 text-xs font-semibold text-secondary">
-                  <span className="flex items-center gap-1.5 rounded-lg border border-default bg-surface-hover px-2.5 py-1 text-primary">
-                    <HiMiniShieldCheck className="h-4 w-4 text-emerald-500" />
-                    Verified Active Build
-                  </span>
                   <span className="flex items-center gap-1.5 rounded-lg border border-default bg-surface-hover px-2.5 py-1 text-primary">
                     <FaCode className="h-3.5 w-3.5 text-accent-primary" />
                     React 19 &amp; Tailwind v4
@@ -285,10 +275,6 @@ export default function GuidePage() {
                   <span className="flex items-center gap-1.5 rounded-lg border border-default bg-surface-hover px-2.5 py-1 text-primary">
                     <FaCompass className="h-3.5 w-3.5 text-indigo-400" />
                     Interactive Tour (8 Steps)
-                  </span>
-                  <span className="flex items-center gap-1.5 rounded-lg border border-default bg-surface-hover px-2.5 py-1 text-primary">
-                    <HiSparkles className="h-3.5 w-3.5 text-amber-500" />
-                    AI Assistant Enabled
                   </span>
                 </div>
               </div>
@@ -307,7 +293,7 @@ export default function GuidePage() {
                     icon={FaUserTie}
                     className="w-full justify-start text-xs shadow-sm shadow-accent-primary/20"
                   >
-                    Recruiter Candidate Dossier
+                    Recruiter summary
                   </Button>
                   <Button
                     as={Link}
@@ -337,7 +323,7 @@ export default function GuidePage() {
                     icon={FaWhatsapp}
                     className="w-full justify-start text-xs"
                   >
-                    Developer Hub &amp; Channels
+                    Contact and links
                   </Button>
                   <Button
                     as="a"
@@ -420,7 +406,7 @@ export default function GuidePage() {
                   onClick={triggerAIAssistant}
                   className="w-full text-xs"
                 >
-                  Ask AI Portfolio Guide
+                  Ask the guide
                 </Button>
               </div>
             </Card>
@@ -443,40 +429,28 @@ export default function GuidePage() {
                 </Typography>
                 <div className="mt-3 space-y-3 text-sm leading-relaxed text-secondary">
                   <p>
-                    This web application is the central portfolio and engineering showcase for{' '}
+                    This is the portfolio of{' '}
                     <strong className="text-primary">Md. Sabbir Hossen</strong>, a{' '}
                     <strong className="text-primary">Junior MERN Stack Developer</strong> based in
                     Medina, Saudi Arabia (originally from Bangladesh).
                   </p>
-                  <p>
-                    Rather than presenting conceptual templates or artificial mockups, this
-                    portfolio is built around{' '}
-                    <strong className="text-primary">
-                      verified, full-stack production software
-                    </strong>{' '}
-                    with strict architectural boundaries, shared validation schemas, robust database
-                    models, and end-to-end type safety.
-                  </p>
+                  <p>Every project here has a live demo and public source code.</p>
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 pt-2">
                     <Card spotlight hover className="border-default p-4">
-                      <span className="text-xl">🚀</span>
-                      <h4 className="mt-2 text-xs font-bold text-primary">Practical Engineering</h4>
+                      <h4 className="mt-2 text-xs font-bold text-primary">Projects</h4>
                       <p className="mt-1 text-xs text-muted">
-                        Full request-response lifecycles, structured error envelopes, and monorepo
-                        discipline.
+                        Eight web apps, from small React builds to two monorepos.
                       </p>
                     </Card>
                     <Card spotlight hover className="border-default p-4">
-                      <span className="text-xl">🛡️</span>
-                      <h4 className="mt-2 text-xs font-bold text-primary">Defensive Security</h4>
+                      <h4 className="mt-2 text-xs font-bold text-primary">Security</h4>
                       <p className="mt-1 text-xs text-muted">
-                        Zero-trust authentication, optimistic revision locking, and recursive audit
-                        log sanitization.
+                        Server-checked logins, edit-conflict protection and cleaned audit logs in
+                        Report BD.
                       </p>
                     </Card>
                     <Card spotlight hover className="border-default p-4">
-                      <span className="text-xl">⚡</span>
-                      <h4 className="mt-2 text-xs font-bold text-primary">Modern Web Stack</h4>
+                      <h4 className="mt-2 text-xs font-bold text-primary">Stack</h4>
                       <p className="mt-1 text-xs text-muted">
                         React 19, TypeScript, Node.js/Express, MongoDB Atlas, and Tailwind CSS v4.
                       </p>
@@ -497,12 +471,9 @@ export default function GuidePage() {
                   variant="h2"
                   className="mt-1 text-2xl font-extrabold text-primary sm:text-3xl"
                 >
-                  Quick Start — Explore in Minutes
+                  Where to start
                 </Typography>
-                <p className="text-sm text-secondary">
-                  Choose the path that fits your current objective for the fastest, highest-impact
-                  review:
-                </p>
+                <p className="text-sm text-secondary">Pick the one that fits you:</p>
 
                 <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   {/* Interactive Guided Tour Card */}
@@ -517,8 +488,7 @@ export default function GuidePage() {
                       </span>
                       <h4 className="text-sm font-bold text-primary">8-Step Visual Tour</h4>
                       <p className="text-xs text-secondary leading-relaxed">
-                        Step-by-step guided modal highlighting flagship architectures, skill
-                        evidence, and recruiter tools.
+                        A short walk through the main parts of the site.
                       </p>
                     </div>
                     <div className="mt-4 space-y-1.5 pt-2 border-t border-default/60">
@@ -546,8 +516,7 @@ export default function GuidePage() {
                       </span>
                       <h4 className="text-sm font-bold text-primary">Recruiter Fast Track</h4>
                       <p className="text-xs text-secondary leading-relaxed">
-                        Dedicated candidate assessment dossier, role availability, CV download, and
-                        verified competencies.
+                        One page with projects, skills, availability and CV.
                       </p>
                     </div>
                     <div className="mt-4 space-y-1.5 pt-2 border-t border-default/60">
@@ -558,7 +527,7 @@ export default function GuidePage() {
                         size="sm"
                         className="w-full text-xs"
                       >
-                        Recruiter Dossier
+                        Recruiter summary
                       </Button>
                       <Button
                         as={Link}
@@ -584,8 +553,8 @@ export default function GuidePage() {
                       </span>
                       <h4 className="text-sm font-bold text-primary">Technical Architect Path</h4>
                       <p className="text-xs text-secondary leading-relaxed">
-                        Examine monorepo boundaries, Zod schema validation, optimistic concurrency
-                        control, and API contracts.
+                        How Report BD is split into packages, validates data and handles edit
+                        conflicts.
                       </p>
                     </div>
                     <div className="mt-4 space-y-1.5 pt-2 border-t border-default/60">
@@ -625,8 +594,8 @@ export default function GuidePage() {
                       </span>
                       <h4 className="text-sm font-bold text-primary">Credentials &amp; Timeline</h4>
                       <p className="text-xs text-secondary leading-relaxed">
-                        Verify Bachelor of Science at Islamic University of Madinah and verified
-                        credentials from Programming Hero and Udemy.
+                        Degree in progress at the Islamic University of Madinah, plus course
+                        certificates.
                       </p>
                     </div>
                     <div className="mt-4 space-y-1.5 pt-2 border-t border-default/60">
@@ -668,8 +637,7 @@ export default function GuidePage() {
                   Navigating the Portfolio
                 </Typography>
                 <p className="text-sm text-secondary">
-                  The portfolio is structured as a client-side Single Page Application (SPA)
-                  combining a cohesive homepage with specialized deep-dive routes:
+                  The homepage is an overview. These pages go into more detail:
                 </p>
 
                 {/* Navigation Architecture Overview */}
@@ -680,8 +648,7 @@ export default function GuidePage() {
                       <span>Global Header Bar</span>
                     </div>
                     <p className="text-xs text-secondary">
-                      Sticky glassmorphic bar offering instant route jumps, theme toggling, and the
-                      AI Guide launcher.
+                      Stays at the top, with links, search, language and theme.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-default bg-surface/60 p-4 space-y-1.5">
@@ -723,16 +690,13 @@ export default function GuidePage() {
                       </tr>
                       <tr>
                         <td className="p-3 sm:p-4 font-mono font-bold text-primary">/recruiter</td>
-                        <td className="p-3 sm:p-4">
-                          Dedicated recruiter assessment dossier, competencies, CV download &amp;
-                          fast contact
-                        </td>
+                        <td className="p-3 sm:p-4">Summary for recruiters, with CV and contact</td>
                         <td className="p-3 sm:p-4">
                           <Link
                             to="/recruiter"
                             className="text-accent-primary hover:underline font-semibold"
                           >
-                            Recruiter Dossier
+                            Recruiter summary
                           </Link>
                         </td>
                       </tr>
@@ -801,8 +765,7 @@ export default function GuidePage() {
                           /certifications
                         </td>
                         <td className="p-3 sm:p-4">
-                          {certifications.length} verified technical credentials with verification
-                          links
+                          {certifications.length} course certificates with links
                         </td>
                         <td className="p-3 sm:p-4">
                           <Link
@@ -823,7 +786,7 @@ export default function GuidePage() {
                             to="/developer"
                             className="text-accent-primary hover:underline font-semibold"
                           >
-                            Developer Hub
+                            Contact and links
                           </Link>
                         </td>
                       </tr>
@@ -867,10 +830,7 @@ export default function GuidePage() {
                 >
                   Discovering Projects
                 </Typography>
-                <p className="text-sm text-secondary">
-                  All projects are ranked and categorized to demonstrate practical problem solving,
-                  scalable MERN stack development, and production software patterns:
-                </p>
+                <p className="text-sm text-secondary">The three main projects:</p>
 
                 <div className="space-y-6 mt-4">
                   {/* Report BD Showcase Card */}
@@ -879,9 +839,8 @@ export default function GuidePage() {
                       <div className="space-y-2">
                         <div className="flex items-center gap-2 flex-wrap">
                           <span className="rounded-full bg-accent-primary/10 border border-accent-primary/25 px-2.5 py-0.5 text-xs font-bold text-accent-primary">
-                            🌟 Top Featured Flagship Project
+                            Report BD
                           </span>
-                          <span className="text-xs text-muted font-mono">featuredOrder: 1</span>
                         </div>
                         <h3 className="text-lg font-bold text-primary">Report BD (BPS Report)</h3>
                         <p className="text-xs sm:text-sm text-secondary leading-relaxed max-w-2xl">
@@ -985,24 +944,22 @@ export default function GuidePage() {
                       <div className="space-y-2">
                         <div className="flex items-center gap-2 flex-wrap">
                           <span className="rounded-full bg-sky-500/10 border border-sky-500/25 px-2.5 py-0.5 text-xs font-bold text-sky-500">
-                            🎓 Featured Project 02
+                            ETA
                           </span>
-                          <span className="text-xs text-muted font-mono">featuredOrder: 2</span>
                         </div>
                         <h3 className="text-lg font-bold text-primary">
                           Exploratory Training Academy (ETA)
                         </h3>
                         <p className="text-xs sm:text-sm text-secondary leading-relaxed max-w-2xl">
-                          A comprehensive digital education management platform (LMS) consolidating
-                          curriculum authoring, anti-cheat assessment engines, live attendance
-                          recording, and multi-role dashboards into a modern web system.
+                          A multi-tenant academic platform with curriculum planning, exams scored on
+                          the server, attendance, GPA publishing and an AI study assistant.
                         </p>
                         <div className="flex flex-wrap gap-1.5 pt-1 text-xs font-semibold text-muted">
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
                             React 19
                           </span>
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
-                            Redux Toolkit
+                            Next.js 15
                           </span>
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
                             Node.js
@@ -1014,7 +971,7 @@ export default function GuidePage() {
                             MongoDB
                           </span>
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
-                            Framer Motion
+                            Turborepo
                           </span>
                         </div>
                       </div>
@@ -1089,17 +1046,15 @@ export default function GuidePage() {
                       <div className="space-y-2">
                         <div className="flex items-center gap-2 flex-wrap">
                           <span className="rounded-full bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-0.5 text-xs font-bold text-emerald-500">
-                            ⚡ Featured Project 03
+                            Life OS
                           </span>
-                          <span className="text-xs text-muted font-mono">featuredOrder: 3</span>
                         </div>
                         <h3 className="text-lg font-bold text-primary">
                           Life OS (Productivity System)
                         </h3>
                         <p className="text-xs sm:text-sm text-secondary leading-relaxed max-w-2xl">
-                          A production-ready, single-user personal operating system combining
-                          journaling, finance, habits, fitness, goals, Islamic tracking, study
-                          management, and visual reporting into one unified dashboard.
+                          A single-user dashboard for journaling, finance, habits, fitness, goals,
+                          Islamic tracking, study and reports.
                         </p>
                         <div className="flex flex-wrap gap-1.5 pt-1 text-xs font-semibold text-muted">
                           <span className="rounded bg-surface-hover px-2 py-0.5 text-primary">
@@ -1171,11 +1126,9 @@ export default function GuidePage() {
                           <li>
                             Unified daily dashboard aggregating mood, tasks, habits, and health
                           </li>
-                          <li>Date-indexed MongoDB collections for ultra-fast timeline queries</li>
-                          <li>One-click encrypted JSON export for 100% personal data ownership</li>
-                          <li>
-                            Interactive visual analytics rendered with Recharts data visualizations
-                          </li>
+                          <li>Date-indexed MongoDB collections for timeline queries</li>
+                          <li>One-click JSON export of all your data</li>
+                          <li>Charts built with Recharts</li>
                         </ul>
                       </div>
                       <div className="rounded-xl overflow-hidden border border-default bg-surface-hover">
@@ -1209,8 +1162,7 @@ export default function GuidePage() {
                   Skills &amp; Technology Stack
                 </Typography>
                 <p className="text-sm text-secondary">
-                  Skills in this portfolio are backed by verifiable codebases. Rather than
-                  superficial progress bars, each technology is demonstrated in active projects:
+                  Grouped by area. The homepage shows which projects use each one:
                 </p>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
@@ -1257,8 +1209,7 @@ export default function GuidePage() {
                   Background &amp; Credentials
                 </Typography>
                 <p className="text-sm text-secondary">
-                  Sabbir pairs structured academic foundations with self-driven problem solving,
-                  continuous verified learning, and community mentorship:
+                  Education, volunteer work and certificates:
                 </p>
 
                 <div className="space-y-4 mt-4">
@@ -1276,9 +1227,7 @@ export default function GuidePage() {
                       </span>
                     </div>
                     <p className="text-xs sm:text-sm text-secondary leading-relaxed">
-                      Studying at <strong>Islamic University of Madinah</strong>, building rigorous
-                      foundations in computing theory, software engineering, systems design, and
-                      analytical problem solving.
+                      Studying at <strong>Islamic University of Madinah</strong> since 2023.
                     </p>
                     <div className="pt-2">
                       <Button
@@ -1307,9 +1256,9 @@ export default function GuidePage() {
                       </span>
                     </div>
                     <p className="text-xs sm:text-sm text-secondary leading-relaxed">
-                      Voluntary leadership across an 8,000+ member scholarship applicant network. In
-                      the 2026 cycle, provided structured mentorship for ~350 candidates, resulting
-                      in 51 primary selections and 15 finalized visas.
+                      Helps run a scholarship community of 8,000+ members. Guided about 350
+                      applicants in 2026. Across the community, 51 were selected and 15 received
+                      visas.
                     </p>
                     <div className="pt-2">
                       <Button
@@ -1329,21 +1278,17 @@ export default function GuidePage() {
                   <Card spotlight hover className="border-default p-5 space-y-3">
                     <div className="flex items-start justify-between">
                       <div>
-                        <h3 className="text-sm font-bold text-primary">
-                          Verified Technical Certifications
-                        </h3>
-                        <p className="text-xs text-muted">
-                          {certifications.length} Technical Credentials Issued
-                        </p>
+                        <h3 className="text-sm font-bold text-primary">Course certificates</h3>
+                        <p className="text-xs text-muted">{certifications.length} certificates</p>
                       </div>
                       <span className="text-xs font-mono font-semibold text-accent-primary bg-accent-primary/10 px-2 py-0.5 rounded">
-                        Programming Hero &amp; Udemy Verified
+                        Programming Hero &amp; Udemy
                       </span>
                     </div>
                     <p className="text-xs sm:text-sm text-secondary leading-relaxed">
-                      Rigorous credential achievements including the Complete Web Development Track,
-                      Master Git &amp; GitHub, Full-Stack JavaScript, and foundational computing
-                      credentials with public verification links.
+                      The Complete Web Development Course from Programming Hero, plus shorter
+                      courses in HTML and CSS, Git, VS Code and Google Sheets. Each has a public
+                      link.
                     </p>
                     <div className="pt-2">
                       <Button
@@ -1374,9 +1319,7 @@ export default function GuidePage() {
                 >
                   Interactive Features &amp; Personalization
                 </Typography>
-                <p className="text-sm text-secondary">
-                  The portfolio includes several thoughtful, user-focused interactive utilities:
-                </p>
+                <p className="text-sm text-secondary">Tools you can use on this site:</p>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
                   {/* Guided Tour Feature */}
@@ -1408,16 +1351,15 @@ export default function GuidePage() {
                   <Card spotlight hover className="border-default p-5 space-y-2.5">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <HiSparkles className="h-4 w-4 text-accent-primary" />
-                      <span>AI Portfolio Guide (Ctrl+K)</span>
+                      <span>Portfolio guide (Ctrl+K)</span>
                     </div>
                     <p className="text-xs text-secondary leading-relaxed">
-                      Instant floating assistant answering queries about projects, architectural
-                      decisions, and skills. Streamed responses, interactive cards, and zero
-                      external trackers.
+                      A chat window with prepared answers about projects, skills and contact. It
+                      matches keywords and does not use an AI model.
                     </p>
                   </Card>
 
-                  {/* GitHub Analytics Engine */}
+                  {/* GitHub stats */}
                   <Card spotlight hover className="border-default p-5 space-y-2.5">
                     <div className="flex items-center gap-2 text-primary font-bold text-sm">
                       <FaGithub className="h-4 w-4 text-purple-400" />
@@ -1459,10 +1401,7 @@ export default function GuidePage() {
                 >
                   Contact &amp; Communication Channels
                 </Typography>
-                <p className="text-sm text-secondary">
-                  Direct communication channels are configured with no third-party email routing
-                  middlemen:
-                </p>
+                <p className="text-sm text-secondary">The two quickest ways to reach me:</p>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
                   <div className="rounded-2xl border border-[#25D366]/30 bg-[#25D366]/5 p-5 space-y-3">
@@ -1580,9 +1519,9 @@ export default function GuidePage() {
                     Developer, Frontend, and Backend roles, as well as software engineering
                     internships and freelance opportunities. Visit the{' '}
                     <Link to="/recruiter" className="text-accent-primary font-bold hover:underline">
-                      Recruiter Dossier
+                      Recruiter summary
                     </Link>{' '}
-                    for fast-track assessment.
+                    for a one-page overview.
                   </Accordion>
 
                   <Accordion title="What is the architecture behind the flagship project (Report BD)?">
@@ -1590,8 +1529,8 @@ export default function GuidePage() {
                     packages (
                     <code className="font-mono text-primary text-xs">@reportbd/shared</code>), an
                     Express 4 REST API, and a Vite React 19 SPA. It features optimistic revision
-                    locking (HTTP 409 Conflict), zero-trust Firebase token verification,
-                    multi-tenant RBAC (4 roles, 7 tiers), and trilingual RTL/LTR support.
+                    locking (HTTP 409 Conflict), Firebase token checks on the server, multi-tenant
+                    RBAC (4 roles, 7 tiers), and trilingual RTL/LTR support.
                   </Accordion>
 
                   <Accordion title="What is Life OS and how does it protect user data?">
@@ -1610,15 +1549,13 @@ export default function GuidePage() {
                   </Accordion>
 
                   <Accordion title="How does the contact form work?">
-                    To ensure 100% deliverability without third-party mailer quotas or spam filters,
-                    the contact form formats your note into a structured message and launches it
-                    directly into WhatsApp (+8801773511874) with one click.
+                    It opens WhatsApp with your message filled in. Nothing is sent until you press
+                    send there.
                   </Accordion>
 
-                  <Accordion title="Are the certifications formally verified?">
-                    Yes. All {certifications.length} certificates include verification links and
-                    credential IDs issued by recognized educational platforms, including Programming
-                    Hero’s intensive Complete Web Development Track and Udemy.
+                  <Accordion title="Can I check the certificates?">
+                    Yes. All {certifications.length} link to the certificate, and four of them also
+                    show a credential ID.
                   </Accordion>
                 </div>
               </Reveal>
@@ -1637,10 +1574,7 @@ export default function GuidePage() {
                 >
                   Helpful Tips &amp; Accessibility
                 </Typography>
-                <p className="text-sm text-secondary">
-                  The portfolio was engineered following WCAG guidelines to ensure everyone can
-                  navigate smoothly:
-                </p>
+                <p className="text-sm text-secondary">Shortcuts and accessibility features:</p>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
                   <Card spotlight hover className="border-default p-5 space-y-3">
@@ -1650,7 +1584,7 @@ export default function GuidePage() {
                     </div>
                     <ul className="text-xs text-secondary space-y-2">
                       <li className="flex items-center justify-between">
-                        <span>Open AI Guide anywhere:</span>
+                        <span>Open the guide:</span>
                         <kbd className="rounded border border-default bg-surface-hover px-1.5 py-0.5 font-mono text-xs">
                           Ctrl + K / ⌘ + K
                         </kbd>
@@ -1688,7 +1622,7 @@ export default function GuidePage() {
                         <code className="text-primary font-mono text-xs">&lt;nav&gt;</code>,{' '}
                         <code className="text-primary font-mono text-xs">&lt;section&gt;</code>)
                       </li>
-                      <li>High contrast color ratios meeting WCAG AA standards</li>
+
                       <li>Respects OS reduced-motion preferences via Framer Motion hooks</li>
                       <li>Touch targets calibrated to a minimum of 44x44px for mobile devices</li>
                     </ul>
@@ -1736,10 +1670,9 @@ export default function GuidePage() {
                     phone.
                   </Accordion>
 
-                  <Accordion title="AI Assistant shortcut (Ctrl+K) conflicts with browser bar">
+                  <Accordion title="Guide shortcut (Ctrl+K) conflicts with browser bar">
                     Some browsers reserve <kbd className="font-mono text-xs">Ctrl+K</kbd> for
-                    searching. You can always launch the AI Assistant by clicking the &quot;Ask AI
-                    Guide&quot; button in the header navigation or the floating pill.
+                    searching. You can always open the guide with the floating button.
                   </Accordion>
 
                   <Accordion title="Interactive Tour modal did not appear on load">

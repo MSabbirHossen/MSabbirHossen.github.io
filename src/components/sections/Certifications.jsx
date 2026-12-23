@@ -17,7 +17,6 @@ export default function Certifications({ limit = 2 }) {
   return (
     <SectionWrapper
       id="certifications"
-      eyebrow={t('certifications.eyebrow')}
       title={t('certifications.title')}
       description={t('certifications.description')}
       className="mx-auto max-w-5xl px-4 sm:px-6"

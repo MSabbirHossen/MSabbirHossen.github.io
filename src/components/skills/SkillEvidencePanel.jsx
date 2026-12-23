@@ -1,14 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
-import {
-  FaArrowRight,
-  FaCheckCircle,
-  FaExternalLinkAlt,
-  FaGithub,
-  FaInfoCircle,
-  FaTimes,
-} from 'react-icons/fa';
+import { FaArrowRight, FaExternalLinkAlt, FaGithub, FaInfoCircle, FaTimes } from 'react-icons/fa';
 
 import Card from '../common/Card';
 import Typography from '../common/Typography';
@@ -94,14 +87,14 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                       ? t(
                           'skills.verifiedProjectsCountPlural',
                           { count: associatedProjects.length },
-                          `${associatedProjects.length} Verified Projects`
+                          `${associatedProjects.length} projects`
                         )
                       : t(
                           'skills.verifiedProjectsCount',
                           { count: associatedProjects.length },
-                          `${associatedProjects.length} Verified Project`
+                          `${associatedProjects.length} project`
                         )
-                    : t('skills.activeStudyTopic', {}, 'Active Study Topic')}
+                    : t('skills.activeStudyTopic', {}, 'Learning now')}
                 </Badge>
               </div>
 
@@ -136,7 +129,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                 )}
               </p>
               <span className="text-xs text-secondary hidden sm:inline">
-                {t('skills.clickProjectHint', {}, 'Click any project to inspect its case study')}
+                {t('skills.clickProjectHint', {}, 'Open a project to read its case study')}
               </span>
             </div>
 
@@ -174,11 +167,6 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                           >
                             {project.title}
                           </Link>
-                          {project.featured && (
-                            <span className="shrink-0 text-xs font-semibold text-accent-warning">
-                              ⭐
-                            </span>
-                          )}
                         </div>
 
                         <p className="text-xs text-accent-secondary font-medium truncate">
@@ -212,7 +200,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                             className="inline-flex items-center gap-1 text-xs font-medium text-secondary hover:text-primary hover:underline ms-2"
                           >
                             <FaGithub className="h-3 w-3" />
-                            <span>{t('common.sourceCode', {}, 'GitHub')}</span>
+                            <span>{t('common.sourceCode', {}, 'Source Code')}</span>
                           </a>
                         )}
                       </div>
@@ -241,21 +229,16 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
             </div>
 
             <Typography variant="h4" className="text-base font-bold text-primary">
-              {t('skills.activeLearningTitle', {}, 'Active Learning & Exploration Topic')}
+              {t('skills.activeLearningTitle', {}, 'Still learning this')}
             </Typography>
 
             <Typography variant="body" className="max-w-md text-xs leading-relaxed text-secondary">
               {t(
                 'skills.activeLearningDesc',
                 { name: selectedSkill.name },
-                `${selectedSkill.name} is an active focus area in my continuous learning roadmap. In accordance with strict portfolio integrity, it is not artificially associated with unverified production code.`
+                `I am learning ${selectedSkill.name} and have not used it in a finished project yet.`
               )}
             </Typography>
-
-            <div className="flex items-center gap-1.5 text-xs text-emerald-400 font-semibold pt-1">
-              <FaCheckCircle className="h-3.5 w-3.5" />
-              <span>{t('skills.standardBadge', {}, 'Evidence-based portfolio standard')}</span>
-            </div>
           </div>
         )}
       </Card>

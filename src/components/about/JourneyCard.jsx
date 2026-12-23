@@ -8,7 +8,7 @@ export default function JourneyCard({ journey }) {
   return (
     <Card className="h-full space-y-5">
       <Typography variant="subtitle" className="text-primary">
-        {t('about.journeyTitle', {}, '🚀 My Journey')}
+        {t('about.journeyTitle', {}, 'My Journey')}
       </Typography>
 
       <Typography variant="body" className="leading-8 text-secondary md:text-justify">

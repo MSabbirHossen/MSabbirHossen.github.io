@@ -36,7 +36,7 @@ export const gameHub = {
     'Protected routes guard sensitive pages and keep authenticated experiences isolated.',
     'Firestore stores the game catalog and user profile data used by the app.',
     'Component-based architecture keeps the UI modular through components, pages, and context directories.',
-    'React Router handles client-side navigation for a seamless SPA experience.',
+    'React Router handles client-side navigation without page reloads.',
   ],
   challenges: [
     'Implementing secure Firebase authentication with protected routes required careful session handling so sensitive pages stayed locked down.',
@@ -67,7 +67,7 @@ export const gameHub = {
   difficulty: 'Advanced',
   featuredOrder: 7,
   keyFeatures: [
-    'Browse comprehensive game library with indie and AAA titles',
+    'Browse indie and AAA games',
     'Advanced search and category filtering with real-time results',
     'Secure user authentication (email/password and Google OAuth)',
     'Protected game details and user profile pages',

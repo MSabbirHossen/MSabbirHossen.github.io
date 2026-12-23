@@ -10,7 +10,7 @@ export const values = [
   },
   {
     title: 'Professionalism',
-    desc: 'Delivering production-ready code and respecting deadlines.',
+    desc: 'Finishing what I start and respecting deadlines.',
   },
   {
     title: 'Empowering Others',

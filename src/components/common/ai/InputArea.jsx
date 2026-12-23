@@ -40,7 +40,7 @@ export default function InputArea({ input, isTyping, onChange, onSend, inputRef 
         onSend();
       }}
       className="space-y-2"
-      aria-label={t('ai.sendAria', {}, 'Message input')}
+      aria-label={t('ai.sendAria', {}, 'Send message')}
     >
       <div className="flex items-end gap-3">
         <label htmlFor="assistant-input" className="sr-only">

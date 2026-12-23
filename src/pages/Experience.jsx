@@ -106,7 +106,9 @@ export default function ExperiencePage() {
                 <FaRocket className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-2xl font-bold text-primary">{experience.length}+</p>
+                <p className="text-2xl font-bold text-primary">
+                  {experience.filter((item) => item.projectSlug).length}
+                </p>
                 <p className="text-xs text-muted">{t('experience.shippedMilestones')}</p>
               </div>
             </Card>

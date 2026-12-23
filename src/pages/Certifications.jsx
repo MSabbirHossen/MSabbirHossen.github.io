@@ -152,12 +152,6 @@ export default function CertificationsPage() {
           </Reveal>
 
           <div className="space-y-3">
-            <Reveal delay={0.05}>
-              <Badge variant="primary" className="text-xs">
-                {t('certifications.eyebrow')}
-              </Badge>
-            </Reveal>
-
             <Reveal delay={0.1}>
               <Typography
                 variant="h1"

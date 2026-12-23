@@ -182,7 +182,11 @@ export default function ProjectsPage() {
                     query: searchQuery,
                     category:
                       activeCategory === 'All'
-                        ? t('projects.inAnyCategory', {}, 'any category')
+                        ? t(
+                            'projects.inAnyCategory',
+                            {},
+                            'No projects matched your search criteria "{query}" in {category}.'
+                          )
                         : t(
                             'projects.inSpecificCategory',
                             { category: activeCategory },

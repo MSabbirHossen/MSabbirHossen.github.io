@@ -22,7 +22,7 @@ export default function ProjectLinks({ project, className = '' }) {
             ariaLabel={`View source code for ${title} on GitHub`}
             className="text-xs text-secondary hover:text-accent-primary hover:border-accent-primary/40 px-3 py-1.5"
           >
-            {t('common.sourceCode', {}, 'GitHub')}
+            {t('common.sourceCode', {}, 'Source Code')}
           </Button>
         )}
 

@@ -4,10 +4,10 @@ export const experience = [
     period: '2026 · Active Development',
     role: 'Solo Full-Stack Developer',
     company: 'Report BD (BPS Report) · Mentorship & Personal Reporting Platform',
-    desc: 'Architected and engineered a multi-tenant personal reporting and institutional mentorship monorepo with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
+    desc: 'Built a multi-tenant personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
     outcomes: [
-      'Implemented optimistic revision locking with incremental revision counters and atomic review state transitions, eliminating concurrent write collisions.',
-      'Constructed deterministic calculation engine in @reportbd/shared with 148 automated tests, A4 printable reports, and full trilingual i18n (Bengali, English, Arabic RTL).',
+      'Added revision counters and atomic review updates, so two people editing the same report cannot overwrite each other.',
+      'Wrote a shared calculation package with 148 automated tests, plus printable A4 reports in Bengali, English and Arabic.',
     ],
     technologies: [
       'TypeScript',
@@ -29,12 +29,12 @@ export const experience = [
   {
     id: 'eta-digital-education-platform',
     period: '2026 · Completed',
-    role: 'Full-Stack Architect & Solo Developer',
+    role: 'Solo Full-Stack Developer',
     company: 'Exploratory Training Academy (ETA) · EdTech Monorepo Architecture',
-    desc: 'Architected and deployed an enterprise-grade multi-tenant academic platform and training operating system consolidating curriculum planning, anti-cheat assessments, GPA publishing, guardian monitoring, and an educational AI assistant into a Turborepo monorepo.',
+    desc: 'Built and deployed a multi-tenant academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.',
     outcomes: [
-      'Engineered end-to-end type safety across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
-      'Built server-authoritative assessment integrity, bilingual English/Arabic (RTL) localization, and an educational RAG assistant ("Ask ETA").',
+      'Shared types across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
+      'Ran exam timing and scoring on the server, added English and Arabic (RTL) interfaces, and built a RAG study assistant ("Ask ETA").',
     ],
     technologies: [
       'TypeScript',
@@ -56,13 +56,13 @@ export const experience = [
   },
   {
     id: 'life-os',
-    period: '2026 · Production System',
+    period: '2026 · Completed',
     role: 'Full Stack MERN Developer',
     company: 'Life OS · Personal Productivity System',
-    desc: 'Designed and deployed a production-ready personal operating system integrating 10 tracking modules, automated health & finance analytics, and secure JWT authentication.',
+    desc: 'Built and deployed a personal dashboard with 10 tracking modules, health and finance charts, and JWT login.',
     outcomes: [
-      'Built high-performance MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.',
-      'Implemented enterprise-grade security practices including bcrypt password hashing, Helmet headers, rate limiting, and 1-click JSON data ownership export.',
+      'Wrote MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.',
+      'Added bcrypt password hashing, Helmet headers, rate limiting and a one-click JSON export.',
     ],
     technologies: [
       'React',
@@ -219,10 +219,10 @@ export const experience = [
     period: '2026 · 2-week build',
     role: 'Frontend & API Integration Engineer',
     company: 'MovieExplorer · Media Discovery Engine',
-    desc: 'Developed a feature-rich entertainment discovery catalog with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.',
+    desc: 'Built a movie and TV catalogue with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.',
     outcomes: [
-      'Architected dedicated Context API state store separating data ingestion from presentation components.',
-      'Engineered responsive glassmorphism UI with debounced query optimization reducing unnecessary API calls.',
+      'Kept data fetching separate from the UI with a Context API store.',
+      'Built a responsive UI and debounced search to cut unnecessary API calls.',
     ],
     technologies: [
       'React 19',
@@ -242,7 +242,7 @@ export const experience = [
     period: '2026 · 2-week build',
     role: 'Full Stack Developer',
     company: 'GameHub · Online Game Library',
-    desc: 'Built a vibrant game discovery SPA with authenticated user sessions, real-time Firestore database integration, and fluid Framer Motion micro-interactions.',
+    desc: 'Built a game library app with login, a Firestore database and Framer Motion animations.',
     outcomes: [
       'Integrated Firebase OAuth multi-provider authentication with protected routes for user collections.',
       'Achieved WCAG 2.1 Level A compliance with responsive glassmorphism and high-contrast dark theme.',
@@ -258,10 +258,10 @@ export const experience = [
     period: '2026 · 3-week build',
     role: 'Frontend Engineer',
     company: 'Personal App Store · Discovery Platform',
-    desc: 'Created an app ecosystem interface featuring multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.',
+    desc: 'Built an app store interface with multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.',
     outcomes: [
       'Implemented Google, GitHub, and email authentication via Firebase Auth and React Context.',
-      'Engineered zero-backend persistent installation tracking using browser localStorage state synchronizers.',
+      'Saved installed apps in localStorage, with no backend.',
     ],
     technologies: [
       'React 19',

@@ -29,7 +29,7 @@ export default function FooterLinks() {
   };
 
   return (
-    <nav aria-label={t('footer.navigationCol', {}, 'Footer navigation')}>
+    <nav aria-label={t('footer.navigationCol', {}, 'Navigation')}>
       <Typography
         variant="subtitle"
         className="mb-4 text-xs font-bold uppercase tracking-wider text-primary"

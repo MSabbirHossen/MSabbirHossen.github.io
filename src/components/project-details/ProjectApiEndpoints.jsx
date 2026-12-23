@@ -113,7 +113,7 @@ const ProjectApiEndpoints = ({ endpoints }) => {
       <div
         className="space-y-2.5"
         role="list"
-        aria-label={t('projectDetails.apiSurface', {}, 'API endpoints')}
+        aria-label={t('projectDetails.apiSurface', {}, 'API Surface')}
       >
         {endpoints.map((endpoint) => (
           <EndpointItem key={endpoint} endpoint={endpoint} />

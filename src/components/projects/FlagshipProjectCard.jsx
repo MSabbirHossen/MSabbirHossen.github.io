@@ -79,7 +79,7 @@ export default function FlagshipProjectCard({ project }) {
                 aria-hidden="true"
               >
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-white drop-shadow-md">
-                  <span>{t('projects.inspectCaseStudy', {}, 'Inspect Case Study')}</span>
+                  <span>{t('projects.inspectCaseStudy', {}, 'Read case study')}</span>
                   <FaArrowRight className={`h-3 w-3 ${isRTL ? 'rotate-180' : ''}`} />
                 </span>
               </div>
@@ -92,7 +92,7 @@ export default function FlagshipProjectCard({ project }) {
               {/* Badges Row: Flagship + Status + Role */}
               <div className="flex flex-wrap items-center gap-2 pb-1">
                 <Badge variant="primary" className="text-xs font-bold px-3 py-1">
-                  {t('projects.flagshipBadge', {}, '⭐ Flagship Monorepo')}
+                  {t('projects.flagshipBadge', {}, 'Largest project')}
                 </Badge>
 
                 <ProjectStatusBadge status={status} />
@@ -134,7 +134,7 @@ export default function FlagshipProjectCard({ project }) {
               {highlights.length > 0 && (
                 <div className="mt-4 space-y-2 border-t border-default/40 pt-3">
                   <p className="text-xs font-bold uppercase tracking-wider text-muted">
-                    {t('projects.keyHighlights', {}, 'Key Engineering Highlights:')}
+                    {t('projects.keyHighlights', {}, 'Highlights:')}
                   </p>
                   <ul className="space-y-1.5 text-xs text-secondary">
                     {highlights.map((highlight) => (
@@ -203,7 +203,7 @@ export default function FlagshipProjectCard({ project }) {
                   icon={FaGithub}
                   className="text-secondary hover:text-accent-primary hover:border-accent-primary/50"
                 >
-                  {t('common.sourceCode', {}, 'GitHub')}
+                  {t('common.sourceCode', {}, 'Source Code')}
                 </Button>
               )}
             </div>

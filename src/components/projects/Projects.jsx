@@ -36,12 +36,11 @@ export default function Projects({ limit = 3 }) {
   return (
     <SectionWrapper
       id="projects"
-      eyebrow={t('projects.eyebrow', {}, 'PROVEN ENGINEERING CAPABILITIES')}
-      title={t('projects.title', {}, 'Featured Projects')}
+      title={t('projects.title', {}, 'Projects')}
       description={t(
         'projects.description',
         {},
-        'Production-grade full-stack systems demonstrating robust component design, scalable architectures, and verified business logic.'
+        'Three full-stack apps I designed, built and deployed on my own.'
       )}
       innerClassName="space-y-8"
       className="mx-auto max-w-6xl px-4 sm:px-6"

@@ -83,7 +83,7 @@ export default function ProjectCard({ project }) {
           {highlights.length > 0 && (
             <div className="space-y-1.5 border-t border-default/40 pt-3">
               <p className="text-xs font-bold uppercase tracking-wider text-muted">
-                {t('projects.keyHighlights', {}, 'Key Engineering Highlights:')}
+                {t('projects.keyHighlights', {}, 'Highlights:')}
               </p>
               <ul className="space-y-1 text-xs text-secondary">
                 {highlights.map((highlight) => (

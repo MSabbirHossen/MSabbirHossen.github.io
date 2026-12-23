@@ -61,12 +61,11 @@ export default function Highlights() {
   return (
     <SectionWrapper
       id="highlights"
-      eyebrow={t('highlights.eyebrow', {}, 'PROVEN TRACK RECORD')}
-      title={t('highlights.title', {}, 'Professional Highlights')}
+      title={t('highlights.title', {}, 'At a glance')}
       description={t(
         'highlights.description',
         {},
-        'Verified milestones across practical full-stack software delivery, computer science academics, and community leadership.'
+        'What I have built, what I study, and who I help.'
       )}
       className="mx-auto max-w-6xl px-4 sm:px-6"
     >

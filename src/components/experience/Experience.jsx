@@ -29,7 +29,6 @@ export default function Experience({ limit = 3 }) {
   return (
     <SectionWrapper
       id="experience"
-      eyebrow={t('experience.eyebrow')}
       title={t('experience.title')}
       description={t('experience.description')}
       className="mx-auto max-w-5xl px-4 sm:px-6"

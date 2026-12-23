@@ -24,7 +24,7 @@ const ProjectHero = ({ project }) => {
       <Reveal>
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
           <nav
-            aria-label={t('navigation.home', {}, 'Breadcrumb')}
+            aria-label={t('navigation.home', {}, 'Home')}
             className="flex items-center gap-2 text-xs text-muted"
           >
             <Link to="/" className="hover:text-accent-primary transition-colors">

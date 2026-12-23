@@ -8,7 +8,7 @@ export default function QuickFactsCard({ title, studyingAt, location }) {
   return (
     <Card className="space-y-5">
       <Typography variant="subtitle" className="text-primary">
-        {t('about.quickFactsTitle', {}, '👨 Quick Facts')}
+        {t('about.quickFactsTitle', {}, 'Quick Facts')}
       </Typography>
 
       <div className="space-y-4 text-secondary">

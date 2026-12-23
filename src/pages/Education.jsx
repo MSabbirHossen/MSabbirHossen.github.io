@@ -79,12 +79,6 @@ export default function EducationPage() {
           </Reveal>
 
           <div className="space-y-3">
-            <Reveal delay={0.05}>
-              <Badge variant="primary" className="text-xs">
-                {t('education.eyebrow')}
-              </Badge>
-            </Reveal>
-
             <Reveal delay={0.1}>
               <Typography
                 variant="h1"

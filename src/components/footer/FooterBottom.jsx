@@ -29,7 +29,7 @@ export default function FooterBottom() {
             className="inline-flex items-center gap-1 font-medium text-muted transition-colors hover:text-accent-primary"
             title="Developer Info & Community Hub"
           >
-            <span className="text-accent-primary">✦</span> {t('footer.developerHub')}
+            {t('footer.developerHub')}
           </Link>
         </p>
       </div>

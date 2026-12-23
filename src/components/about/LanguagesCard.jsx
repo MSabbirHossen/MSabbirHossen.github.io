@@ -28,7 +28,7 @@ export default function LanguageProgress({ languages }) {
   return (
     <div className="mt-10">
       <Typography variant="subtitle" className="mb-5 text-primary">
-        {t('about.languagesTitle', {}, '🌍 Languages')}
+        {t('about.languagesTitle', {}, 'Languages')}
       </Typography>
 
       <Card>

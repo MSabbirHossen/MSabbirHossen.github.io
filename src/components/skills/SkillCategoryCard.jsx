@@ -133,9 +133,7 @@ export default function SkillCategoryCard({
 
         {/* Footer Hint */}
         <div className="mt-4 pt-3 border-t border-default/30 flex items-center justify-between text-xs text-muted">
-          <span>
-            {t('skills.clickSkillHint', {}, 'Click any skill to reveal verified project evidence')}
-          </span>
+          <span>{t('skills.clickSkillHint', {}, 'Pick a skill to see its projects')}</span>
           <span className="text-accent-secondary font-medium">
             {t('common.interactive', {}, 'Interactive')}
           </span>

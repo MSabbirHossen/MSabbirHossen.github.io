@@ -22,25 +22,25 @@ export default function StatsCards({ stats }) {
       key: 'repos',
       label: 'Public Repositories',
       value: stats.publicRepos ?? 64,
-      subtext: 'Open-source codebases & tools',
+      subtext: 'On my GitHub account',
     },
     {
       key: 'topLang',
-      label: 'Primary Ecosystem',
+      label: 'Most Used Language',
       displayValue: topLang,
       subtext: `${topLangCount} repositories`,
     },
     {
       key: 'stars',
-      label: 'Community Stars',
+      label: 'Stars',
       value: stats.totalStars ?? 5,
-      subtext: 'Starred open-source work',
+      subtext: 'Across public repositories',
     },
     {
       key: 'recent',
-      label: 'Active Systems',
+      label: 'Recent Repositories',
       value: stats.recentRepos?.length ?? 6,
-      subtext: 'Recently updated projects',
+      subtext: 'Listed below',
     },
   ];
 

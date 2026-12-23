@@ -245,7 +245,7 @@ export default function Recruiter() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-secondary transition-colors hover:text-primary"
-                        aria-label={t('github.visitProfile', {}, 'GitHub Profile')}
+                        aria-label={t('github.visitProfile', {}, 'Visit GitHub Profile')}
                       >
                         <FaGithub className="h-5 w-5" aria-hidden="true" />
                       </a>
