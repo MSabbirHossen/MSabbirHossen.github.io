@@ -379,7 +379,7 @@ npm run preview
 | `VITE_EMAILJS_SERVICE_ID`  | Client (`.env`) | Optional | EmailJS service identifier for secondary email form fallback.                               |
 | `VITE_EMAILJS_TEMPLATE_ID` | Client (`.env`) | Optional | EmailJS template identifier for email formatting.                                           |
 | `VITE_EMAILJS_PUBLIC_KEY`  | Client (`.env`) | Optional | EmailJS public API key.                                                                     |
-| `GH_TOKEN`                 | CI / CLI        | Optional | GitHub personal access token used by `npm run update-stats` to refresh `public/stats.json`. |
+| `GH_TOKEN`                 | CLI             | Optional | GitHub personal access token for running `npm run update-stats` locally. CI uses `GITHUB_TOKEN`. |
 | `VITE_BASE_PATH`           | Build           | Optional | Custom base URL path for Vite (defaults to `/`).                                            |
 
 ---
@@ -411,7 +411,7 @@ The portfolio is deployed to **GitHub Pages** using an automated GitHub Actions 
 
 - **GitHub Stats Automation (`.github/workflows/update-github-stats.yml`):**
   - Runs automatically on a 12-hour schedule (`0 */12 * * *`) or via manual workflow dispatch.
-  - Executes `npm run update-stats` with `GH_TOKEN`, commits updated metrics to `public/stats.json`, and triggers an automated redeployment.
+  - Executes `npm run update-stats` with the built-in `GITHUB_TOKEN`, commits updated metrics to `public/stats.json`, and triggers an automated redeployment.
 
 ---
 
