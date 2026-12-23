@@ -28,7 +28,7 @@ jobs:
 
       - run: npm run update-stats
         env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
+          # Built-in token, created for each run. The script reads public data only.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit updated stats

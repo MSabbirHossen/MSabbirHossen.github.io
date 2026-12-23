@@ -6,6 +6,7 @@ on:
   workflow_run:
     workflows: ['Update GitHub Stats']
     types: [completed]
+    branches: ['main']
 
 permissions:
   contents: read
@@ -25,7 +26,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          # After a stats run, build main's tip: head_sha is the commit before the update.
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
 
       - uses: actions/setup-node@v4
         with:
