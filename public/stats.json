@@ -1,13 +1,13 @@
 {
   "publicRepos": 65,
   "followers": 6,
-  "following": 7,
+  "following": 8,
   "totalStars": 5,
   "totalForks": 0,
   "topLanguages": [
     {
       "name": "JavaScript",
-      "count": 35
+      "count": 33
     },
     {
       "name": "HTML",
@@ -15,14 +15,36 @@
     },
     {
       "name": "TypeScript",
-      "count": 5
+      "count": 6
     },
     {
       "name": "CSS",
       "count": 2
+    },
+    {
+      "name": "Python",
+      "count": 1
     }
   ],
   "recentRepos": [
+    {
+      "name": "EduClip-AI",
+      "description": "No description available",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/MSabbirHossen/EduClip-AI",
+      "updated": "2026-12-13T11:25:28Z"
+    },
+    {
+      "name": "Madinah-Prep",
+      "description": "Madinah Prep is a responsive, multilingual, local-first preparation tracker for students preparing to travel to Madinah, particularly incoming students of the Islamic University of Madinah.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/MSabbirHossen/Madinah-Prep",
+      "updated": "2026-12-04T22:17:39Z"
+    },
     {
       "name": "MSabbirHossen.github.io",
       "description": "Building the future where Faith, Knowledge & Technology empower the Ummah.",
@@ -58,25 +80,7 @@
       "forks": 0,
       "url": "https://github.com/MSabbirHossen/communication-system",
       "updated": "2026-10-31T09:14:33Z"
-    },
-    {
-      "name": "ETA",
-      "description": "Exploratory Training Academy (ETA) is a complete digital education management platform designed for an educational institution that may operate fully online, physically, or in a hybrid model.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/MSabbirHossen/ETA",
-      "updated": "2026-10-21T21:51:58Z"
-    },
-    {
-      "name": "Tea_House_Project",
-      "description": "No description available",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/MSabbirHossen/Tea_House_Project",
-      "updated": "2026-10-14T22:51:26Z"
     }
   ],
-  "updatedAt": "2026-11-21T17:34:49.803Z"
+  "updatedAt": "2026-12-23T14:15:39.509Z"
 }
