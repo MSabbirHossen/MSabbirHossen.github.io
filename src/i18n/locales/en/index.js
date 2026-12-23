@@ -37,7 +37,6 @@ export const en = {
   },
   navigation: {
     home: 'Home',
-    highlights: 'Highlights',
     projects: 'Projects',
     about: 'About',
     experience: 'Experience',
@@ -87,21 +86,7 @@ export const en = {
     downloadCv: 'Download CV',
     contactMe: 'Contact Me',
     exploreScroll: 'Explore',
-    exploreAria: 'Scroll to explore highlights',
-  },
-  highlights: {
-    title: 'At a glance',
-    description: 'What I have built, what I study, and who I help.',
-    shippedTitle: 'Web apps deployed',
-    shippedDesc: 'Report BD, ETA and Life OS are the main ones. The other five are smaller builds.',
-    academicsTitle: 'Computer Science degree',
-    academicsDesc: 'In progress at the Islamic University of Madinah since 2023.',
-    communityTitle: 'Scholarship community members',
-    communityDesc:
-      'I help run it as an admin and mentor. In 2026 I guided about 350 applicants, and 51 people from the community were selected.',
-    credentialsTitle: 'Course certificates',
-    credentialsDesc:
-      'Web development, HTML and CSS, Git, VS Code and Google Sheets. Each one links to the certificate.',
+    exploreAria: 'Scroll to projects',
   },
   about: {
     title: 'About Me',
@@ -293,6 +278,7 @@ export const en = {
     metricShipped: 'Web apps deployed',
     metricDegree: 'Islamic Univ. of Madinah',
     metricMembers: 'Scholarship community members',
+    metricCertificates: 'Course certificates',
     topProjectsTitle: 'Top {count} projects',
     topProjectsDesc: 'The main full-stack apps.',
     browseAllBtn: 'All projects ({count})',

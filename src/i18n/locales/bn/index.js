@@ -37,7 +37,6 @@ export const bn = {
   },
   navigation: {
     home: 'হোম',
-    highlights: 'হাইলাইটস',
     projects: 'প্রজেক্টসমূহ',
     about: 'সম্পর্কে',
     experience: 'অভিজ্ঞতা',
@@ -87,21 +86,7 @@ export const bn = {
     downloadCv: 'সিভি ডাউনলোড',
     contactMe: 'যোগাযোগ করুন',
     exploreScroll: 'অন্বেষণ',
-    exploreAria: 'হাইলাইটস দেখতে স্ক্রোল করুন',
-  },
-  highlights: {
-    title: 'এক নজরে',
-    description: 'কী বানিয়েছি, কী পড়ছি এবং কাদের সাহায্য করি।',
-    shippedTitle: 'লাইভ ওয়েব অ্যাপ',
-    shippedDesc: 'প্রধান তিনটি Report BD, ETA ও Life OS। বাকি পাঁচটি ছোট প্রজেক্ট।',
-    academicsTitle: 'কম্পিউটার সায়েন্স ডিগ্রি',
-    academicsDesc: '২০২৩ থেকে ইসলামিক ইউনিভার্সিটি অব মদিনায় অধ্যয়নরত।',
-    communityTitle: 'স্কলারশিপ কমিউনিটির সদস্য',
-    communityDesc:
-      'অ্যাডমিন ও মেন্টর হিসেবে পরিচালনায় সাহায্য করি। ২০২৬ সালে প্রায় ৩৫০ জন আবেদনকারীকে গাইড করেছি, আর কমিউনিটি থেকে ৫১ জন প্রাথমিকভাবে নির্বাচিত হয়েছেন।',
-    credentialsTitle: 'কোর্স সার্টিফিকেট',
-    credentialsDesc:
-      'ওয়েব ডেভেলপমেন্ট, HTML ও CSS, Git, VS Code ও Google Sheets। প্রতিটির সাথে সার্টিফিকেটের লিংক আছে।',
+    exploreAria: 'প্রজেক্টে যান',
   },
   about: {
     title: 'আমার সম্পর্কে',
@@ -290,6 +275,7 @@ export const bn = {
     metricShipped: 'লাইভ ওয়েব অ্যাপ',
     metricDegree: 'ইসলামিক ইউনিভার্সিটি অব মদিনা',
     metricMembers: 'স্কলারশিপ কমিউনিটির সদস্য',
+    metricCertificates: 'কোর্স সার্টিফিকেট',
     topProjectsTitle: 'শীর্ষ {count}টি প্রজেক্ট',
     topProjectsDesc: 'প্রধান ফুল-স্ট্যাক অ্যাপগুলো।',
     browseAllBtn: 'সব প্রজেক্ট ({count})',

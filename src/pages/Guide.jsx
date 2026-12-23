@@ -926,7 +926,7 @@ export default function GuidePage() {
                       </div>
                       <div className="rounded-xl overflow-hidden border border-default bg-surface-hover">
                         <img
-                          src="/screenshots/reportbd-daily-flow.png"
+                          src="/screenshots/reportbd-daily-report.png"
                           alt="Report BD Daily Reporting Flow"
                           className="w-full h-auto object-cover max-h-40"
                           loading="lazy"

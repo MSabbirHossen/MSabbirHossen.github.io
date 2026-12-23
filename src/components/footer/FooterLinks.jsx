@@ -11,8 +11,6 @@ export default function FooterLinks() {
 
   const getLocalizedLinkName = (link) => {
     switch (link.href) {
-      case 'highlights':
-        return t('navigation.highlights');
       case 'projects':
         return t('navigation.projects');
       case 'skills':

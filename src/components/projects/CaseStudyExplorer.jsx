@@ -134,114 +134,136 @@ export default function CaseStudyExplorer({ projects }) {
         role="tabpanel"
         aria-labelledby={`case-tab-${project.id}`}
         hover={false}
-        className="border-default p-6 sm:p-8"
+        padding=""
+        className="overflow-hidden border-default"
       >
-        <div className="flex flex-wrap items-start justify-between gap-3">
-          <div className="min-w-0">
-            <h3 className="font-display text-2xl font-bold text-primary sm:text-3xl">
-              {project.title}
-            </h3>
-            <p className="mt-1 text-sm text-muted">
-              {[project.role, project.year].filter(Boolean).join(' · ')}
-            </p>
-          </div>
-          <ProjectStatusBadge status={projects[activeIndex].status} />
-        </div>
-
-        <div
-          role="tablist"
-          aria-label={t('interactive.caseStudy.viewsAria', {}, 'Case study sections')}
-          className="mt-6 flex gap-6 border-b border-default/60"
-          onKeyDown={(event) =>
-            handleTabListKeyDown(event, {
-              activeIndex: viewIndex,
-              count: VIEWS.length,
-              isRTL,
-              onSelect: (index) => setView(VIEWS[index]),
-            })
-          }
-        >
-          {VIEWS.map((id) => {
-            const selected = id === view;
-            return (
-              <button
-                key={id}
-                type="button"
-                role="tab"
-                aria-selected={selected}
-                tabIndex={selected ? 0 : -1}
-                onClick={() => setView(id)}
-                className={`-mb-px min-h-11 cursor-pointer border-b-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary sm:text-base ${
-                  selected
-                    ? 'border-accent-primary text-primary'
-                    : 'border-transparent text-muted hover:text-primary'
-                }`}
-              >
-                {viewLabels[id]}
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="min-h-44 pt-6">
-          <AnimatePresence mode="wait" initial={false}>
-            <motion.div
-              key={`${project.id}-${view}-${language}`}
-              initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}
-              transition={{ duration: 0.25, ease: EASINGS.smooth }}
-            >
-              {renderView()}
-            </motion.div>
-          </AnimatePresence>
-        </div>
-
-        <div className="mt-6 flex flex-wrap gap-2">
-          {(project.technologies ?? []).slice(0, 7).map((tech) => (
-            <span
-              key={tech.name}
-              className="rounded-full border border-default bg-surface/80 px-3 py-1 font-mono text-xs text-secondary"
-            >
-              {tech.name}
-            </span>
-          ))}
-        </div>
-
-        <div className="mt-7 flex flex-wrap gap-3">
-          <Button
-            as={Link}
+        {project.previewImage && (
+          <Link
             to={`/projects/${project.id}`}
-            variant="primary"
-            size="md"
-            icon={FaArrowRight}
-            iconPosition={isRTL ? 'left' : 'right'}
-            className="shadow-lg shadow-accent-primary/20"
+            aria-label={`${t('interactive.caseStudy.readFull', {}, 'Read the full case study')}: ${project.title}`}
+            className="block aspect-[11/5] overflow-hidden border-b border-default bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-primary"
           >
-            {t('interactive.caseStudy.readFull', {}, 'Read the full case study')}
-          </Button>
-          {project.liveUrl && (
+            <img
+              key={project.id}
+              src={`${import.meta.env.BASE_URL}${project.previewImage}.webp`}
+              srcSet={`${import.meta.env.BASE_URL}${project.previewImage}-800.webp 800w, ${import.meta.env.BASE_URL}${project.previewImage}.webp 1600w`}
+              sizes="(min-width: 1024px) 800px, 100vw"
+              width="1600"
+              height="727"
+              alt=""
+              decoding="async"
+              className="h-full w-full object-cover object-top"
+            />
+          </Link>
+        )}
+        <div className="p-6 sm:p-8">
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div className="min-w-0">
+              <h3 className="font-display text-2xl font-bold text-primary sm:text-3xl">
+                {project.title}
+              </h3>
+              <p className="mt-1 text-sm text-muted">
+                {[project.role, project.year].filter(Boolean).join(' · ')}
+              </p>
+            </div>
+            <ProjectStatusBadge status={projects[activeIndex].status} />
+          </div>
+
+          <div
+            role="tablist"
+            aria-label={t('interactive.caseStudy.viewsAria', {}, 'Case study sections')}
+            className="mt-6 flex gap-6 border-b border-default/60"
+            onKeyDown={(event) =>
+              handleTabListKeyDown(event, {
+                activeIndex: viewIndex,
+                count: VIEWS.length,
+                isRTL,
+                onSelect: (index) => setView(VIEWS[index]),
+              })
+            }
+          >
+            {VIEWS.map((id) => {
+              const selected = id === view;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  role="tab"
+                  aria-selected={selected}
+                  tabIndex={selected ? 0 : -1}
+                  onClick={() => setView(id)}
+                  className={`-mb-px min-h-11 cursor-pointer border-b-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary sm:text-base ${
+                    selected
+                      ? 'border-accent-primary text-primary'
+                      : 'border-transparent text-muted hover:text-primary'
+                  }`}
+                >
+                  {viewLabels[id]}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="min-h-44 pt-6">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div
+                key={`${project.id}-${view}-${language}`}
+                initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}
+                transition={{ duration: 0.25, ease: EASINGS.smooth }}
+              >
+                {renderView()}
+              </motion.div>
+            </AnimatePresence>
+          </div>
+
+          <div className="mt-6 flex flex-wrap gap-2">
+            {(project.technologies ?? []).slice(0, 7).map((tech) => (
+              <span
+                key={tech.name}
+                className="rounded-full border border-default bg-surface/80 px-3 py-1 font-mono text-xs text-secondary"
+              >
+                {tech.name}
+              </span>
+            ))}
+          </div>
+
+          <div className="mt-7 flex flex-wrap gap-3">
             <Button
-              variant="outline"
+              as={Link}
+              to={`/projects/${project.id}`}
+              variant="primary"
               size="md"
-              href={project.liveUrl}
-              icon={FaExternalLinkAlt}
-              className="border-default hover:border-accent-primary/50"
+              icon={FaArrowRight}
+              iconPosition={isRTL ? 'left' : 'right'}
+              className="shadow-lg shadow-accent-primary/20"
             >
-              {t('interactive.caseStudy.live', {}, 'Live app')}
+              {t('interactive.caseStudy.readFull', {}, 'Read the full case study')}
             </Button>
-          )}
-          {project.githubUrl && (
-            <Button
-              variant="outline"
-              size="md"
-              href={project.githubUrl}
-              icon={FaGithub}
-              className="border-default hover:border-accent-primary/50"
-            >
-              {t('interactive.caseStudy.source', {}, 'Source')}
-            </Button>
-          )}
+            {project.liveUrl && (
+              <Button
+                variant="outline"
+                size="md"
+                href={project.liveUrl}
+                icon={FaExternalLinkAlt}
+                className="border-default hover:border-accent-primary/50"
+              >
+                {t('interactive.caseStudy.live', {}, 'Live app')}
+              </Button>
+            )}
+            {project.githubUrl && (
+              <Button
+                variant="outline"
+                size="md"
+                href={project.githubUrl}
+                icon={FaGithub}
+                className="border-default hover:border-accent-primary/50"
+              >
+                {t('interactive.caseStudy.source', {}, 'Source')}
+              </Button>
+            )}
+          </div>
         </div>
       </Card>
     </div>

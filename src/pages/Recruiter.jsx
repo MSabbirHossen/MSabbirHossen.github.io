@@ -70,7 +70,7 @@ export default function Recruiter() {
     },
     {
       value: formatNumber(certifications.length),
-      label: t('highlights.credentialsTitle'),
+      label: t('recruiter.metricCertificates'),
       to: '/certifications',
     },
   ];

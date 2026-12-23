@@ -159,6 +159,7 @@ export const etaProject = {
   githubUrl: 'https://github.com/MSabbirHossen/ETA',
   liveUrl: 'https://eta-web-omega.vercel.app/',
   screenshots: ['/screenshots/eta-dashboard.png'],
+  previewImage: 'screenshots/previews/eta-dashboard',
   deployment: 'Vercel (Frontend) + Node.js / Docker (Backend API)',
   performanceMetrics: {
     lighthousePerformance: '~94+',
@@ -169,7 +170,7 @@ export const etaProject = {
   featured: true,
   status: 'Completed',
   year: '2026',
-  role: 'Full-Stack Architect & Solo Developer',
+  role: 'Solo Full-Stack Developer',
   duration: '4 Weeks',
   teamSize: '1',
   client: 'Personal / Academic Enterprise',

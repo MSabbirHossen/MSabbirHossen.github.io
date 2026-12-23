@@ -1,7 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { Helmet } from 'react-helmet-async';
 import Hero from '../components/sections/Hero';
-import Highlights from '../components/sections/Highlights';
 import About from '../components/about/About';
 import { useTranslation } from '../i18n';
 
@@ -93,43 +92,40 @@ export default function Home() {
       {/* 1. Hero & Professional Introduction */}
       <Hero />
 
-      {/* 2. Professional Highlights Proof Points */}
-      <Highlights />
-
-      {/* 3. Featured Projects (Primary Evidence) */}
+      {/* 2. Featured Projects (Primary Evidence) */}
       <Suspense fallback={<div className="sr-only">{t('home.loadingProjects')}</div>}>
         <Projects />
       </Suspense>
 
-      {/* 4. About Sabbir & Practical Experience */}
+      {/* 3. About Sabbir & Practical Experience */}
       <About />
 
-      {/* 5. Chronological Experience & Milestones */}
+      {/* 4. Chronological Experience & Milestones */}
       <Suspense fallback={<div className="sr-only">Loading Experience...</div>}>
         <Experience limit={3} />
       </Suspense>
 
-      {/* 6. Technical Stack & Evidence-Based Competencies */}
+      {/* 5. Technical Stack & Evidence-Based Competencies */}
       <Suspense fallback={<div className="sr-only">Loading Skills...</div>}>
         <Skills />
       </Suspense>
 
-      {/* 7. Academic Foundations & Degrees */}
+      {/* 6. Academic Foundations & Degrees */}
       <Suspense fallback={<div className="sr-only">Loading Education...</div>}>
         <Education limit={2} />
       </Suspense>
 
-      {/* 8. Professional Certifications & Training */}
+      {/* 7. Professional Certifications & Training */}
       <Suspense fallback={<div className="sr-only">Loading Certifications...</div>}>
         <Certifications limit={2} />
       </Suspense>
 
-      {/* 9. GitHub Activity & Verified Metrics */}
+      {/* 8. GitHub Activity & Verified Metrics */}
       <Suspense fallback={<div className="sr-only">Loading GitHub Metrics...</div>}>
         <GitHubStats />
       </Suspense>
 
-      {/* 10. Direct Contact & Collaboration Form */}
+      {/* 9. Direct Contact & Collaboration Form */}
       <Suspense fallback={<div className="sr-only">Loading Contact...</div>}>
         <Contact />
       </Suspense>

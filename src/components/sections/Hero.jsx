@@ -17,10 +17,6 @@ export default function Hero() {
     scrollToSection('projects');
   };
 
-  const scrollToHighlights = () => {
-    scrollToSection('highlights');
-  };
-
   return (
     <section
       id="hero"
@@ -41,9 +37,9 @@ export default function Hero() {
 
       <button
         type="button"
-        onClick={scrollToHighlights}
+        onClick={scrollToProjects}
         className="animate-float absolute bottom-4 left-1/2 -translate-x-1/2 text-xs font-semibold uppercase tracking-[0.2em] text-muted transition-colors hover:text-accent-primary cursor-pointer hidden md:block"
-        aria-label={t('hero.exploreAria', {}, 'Scroll to explore highlights')}
+        aria-label={t('hero.exploreAria', {}, 'Scroll to projects')}
       >
         <span className="flex flex-col items-center gap-1.5">
           <span className="text-xs">{t('hero.exploreScroll', {}, 'Explore')}</span>

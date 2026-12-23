@@ -37,7 +37,6 @@ export const ar = {
   },
   navigation: {
     home: 'الرئيسية',
-    highlights: 'أبرز الإنجازات',
     projects: 'المشاريع',
     about: 'عني',
     experience: 'الخبرات',
@@ -87,20 +86,7 @@ export const ar = {
     downloadCv: 'تحميل السيرة الذاتية',
     contactMe: 'تواصل معي',
     exploreScroll: 'استكشف',
-    exploreAria: 'انتقل لاستكشاف أبرز الإنجازات',
-  },
-  highlights: {
-    title: 'لمحة سريعة',
-    description: 'ما بنيته، وما أدرسه، ومن أساعدهم.',
-    shippedTitle: 'تطبيقات ويب منشورة',
-    shippedDesc: 'أهمها Report BD وETA وLife OS، والخمسة الأخرى مشاريع أصغر.',
-    academicsTitle: 'بكالوريوس علوم الحاسب',
-    academicsDesc: 'قيد الدراسة في الجامعة الإسلامية بالمدينة المنورة منذ 2023.',
-    communityTitle: 'عضو في مجتمع المنح الدراسية',
-    communityDesc:
-      'أشارك في إدارته مشرفًا ومرشدًا. في 2026 أرشدت نحو 350 متقدمًا، وحصل 51 شخصًا من المجتمع على قبول مبدئي.',
-    credentialsTitle: 'شهادات دورات',
-    credentialsDesc: 'تطوير الويب وHTML وCSS وGit وVS Code وGoogle Sheets، ولكل منها رابط للشهادة.',
+    exploreAria: 'انتقل إلى المشاريع',
   },
   about: {
     title: 'نبذة عني',
@@ -288,6 +274,7 @@ export const ar = {
     metricShipped: 'تطبيقات ويب منشورة',
     metricDegree: 'الجامعة الإسلامية بالمدينة',
     metricMembers: 'عضو في مجتمع المنح الدراسية',
+    metricCertificates: 'شهادات دورات',
     topProjectsTitle: 'أهم {count} مشاريع',
     topProjectsDesc: 'أهم التطبيقات المتكاملة.',
     browseAllBtn: 'كل المشاريع ({count})',

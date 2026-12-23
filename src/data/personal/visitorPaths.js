@@ -116,7 +116,7 @@ export const visitorPaths = [
     rows: [
       { label: 'Community', value: '8,000+ member scholarship group' },
       { label: '2026 cycle', value: '~350 applicants guided' },
-      { label: 'Outcome', value: '51 selected, 15 visas' },
+      { label: 'Outcome', value: '51 selected and 15 visas across the community' },
       { label: 'Languages', value: 'Bengali, English, Arabic' },
     ],
     actions: [
@@ -131,7 +131,7 @@ export const visitorPaths = [
         rows: [
           { label: 'المجتمع', value: 'مجموعة منح دراسية تضم أكثر من 8,000 عضو' },
           { label: 'دورة 2026', value: 'إرشاد نحو 350 متقدمًا' },
-          { label: 'النتيجة', value: '51 مقبولًا، 15 تأشيرة' },
+          { label: 'النتيجة', value: '51 مقبولًا و15 تأشيرة على مستوى المجتمع' },
           { label: 'اللغات', value: 'البنغالية، الإنجليزية، العربية' },
         ],
         actions: [
@@ -146,7 +146,7 @@ export const visitorPaths = [
         rows: [
           { label: 'কমিউনিটি', value: '৮,০০০+ সদস্যের স্কলারশিপ গ্রুপ' },
           { label: '২০২৬ সাইকেল', value: '~৩৫০ জন আবেদনকারীকে গাইড' },
-          { label: 'ফলাফল', value: '৫১ জন নির্বাচিত, ১৫টি ভিসা' },
+          { label: 'ফলাফল', value: 'পুরো কমিউনিটিতে ৫১ জন নির্বাচিত, ১৫টি ভিসা' },
           { label: 'ভাষা', value: 'বাংলা, ইংরেজি, আরবি' },
         ],
         actions: [

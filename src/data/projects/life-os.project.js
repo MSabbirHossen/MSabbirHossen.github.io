@@ -86,6 +86,7 @@ export const lifeOsProject = {
   githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
   liveUrl: 'https://lifeosclient.vercel.app',
   screenshots: ['/screenshots/life-os-dashboard.png'],
+  previewImage: 'screenshots/previews/life-os-dashboard',
   featured: true,
   status: 'Completed',
   year: '2026',
