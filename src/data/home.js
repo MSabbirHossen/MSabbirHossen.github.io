@@ -89,17 +89,17 @@ export const backgroundRows = [
     id: 'mentor',
     when: '2025 to now',
     title: 'Volunteer mentor',
-    detail: 'Bangladeshi Saudi Scholarship Community, 8,000+ members',
+    detail: 'Islamic University of Madina Facebook group, 10,000+ members',
     i18n: {
       ar: {
         when: '2025 حتى الآن',
         title: 'مرشد متطوع',
-        detail: 'مجتمع المنح السعودية للبنغلاديشيين، أكثر من 8000 عضو',
+        detail: 'مجموعة الجامعة الإسلامية بالمدينة المنورة على فيسبوك، أكثر من 10,000 عضو',
       },
       bn: {
         when: '২০২৫ থেকে এখন',
         title: 'স্বেচ্ছাসেবী মেন্টর',
-        detail: 'বাংলাদেশি সৌদি স্কলারশিপ কমিউনিটি, ৮,০০০+ সদস্য',
+        detail: 'মদিনা ইসলামিক ইউনিভার্সিটি ফেসবুক গ্রুপ, ১০,০০০+ সদস্য',
       },
     },
   },

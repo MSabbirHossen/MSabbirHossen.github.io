@@ -94,7 +94,7 @@ const guideSteps = [
     badge: 'Experience',
     title: 'Volunteer work',
     description:
-      'I help run a scholarship community of 8,000+ members and guided about 350 applicants in 2026.',
+      'I help run a scholarship community of 10,000+ members and guided about 350 applicants in 2026.',
     to: '/experience',
     linkLabel: 'See experience',
     i18n: {
@@ -102,14 +102,14 @@ const guideSteps = [
         badge: 'الخبرة',
         title: 'العمل التطوعي',
         description:
-          'أساعد في إدارة مجتمع للمنح الدراسية يضم أكثر من 8000 عضو، وأرشدت نحو 350 متقدمًا في 2026.',
+          'أساعد في إدارة مجتمع للمنح الدراسية يضم أكثر من 10,000 عضو، وأرشدت نحو 350 متقدمًا في 2026.',
         linkLabel: 'شاهد الخبرة',
       },
       bn: {
         badge: 'অভিজ্ঞতা',
         title: 'স্বেচ্ছাসেবী কাজ',
         description:
-          '৮,০০০+ সদস্যের একটি স্কলারশিপ কমিউনিটি চালাতে সাহায্য করি। ২০২৬ সালে প্রায় ৩৫০ আবেদনকারীকে নির্দেশনা দিয়েছি।',
+          '১০,০০০+ সদস্যের একটি স্কলারশিপ কমিউনিটি চালাতে সাহায্য করি। ২০২৬ সালে প্রায় ৩৫০ আবেদনকারীকে নির্দেশনা দিয়েছি।',
         linkLabel: 'অভিজ্ঞতা দেখুন',
       },
     },

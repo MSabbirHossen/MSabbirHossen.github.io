@@ -82,8 +82,8 @@ export const experience = [
     id: 'community-mentorship',
     period: '2025 – Present · Voluntary Leadership',
     role: 'Community Administrator & Peer Mentor',
-    company: 'Bangladeshi Saudi Scholarship Community · Non-Profit Peer Network',
-    desc: 'Co-administer an 8,000+ member student community providing voluntary, structured orientation for prospective Bangladeshi applicants navigating Saudi university admissions and academic scholarship procedures.',
+    company: 'Islamic University of Madina Facebook Group · Non-Profit Peer Network',
+    desc: 'Co-administer a 10,000+ member student community providing voluntary, structured orientation for prospective Bangladeshi applicants navigating Saudi university admissions and academic scholarship procedures.',
     outcomes: [
       'Directly guided approximately 350 prospective applicants through documentation standards, institutional requirements, and portal submission workflows during the 2026 intake cycle.',
       'Facilitated peer-support operations across the community where 51 total applicants achieved primary institutional selection and 15 secured final university admission with visa issuance.',
@@ -98,7 +98,7 @@ export const experience = [
     ],
     // Headline numbers for the recruiter dossier; labels are i18n keys.
     metrics: [
-      { value: 8000, suffix: '+', labelKey: 'recruiter.mentorMembers' },
+      { value: 10000, suffix: '+', labelKey: 'recruiter.mentorMembers' },
       { value: 350, prefix: '~', labelKey: 'recruiter.mentorGuided' },
       { value: 51, labelKey: 'recruiter.mentorSelected' },
       { value: 15, labelKey: 'recruiter.mentorVisas' },
@@ -106,9 +106,9 @@ export const experience = [
     i18n: {
       ar: {
         role: 'مشرف مجتمع ومرشد أقران',
-        company: 'مجتمع المنح السعودية للطلاب البنغلاديشيين · شبكة أقران غير ربحية',
+        company: 'مجموعة الجامعة الإسلامية بالمدينة المنورة على فيسبوك · شبكة أقران غير ربحية',
         period: '2025 – الآن · قيادة تطوعية',
-        desc: 'أشارك في إدارة مجتمع طلابي يضم أكثر من 8,000 عضو، يقدّم توجيهًا تطوعيًا منظّمًا للمتقدّمين البنغاليين المحتملين في إجراءات القبول بالجامعات السعودية والمنح الدراسية.',
+        desc: 'أشارك في إدارة مجتمع طلابي يضم أكثر من 10,000 عضو، يقدّم توجيهًا تطوعيًا منظّمًا للمتقدّمين البنغاليين المحتملين في إجراءات القبول بالجامعات السعودية والمنح الدراسية.',
         outcomes: [
           'أرشدتُ مباشرةً نحو 350 متقدّمًا خلال دورة القبول 2026 في معايير المستندات والمتطلبات المؤسسية وخطوات التقديم عبر البوابات.',
           'سهّلتُ عمليات دعم الأقران في المجتمع، حيث حصل 51 متقدّمًا على القبول المبدئي، وحصل 15 على القبول الجامعي النهائي مع إصدار التأشيرة.',
@@ -116,9 +116,9 @@ export const experience = [
       },
       bn: {
         role: 'কমিউনিটি অ্যাডমিনিস্ট্রেটর ও পিয়ার মেন্টর',
-        company: 'বাংলাদেশি সৌদি স্কলারশিপ কমিউনিটি · অলাভজনক পিয়ার নেটওয়ার্ক',
+        company: 'মদিনা ইসলামিক ইউনিভার্সিটি ফেসবুক গ্রুপ · অলাভজনক পিয়ার নেটওয়ার্ক',
         period: '২০২৫ – বর্তমান · স্বেচ্ছাসেবী নেতৃত্ব',
-        desc: '৮,০০০+ সদস্যের একটি শিক্ষার্থী কমিউনিটির সহ-পরিচালনা করি, যা সৌদি বিশ্ববিদ্যালয়ে ভর্তি ও স্কলারশিপ প্রক্রিয়ায় সম্ভাব্য বাংলাদেশি আবেদনকারীদের স্বেচ্ছাসেবী, কাঠামোবদ্ধ দিকনির্দেশনা দেয়।',
+        desc: '১০,০০০+ সদস্যের একটি শিক্ষার্থী কমিউনিটির সহ-পরিচালনা করি, যা সৌদি বিশ্ববিদ্যালয়ে ভর্তি ও স্কলারশিপ প্রক্রিয়ায় সম্ভাব্য বাংলাদেশি আবেদনকারীদের স্বেচ্ছাসেবী, কাঠামোবদ্ধ দিকনির্দেশনা দেয়।',
         outcomes: [
           '২০২৬ ভর্তি মৌসুমে প্রায় ৩৫০ জন আবেদনকারীকে ডকুমেন্টেশন মান, প্রাতিষ্ঠানিক শর্ত ও পোর্টালে আবেদন জমার প্রক্রিয়ায় সরাসরি নির্দেশনা দিয়েছি।',
           'কমিউনিটিজুড়ে পিয়ার-সাপোর্ট কার্যক্রমে সহায়তা করেছি, যেখানে মোট ৫১ জন আবেদনকারী প্রাথমিক নির্বাচন পেয়েছেন এবং ১৫ জন ভিসাসহ চূড়ান্ত ভর্তি নিশ্চিত করেছেন।',
