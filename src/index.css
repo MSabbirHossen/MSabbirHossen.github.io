@@ -441,14 +441,6 @@ html:has(.site-menu[open]) {
   }
 }
 
-/* Pages with a mobile bottom contact bar (e.g. /recruiter) set this class
-   so floating buttons clear the bar. */
-@media (max-width: 767px) {
-  html.has-mobile-cta {
-    --floating-offset: 4.5rem;
-  }
-}
-
 .page-shell {
   width: min(100%, 80rem);
   margin-inline: auto;

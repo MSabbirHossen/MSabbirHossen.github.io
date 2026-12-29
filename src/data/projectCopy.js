@@ -1,0 +1,253 @@
+import { featuredApps } from './home';
+import { localize } from '../lib/localize';
+
+// Short, plain copy for the project list and the top of each case study.
+// The full technical notes stay in the matching file under data/projects.
+const otherApps = [
+  {
+    projectId: 'digital-life-lessons',
+    title: 'Digital Life Lessons',
+    summary: 'A place to write, share and sell short life lessons.',
+    build:
+      'React, Express, MongoDB, Firebase login and Stripe. Paid lessons unlock only after the server confirms the payment.',
+    i18n: {
+      ar: {
+        summary: 'مكان لكتابة دروس قصيرة من الحياة ومشاركتها وبيعها.',
+        build:
+          'مبني بـ React وExpress وMongoDB، مع تسجيل دخول Firebase ودفع Stripe. لا تُفتح الدروس المدفوعة إلا بعد أن يؤكد الخادم الدفع.',
+      },
+      bn: {
+        summary: 'জীবনের ছোট ছোট শিক্ষা লেখা, শেয়ার করা ও বিক্রির জায়গা।',
+        build:
+          'React, Express, MongoDB, Firebase লগইন ও Stripe। সার্ভার পেমেন্ট নিশ্চিত করলে তবেই পেইড লেসন খোলে।',
+      },
+    },
+  },
+  {
+    projectId: 'export-import-project',
+    title: 'Import Export Hub',
+    summary: 'A marketplace that connects exporters with importers.',
+    build:
+      'React, Express and MongoDB. The server checks a Firebase login before any protected action.',
+    i18n: {
+      ar: {
+        summary: 'سوق يربط المصدّرين بالمستوردين.',
+        build:
+          'مبني بـ React وExpress وMongoDB. يتحقق الخادم من تسجيل دخول Firebase قبل أي إجراء محمي.',
+      },
+      bn: {
+        summary: 'রপ্তানিকারক ও আমদানিকারকদের যুক্ত করার মার্কেটপ্লেস।',
+        build:
+          'React, Express ও MongoDB। সুরক্ষিত যেকোনো কাজের আগে সার্ভার Firebase লগইন যাচাই করে।',
+      },
+    },
+  },
+  {
+    projectId: 'movie-explorer',
+    title: 'MovieExplorer',
+    summary: 'Search films and TV shows, and keep a watchlist.',
+    build:
+      'React 19 and Tailwind CSS, with data from the TVMaze API. Search waits until you pause typing, so it makes fewer requests.',
+    i18n: {
+      ar: {
+        summary: 'ابحث عن الأفلام والمسلسلات واحتفظ بقائمة مشاهدة.',
+        build:
+          'مبني بـ React 19 وTailwind CSS، والبيانات من TVMaze API. ينتظر البحث حتى تتوقف عن الكتابة، فيرسل طلبات أقل.',
+      },
+      bn: {
+        summary: 'সিনেমা ও টিভি শো খুঁজুন, পছন্দেরগুলো তালিকায় রাখুন।',
+        build:
+          'React 19 ও Tailwind CSS, তথ্য আসে TVMaze API থেকে। টাইপ করা থামালে তবেই সার্চ চলে, তাই রিকোয়েস্ট কম লাগে।',
+      },
+    },
+  },
+  {
+    projectId: 'online-game-library',
+    title: 'GameHub',
+    summary: 'A game library you can browse, search and filter.',
+    build:
+      'React 19, Firebase and Framer Motion. Game pages and profiles open only after you log in.',
+    i18n: {
+      ar: {
+        summary: 'مكتبة ألعاب يمكنك تصفحها والبحث فيها وتصفيتها.',
+        build:
+          'مبني بـ React 19 وFirebase وFramer Motion. لا تُفتح صفحات الألعاب والملفات الشخصية إلا بعد تسجيل الدخول.',
+      },
+      bn: {
+        summary: 'গেমের লাইব্রেরি, যেখানে দেখা, খোঁজা ও ফিল্টার করা যায়।',
+        build: 'React 19, Firebase ও Framer Motion। লগইন করলে তবেই গেমের পাতা ও প্রোফাইল খোলে।',
+      },
+    },
+  },
+  {
+    projectId: 'personal-app-store',
+    title: 'Personal App Store',
+    summary: 'Find apps, install them and see them all in one list.',
+    build:
+      'React 19 and Firebase login. Installed apps are saved in your browser, so it needs no backend.',
+    i18n: {
+      ar: {
+        summary: 'ابحث عن التطبيقات وثبّتها وشاهدها كلها في قائمة واحدة.',
+        build:
+          'مبني بـ React 19 وتسجيل دخول Firebase. تُحفظ التطبيقات المثبتة في متصفحك، فلا يحتاج إلى خادم.',
+      },
+      bn: {
+        summary: 'অ্যাপ খুঁজুন, ইনস্টল করুন, সব এক তালিকায় দেখুন।',
+        build:
+          'React 19 ও Firebase লগইন। ইনস্টল করা অ্যাপ ব্রাউজারেই সংরক্ষিত থাকে, তাই ব্যাকএন্ড লাগে না।',
+      },
+    },
+  },
+];
+
+// Three things each app does, in the visitor's language.
+const points = {
+  'report-bd': {
+    en: [
+      'Fill in one day at a time on a phone, or the whole month in a table on a computer.',
+      'Mentors review each month and leave advice in a thread.',
+      'Print the month as an A4 report with signature lines.',
+    ],
+    ar: [
+      'املأ يومًا واحدًا في كل مرة من الهاتف، أو الشهر كله في جدول على الحاسوب.',
+      'يراجع المشرفون كل شهر ويتركون نصائحهم في محادثة.',
+      'اطبع الشهر كتقرير A4 فيه مكان للتوقيع.',
+    ],
+    bn: [
+      'ফোনে একদিন করে লিখুন, অথবা কম্পিউটারে পুরো মাস এক টেবিলে।',
+      'মেন্টররা প্রতি মাস রিভিউ করেন এবং থ্রেডে পরামর্শ দেন।',
+      'স্বাক্ষরের জায়গাসহ পুরো মাস A4 রিপোর্ট হিসেবে প্রিন্ট করুন।',
+    ],
+  },
+  'eta-digital-education-platform': {
+    en: [
+      'Exams are timed and marked on the server, and the answers never reach the browser.',
+      'Teachers publish grades, and guardians can follow their students.',
+      'Works in English and Arabic, with an AI study assistant.',
+    ],
+    ar: [
+      'يُضبط وقت الاختبارات وتصحيحها على الخادم، ولا تصل الإجابات إلى المتصفح.',
+      'ينشر المعلمون الدرجات، ويتابع أولياء الأمور طلابهم.',
+      'يعمل بالإنجليزية والعربية، مع مساعد دراسي بالذكاء الاصطناعي.',
+    ],
+    bn: [
+      'পরীক্ষার সময় ও নম্বর সার্ভারে ঠিক হয়, উত্তর কখনো ব্রাউজারে যায় না।',
+      'শিক্ষকরা গ্রেড প্রকাশ করেন, অভিভাবকরা শিক্ষার্থীর খোঁজ রাখতে পারেন।',
+      'ইংরেজি ও আরবিতে চলে, সঙ্গে আছে এআই স্টাডি অ্যাসিস্ট্যান্ট।',
+    ],
+  },
+  'life-os': {
+    en: [
+      'Ten trackers feed one daily screen, from prayer and habits to money and study.',
+      'Charts show your spending, habits and health.',
+      'Download everything you saved as a JSON file in one click.',
+    ],
+    ar: [
+      'عشر أدوات متابعة تصب في شاشة يومية واحدة، من الصلاة والعادات إلى المال والدراسة.',
+      'رسوم بيانية تعرض مصروفك وعاداتك وصحتك.',
+      'نزّل كل ما حفظته في ملف JSON بنقرة واحدة.',
+    ],
+    bn: [
+      'নামাজ, অভ্যাস, টাকা, পড়াশোনাসহ দশটি ট্র্যাকার মিলে একটি দৈনিক স্ক্রিন।',
+      'চার্টে দেখুন আপনার খরচ, অভ্যাস ও স্বাস্থ্য।',
+      'এক ক্লিকে আপনার সব তথ্য JSON ফাইলে নামান।',
+    ],
+  },
+  'digital-life-lessons': {
+    en: [
+      'Write lessons and keep each one public or private.',
+      'Some lessons are free. Others open after a Stripe payment.',
+      'Readers can report a lesson, and admins review it.',
+    ],
+    ar: [
+      'اكتب دروسًا واجعل كلًّا منها عامًا أو خاصًا.',
+      'بعض الدروس مجاني، وبعضها يُفتح بعد الدفع عبر Stripe.',
+      'يمكن للقراء الإبلاغ عن درس، فيراجعه المشرفون.',
+    ],
+    bn: [
+      'লেসন লিখুন, প্রতিটি সবার জন্য বা শুধু নিজের জন্য রাখুন।',
+      'কিছু লেসন ফ্রি, বাকিগুলো Stripe পেমেন্টের পর খোলে।',
+      'পাঠক কোনো লেসন রিপোর্ট করলে অ্যাডমিনরা তা দেখেন।',
+    ],
+  },
+  'export-import-project': {
+    en: [
+      'Exporters manage their products, and importers record what they import.',
+      'Log in to see and manage your own products and imports.',
+      'The server limits how often it can be called and accepts only known sites.',
+    ],
+    ar: [
+      'يدير المصدّرون منتجاتهم، ويسجّل المستوردون ما يستوردونه.',
+      'سجّل الدخول لترى منتجاتك ووارداتك وتديرها.',
+      'يحدّ الخادم من عدد الطلبات ولا يقبل إلا المواقع المعروفة.',
+    ],
+    bn: [
+      'রপ্তানিকারকরা পণ্য সামলান, আমদানিকারকরা আমদানির হিসাব রাখেন।',
+      'লগইন করে নিজের পণ্য ও আমদানি দেখুন এবং সামলান।',
+      'সার্ভার রিকোয়েস্টের সংখ্যা সীমিত রাখে এবং শুধু পরিচিত সাইট গ্রহণ করে।',
+    ],
+  },
+  'movie-explorer': {
+    en: [
+      'Search for a title and see results as you type.',
+      'Filter by genre and status, and sort by rating, date or title.',
+      'Save titles to a watchlist that stays in your browser.',
+    ],
+    ar: [
+      'ابحث عن عنوان وشاهد النتائج أثناء الكتابة.',
+      'صفِّ حسب النوع والحالة، ورتّب حسب التقييم أو التاريخ أو العنوان.',
+      'احفظ العناوين في قائمة مشاهدة تبقى في متصفحك.',
+    ],
+    bn: [
+      'নাম লিখুন, টাইপ করতে করতেই ফল দেখুন।',
+      'ধরন ও অবস্থা দিয়ে ফিল্টার করুন, রেটিং, তারিখ বা নামে সাজান।',
+      'পছন্দেরগুলো তালিকায় রাখুন, তা ব্রাউজারেই থেকে যায়।',
+    ],
+  },
+  'online-game-library': {
+    en: [
+      'Browse games, search them and filter by category.',
+      'Log in with email or Google to open a game or your profile.',
+      'Edit your profile and upload a photo.',
+    ],
+    ar: [
+      'تصفّح الألعاب وابحث فيها وصفِّها حسب الفئة.',
+      'سجّل الدخول بالبريد أو Google لفتح لعبة أو ملفك الشخصي.',
+      'عدّل ملفك الشخصي وارفع صورة.',
+    ],
+    bn: [
+      'গেম দেখুন, খুঁজুন ও ক্যাটাগরি দিয়ে ফিল্টার করুন।',
+      'গেম বা প্রোফাইল খুলতে ইমেইল বা Google দিয়ে লগইন করুন।',
+      'প্রোফাইল সম্পাদনা করুন ও ছবি আপলোড করুন।',
+    ],
+  },
+  'personal-app-store': {
+    en: [
+      'Search and sort the app catalogue.',
+      'Log in with Google, GitHub or email.',
+      'Installed apps stay in your list after a refresh.',
+    ],
+    ar: [
+      'ابحث في قائمة التطبيقات ورتّبها.',
+      'سجّل الدخول بـ Google أو GitHub أو البريد.',
+      'تبقى التطبيقات المثبتة في قائمتك بعد تحديث الصفحة.',
+    ],
+    bn: [
+      'অ্যাপের তালিকায় খুঁজুন ও সাজান।',
+      'Google, GitHub বা ইমেইল দিয়ে লগইন করুন।',
+      'পেজ রিফ্রেশ করলেও ইনস্টল করা অ্যাপ তালিকায় থাকে।',
+    ],
+  },
+};
+
+export function getProjectCopy(project, language) {
+  const entry = [...featuredApps, ...otherApps].find(({ projectId }) => projectId === project.id);
+  if (!entry)
+    return { title: project.title, summary: project.summary ?? '', build: '', points: [] };
+
+  const projectPoints = points[project.id] ?? {};
+  return {
+    ...localize(entry, language),
+    points: projectPoints[language] ?? projectPoints.en ?? [],
+  };
+}

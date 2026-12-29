@@ -40,7 +40,7 @@ export default function Header({ onOpenGuide }) {
     navigateToSection({ event, sectionId, location, navigate });
 
   return (
-    <header className="on-navy sticky top-0 z-50">
+    <header className="on-navy sticky top-0 z-50 shadow-[0_1px_0_var(--color-navy)]">
       <div className="wide-shell flex items-center gap-1 py-3 sm:gap-3">
         <Link
           to="/"

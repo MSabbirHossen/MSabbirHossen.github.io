@@ -36,6 +36,8 @@ const Button = forwardRef(function Button(
       'bg-transparent text-secondary hover:bg-accent-primary/5 hover:text-accent-primary active:bg-accent-primary/10',
     // Reserved for "message me" actions; nothing else on the site is yellow.
     cta: 'bg-cta text-cta-ink font-bold whitespace-nowrap hover:bg-cta-hover active:scale-[0.98]',
+    // Main action on a navy band when it is not about messaging.
+    light: 'bg-white text-navy font-bold hover:bg-on-navy active:scale-[0.98]',
     danger: 'bg-red-700 hover:bg-red-800 active:bg-red-900 text-white',
   };
 
