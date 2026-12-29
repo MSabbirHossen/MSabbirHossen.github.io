@@ -38,7 +38,7 @@ export const AI_RESPONSE_TEMPLATES = {
       'He is actively available for Junior MERN Stack Developer, Full-Stack, Backend, or Frontend roles, internships, and freelance projects.\n' +
       'Feel free to connect directly via WhatsApp or email!',
     experience:
-      '**Experience:**\n\n• **Report BD:** Multi-tenant reporting and mentorship platform, built solo with TypeScript, React 19, Express 4, MongoDB Atlas and Zod.\n• **ETA:** Multi-tenant academic platform, built solo with Next.js 15, Express and MongoDB Atlas.\n• **Volunteer mentor:** Helps run a scholarship community of 8,000+ members.',
+      '**Experience:**\n\n• **Report BD:** Multi-tenant reporting and mentorship platform, built solo with TypeScript, React 19, Express 4, MongoDB Atlas and Zod.\n• **ETA:** Multi-tenant academic platform, built solo with Next.js 15, Express and MongoDB Atlas.\n• **Volunteer mentor:** Helps run a scholarship community of 10,000+ members.',
     currentFocus: '**What Sabbir is Actively Building & Learning Right Now:**',
     education: (latest) =>
       latest
@@ -108,7 +108,7 @@ export const AI_RESPONSE_TEMPLATES = {
       'صابر متاح حالياً للانضمام إلى فرص عمل بدوام كامل أو عن بُعد كمطور MERN Stack مبتدئ (Junior Full-Stack / Backend / Frontend)، أو تدريب عملي، أو مشاريع حرة.\n' +
       'يسعده تواصلك المباشر عبر WhatsApp أو البريد الإلكتروني!',
     experience:
-      '**الخبرة:**\n\n• **Report BD:** منصة تقارير وإرشاد متعددة المستأجرين، بناها بمفرده باستخدام TypeScript وReact 19 وExpress 4 وMongoDB Atlas وZod.\n• **ETA:** منصة أكاديمية متعددة المستأجرين، بناها بمفرده باستخدام Next.js 15 وExpress وMongoDB Atlas.\n• **مرشد متطوع:** يشارك في إدارة مجتمع للمنح الدراسية يضم أكثر من 8,000 عضو.',
+      '**الخبرة:**\n\n• **Report BD:** منصة تقارير وإرشاد متعددة المستأجرين، بناها بمفرده باستخدام TypeScript وReact 19 وExpress 4 وMongoDB Atlas وZod.\n• **ETA:** منصة أكاديمية متعددة المستأجرين، بناها بمفرده باستخدام Next.js 15 وExpress وMongoDB Atlas.\n• **مرشد متطوع:** يشارك في إدارة مجتمع للمنح الدراسية يضم أكثر من 10,000 عضو.',
     currentFocus: '**ما يقوم صابر ببنائه وتعلمه بنشاط في الوقت الحالي:**',
     education: (latest) =>
       latest
@@ -178,7 +178,7 @@ export const AI_RESPONSE_TEMPLATES = {
       'তিনি বর্তমানে জুনিয়র MERN স্ট্যাক ডেভেলপার, ফুল-স্ট্যাক, ব্যাকএন্ড বা ফ্রন্টএন্ড রোল, ইন্টার্নশিপ এবং ফ্রিল্যান্স প্রজেক্টের জন্য উন্মুক্ত।\n' +
       'সরাসরি হোয়াটসঅ্যাপ বা ইমেইলের মাধ্যমে যোগাযোগ করতে পারেন!',
     experience:
-      '**অভিজ্ঞতা:**\n\n• **Report BD:** TypeScript, React 19, Express 4, MongoDB Atlas ও Zod দিয়ে একা তৈরি মাল্টি-টেন্যান্ট রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম।\n• **ETA:** Next.js 15, Express ও MongoDB Atlas দিয়ে একা তৈরি মাল্টি-টেন্যান্ট একাডেমিক প্ল্যাটফর্ম।\n• **স্বেচ্ছাসেবী মেন্টর:** ৮,০০০+ সদস্যের একটি স্কলারশিপ কমিউনিটি পরিচালনায় সাহায্য করেন।',
+      '**অভিজ্ঞতা:**\n\n• **Report BD:** TypeScript, React 19, Express 4, MongoDB Atlas ও Zod দিয়ে একা তৈরি মাল্টি-টেন্যান্ট রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম।\n• **ETA:** Next.js 15, Express ও MongoDB Atlas দিয়ে একা তৈরি মাল্টি-টেন্যান্ট একাডেমিক প্ল্যাটফর্ম।\n• **স্বেচ্ছাসেবী মেন্টর:** ১০,০০০+ সদস্যের একটি স্কলারশিপ কমিউনিটি পরিচালনায় সাহায্য করেন।',
     currentFocus: '**সাব্বির বর্তমানে যা সক্রিয়ভাবে তৈরি ও শিখছেন:**',
     education: (latest) =>
       latest

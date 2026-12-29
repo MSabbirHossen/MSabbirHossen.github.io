@@ -260,7 +260,7 @@ export const en = {
       },
       experience: {
         q: 'What experience do you have?',
-        a: 'Eight projects, plus volunteer work. I help run a scholarship community of 8,000+ members and guided about 350 applicants in 2026.',
+        a: 'Eight projects, plus volunteer work. I help run a scholarship community of 10,000+ members and guided about 350 applicants in 2026.',
       },
       availability: {
         q: 'Are you available?',

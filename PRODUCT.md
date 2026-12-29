@@ -22,7 +22,7 @@ A personal developer portfolio that turns a visitor's evaluation into a direct c
 
 ## Positioning
 
-The work is production software, not templates: three flagship full-stack systems (Report BD, ETA LMS, Life OS) with live deployments, public repositories, and written case studies. They cover monorepo architecture, optimistic concurrency, Zod validation boundaries, audit logging, and trilingual i18n. The candidate is trilingual in practice (Bengali native, English fluent, Arabic conversational) and the portfolio itself ships in English, Arabic (right-to-left), and Bengali. He also has documented mentorship impact (an 8,000+ member scholarship community; ~350 applicants guided, 51 selected, 15 visas in 2026). Few junior portfolios can truthfully claim all of these together.
+The work is production software, not templates: three flagship full-stack systems (Report BD, ETA LMS, Life OS) with live deployments, public repositories, and written case studies. They cover monorepo architecture, optimistic concurrency, Zod validation boundaries, audit logging, and trilingual i18n. The candidate is trilingual in practice (Bengali native, English fluent, Arabic conversational) and the portfolio itself ships in English, Arabic (right-to-left), and Bengali. He also has documented mentorship impact (a 10,000+ member scholarship community; ~350 applicants guided, 51 selected, 15 visas in 2026). Few junior portfolios can truthfully claim all of these together.
 
 ## Operating Context
 

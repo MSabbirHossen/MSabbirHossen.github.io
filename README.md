@@ -102,7 +102,7 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 
 - B.Sc. in Computer Science & Information record at the Islamic University of Madinah.
 - 5 verified technical credentials issued by Programming Hero and Udemy with credential IDs.
-- Documented community leadership across an 8,000+ member scholarship applicant network (~350 candidates guided, 51 selected, 15 visas finalized in 2026).
+- Documented community leadership across a 10,000+ member scholarship applicant network (~350 candidates guided, 51 selected, 15 visas finalized in 2026).
 
 ### 6. Developer Hub & WhatsApp Note Generator (`/developer`)
 
