@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { HiMenu } from 'react-icons/hi';
 
 import Button from '../common/Button';
@@ -9,6 +9,9 @@ import ThemeToggle from './ThemeToggle';
 import { HEADER_LINKS } from '../../data/navigation';
 import { getMovedSectionPath, navigateToSection, scrollToSection } from '../../lib/navigation';
 import { useTranslation } from '../../i18n';
+
+const navLinkClass =
+  'inline-flex min-h-11 items-center text-lg whitespace-nowrap text-on-navy underline-offset-8 transition-colors hover:text-white aria-[current=page]:text-white aria-[current=page]:underline aria-[current=page]:decoration-2';
 
 export default function Header({ onOpenGuide }) {
   const { t } = useTranslation();
@@ -29,7 +32,7 @@ export default function Header({ onOpenGuide }) {
       return;
     }
 
-    scrollToSection(target, location.hash ? 'auto' : 'smooth');
+    scrollToSection(target, location.hash ? 'instant' : 'smooth');
     navigate(
       { pathname: location.pathname, search: location.search },
       { replace: true, state: null }
@@ -51,21 +54,27 @@ export default function Header({ onOpenGuide }) {
         </Link>
 
         <nav className="ms-9 hidden gap-7 md:flex" aria-label={t('navigation.primaryNav')}>
-          {HEADER_LINKS.map(({ section, labelKey }) => (
-            <a
-              key={section}
-              href={`/#${section}`}
-              onClick={goTo(section)}
-              className="inline-flex min-h-11 items-center text-lg text-on-navy transition-colors hover:text-white"
-            >
-              {t(labelKey)}
-            </a>
-          ))}
+          {HEADER_LINKS.map(({ section, to, labelKey }) =>
+            to ? (
+              <NavLink key={to} to={to} className={navLinkClass}>
+                {t(labelKey)}
+              </NavLink>
+            ) : (
+              <a
+                key={section}
+                href={`/#${section}`}
+                onClick={goTo(section)}
+                className={navLinkClass}
+              >
+                {t(labelKey)}
+              </a>
+            )
+          )}
         </nav>
 
         <span className="grow" />
 
-        <div className="hidden items-center gap-1 md:flex">
+        <div className="hidden items-center gap-1 lg:flex">
           <LanguageToggle />
           <ThemeToggle />
         </div>

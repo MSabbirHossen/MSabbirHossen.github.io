@@ -15,14 +15,14 @@ const THEMES = [
 
 function ChoiceGroup({ label, children }) {
   return (
-    <div role="group" aria-label={label} className="flex flex-col gap-3 md:hidden">
+    <div role="group" aria-label={label} className="flex flex-col gap-3 lg:hidden">
       <p className="text-lg text-on-navy">{label}</p>
       <div className="flex flex-wrap gap-2">{children}</div>
     </div>
   );
 }
 
-/** Menu with every page. On phones it also holds the language and theme choices. */
+/** Menu with every page. On phones and tablets it also holds the language and theme choices. */
 export default function SiteMenu({ isOpen, onClose, onOpenGuide }) {
   const { t, language, setLanguage, supportedLanguages } = useTranslation();
   const { theme, setTheme } = useTheme();

@@ -4,16 +4,16 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 
 import Header from '../components/layout/Header';
 import Footer from '../components/footer/Footer';
-import useAIChat from '../hooks/useAIChat';
+import useGuidePanel from '../hooks/useGuidePanel';
 import PortfolioGuideModal from '../components/guide/PortfolioGuideModal';
 import { EASINGS } from '../lib/motion';
 import { useTranslation } from '../i18n';
 
-const AIChatModal = lazy(() => import('../components/common/AIChatModal'));
+const GuidePanel = lazy(() => import('../components/guide/GuidePanel'));
 
 export default function MainLayout() {
   const { t } = useTranslation();
-  const chat = useAIChat();
+  const guide = useGuidePanel();
   const location = useLocation();
   const shouldReduceMotion = useReducedMotion();
 
@@ -25,7 +25,7 @@ export default function MainLayout() {
       >
         {t('common.skipToContent', {}, 'Skip to main content')}
       </a>
-      <Header onOpenGuide={chat.openChat} />
+      <Header onOpenGuide={guide.open} />
       <main id="main-content" tabIndex={-1} className="grow outline-none">
         {/* No entrance on first load: it would only delay the headline. */}
         <AnimatePresence initial={false}>
@@ -44,24 +44,9 @@ export default function MainLayout() {
       </main>
       <Footer />
       <PortfolioGuideModal />
-      {chat.isOpen && (
+      {guide.isOpen && (
         <Suspense fallback={null}>
-          <AIChatModal
-            isOpen={chat.isOpen}
-            messages={chat.messages}
-            input={chat.input}
-            isTyping={chat.isTyping}
-            quickPrompts={chat.quickPrompts}
-            featuredProjectHighlights={chat.featuredProjectHighlights}
-            recentWorkHighlights={chat.recentWorkHighlights}
-            hasConversation={chat.hasConversation}
-            announcement={chat.announcement}
-            onClose={chat.closeChat}
-            onNewChat={chat.startNewChat}
-            onChange={chat.setInput}
-            onSend={chat.sendMessage}
-            onAction={chat.triggerAction}
-          />
+          <GuidePanel onClose={guide.close} />
         </Suspense>
       )}
     </div>

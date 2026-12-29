@@ -2,10 +2,11 @@ import { portfolioData } from './index';
 
 const { github, linkedin } = portfolioData.personalInfo;
 
-// Homepage sections shown in the header.
+// Homepage sections and pages shown in the header.
 export const HEADER_LINKS = [
   { section: 'projects', labelKey: 'site.work' },
   { section: 'background', labelKey: 'site.background' },
+  { to: '/recruiter', labelKey: 'site.recruiters' },
 ];
 
 // Every other page, listed in the menu.

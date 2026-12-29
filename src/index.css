@@ -7,6 +7,7 @@
   --font-sans:
     'Anek Latin', 'Anek Bangla', 'Noto Kufi Arabic', system-ui, -apple-system, sans-serif;
   --font-display: var(--font-sans);
+  --font-signature: 'Caveat', cursive;
   --font-mono: 'JetBrains Mono', monospace;
 
   /* Small sizes run larger than Tailwind's defaults: Anek is a compact face. */
@@ -401,6 +402,11 @@ html[lang='bn'] .display-type {
   padding: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+}
+
+.site-menu.guide-panel {
+  width: min(36rem, 100vw);
+  overflow: hidden;
 }
 
 .site-menu::backdrop {

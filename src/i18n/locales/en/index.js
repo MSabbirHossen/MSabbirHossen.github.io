@@ -77,6 +77,7 @@ export const en = {
     name: 'Sabbir Hossen',
     work: 'Work',
     background: 'Background',
+    recruiters: 'Recruiters',
     messageMe: 'Message me',
     menu: 'Menu',
     footerNav: 'Footer links',
@@ -92,7 +93,7 @@ export const en = {
     heroIntro: 'Junior MERN developer in Madinah, open to remote roles and internships.',
     messageOnWhatsApp: 'Message me on WhatsApp',
     downloadCv: 'Download CV',
-    portraitAlt: 'Sabbir Hossen, smiling, in a white thobe and a red and white headscarf',
+    portraitAlt: 'Sabbir Hossen, smiling, in a white thobe and a patterned headscarf',
     workTitle: 'Three apps you can open now',
     openNamed: 'Open {name}',
     openApp: 'Open the app',
@@ -460,6 +461,75 @@ export const en = {
     restart: 'Restart',
     skipTour: 'Skip Tour',
     shortcutHint: 'Shortcut: Control or Command plus K',
+  },
+  askGuide: {
+    inputLabel: 'Type a question',
+    ask: 'Ask',
+    start: 'Or pick a question',
+    more: 'More questions',
+    allQuestions: 'All questions',
+    sendQuestion: 'Send it on WhatsApp',
+    unknownMessage: 'Hi Sabbir, I have a question about your portfolio: {question}',
+    links: {
+      skills: 'See skills by project',
+      contact: 'Other ways to reach me',
+      architecture: "See how it's built",
+      github: 'Open my GitHub',
+      site: 'Open the site guide',
+      llms: 'Open llms.txt',
+    },
+    topics: {
+      projects: {
+        q: 'What have you built?',
+        a: 'Eight web apps. All are live, and the code is public. These are the three biggest.',
+      },
+      skills: {
+        q: 'What do you work with?',
+        a: 'React and TypeScript in the browser. Node.js, Express and MongoDB on the server. Firebase for login.',
+      },
+      hire: {
+        q: 'Why should we hire you?',
+        a: 'I finish what I start: all eight projects are live. I test my code: Report BD has 148 automated tests. I am a junior developer, still studying Computer Science.',
+      },
+      experience: {
+        q: 'What experience do you have?',
+        a: 'Eight projects, plus volunteer work. I help run a scholarship community of 8,000+ members and guided about 350 applicants in 2026.',
+      },
+      availability: {
+        q: 'Are you available?',
+        a: 'Yes. I am open to remote roles, internships and freelance projects. I live in Madinah (UTC+3) and can relocate.',
+      },
+      contact: { q: 'How do I reach you?', a: 'WhatsApp is the fastest way. Email works too.' },
+      architecture: {
+        q: 'How do you build an app?',
+        a: 'In Report BD, the browser and the server check data with the same rules. If two people edit one report, the app stops the older copy from replacing the newer one.',
+      },
+      education: {
+        q: 'What are you studying?',
+        a: 'Computer Science at the Islamic University of Madinah.',
+      },
+      certificates: {
+        q: 'Do you have certificates?',
+        a: 'Five, all from courses. The main one is the Complete Web Development Course from Programming Hero.',
+      },
+      cv: {
+        q: 'Can I see your CV?',
+        a: 'Yes, it is a PDF. The recruiter page has the same facts on one screen.',
+      },
+      code: {
+        q: 'Where is your code?',
+        a: 'On GitHub. The code for all eight projects is public.',
+      },
+      site: {
+        q: 'How does this site work?',
+        a: 'The site guide lists every page and answers common questions. There is also a plain-text version for AI tools.',
+      },
+      greeting: { q: 'Hello', a: 'Hello! Pick a question below, or type your own.' },
+      thanks: { q: 'Thank you', a: "You're welcome." },
+      unknown: {
+        a: "I don't have a prepared answer for that. You can send the question to me on WhatsApp.",
+      },
+    },
   },
   ai: {
     guideTitle: 'Portfolio Guide',
