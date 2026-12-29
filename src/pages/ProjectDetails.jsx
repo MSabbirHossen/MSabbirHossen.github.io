@@ -9,6 +9,7 @@ import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
 import Reveal from '../components/animations/Reveal';
 import { useTranslation } from '../i18n';
+import { getProjectMeta } from '../lib/projectMeta';
 
 import ProjectHero from '../components/project-details/ProjectHero';
 import ProjectLinks from '../components/project-details/ProjectLinks';
@@ -36,13 +37,12 @@ export default function ProjectDetails() {
     currentIndex < allProjects.length - 1 ? allProjects[currentIndex + 1] : allProjects[0];
 
   const siteUrl = portfolioData.personalInfo.website.replace(/\/$/, '');
-  const canonicalUrl = `${siteUrl}/projects/${project.id}`;
-  const pageTitle = `${project.title} | Projects | Md. Sabbir Hossen`;
-  const metaDescription =
-    project.overview.length > 160 ? `${project.overview.slice(0, 157)}...` : project.overview;
-  const socialImage = project.screenshots?.[0]
-    ? `${siteUrl}${project.screenshots[0]}`
-    : `${siteUrl}/screenshots/portfolio-preview.png`;
+  const {
+    title: pageTitle,
+    description: metaDescription,
+    url: canonicalUrl,
+    image: socialImage,
+  } = getProjectMeta(project, portfolioData.personalInfo.website);
 
   const projectSchema = {
     '@context': 'https://schema.org',
@@ -177,7 +177,7 @@ export default function ProjectDetails() {
             )}
 
             <Reveal delay={0.15} className="md:hidden">
-              <ProjectPreview title={project.title} screenshots={project.screenshots} />
+              <ProjectPreview project={project} />
             </Reveal>
           </aside>
         </div>

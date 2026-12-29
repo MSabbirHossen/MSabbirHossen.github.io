@@ -19,6 +19,7 @@ import TagList from '../components/common/TagList';
 import Card from '../components/common/Card';
 import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
+import ProjectScreenshot from '../components/projects/ProjectScreenshot';
 import Reveal from '../components/animations/Reveal';
 import { useTranslation } from '../i18n';
 
@@ -32,7 +33,7 @@ export default function Recruiter() {
   const canonicalUrl = `${siteUrl}/recruiter`;
   const pageTitle = t('recruiter.pageTitle', { name: personalInfo.name });
   const pageDescription = t('recruiter.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   // Top 3 Flagship Projects in approved ranking
   const topProjects = ['report-bd', 'eta-digital-education-platform', 'life-os']
@@ -303,12 +304,7 @@ export default function Recruiter() {
 
           <div className="grid grid-cols-1 gap-6">
             {topProjects.map((project, idx) => {
-              const image = project.screenshots?.[0];
-              const imageSrc = image
-                ? image.startsWith('http')
-                  ? image
-                  : `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`
-                : null;
+              const hasImage = Boolean(project.images || project.screenshots?.length);
               const highlights = (project.recruiterHighlights || project.keyFeatures || []).slice(
                 0,
                 2
@@ -319,11 +315,12 @@ export default function Recruiter() {
                   <Card hover={false} className="border-default p-6 sm:p-7">
                     <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
                       {/* Project Image */}
-                      {imageSrc && (
+                      {hasImage && (
                         <div className="lg:col-span-5 overflow-hidden rounded-xl border border-default surface">
-                          <img
-                            src={imageSrc}
-                            alt=""
+                          <ProjectScreenshot
+                            project={project}
+                            sizes="(min-width: 1024px) 40vw, 100vw"
+                            loading="lazy"
                             aria-hidden="true"
                             className="aspect-video w-full object-cover"
                           />
@@ -332,7 +329,7 @@ export default function Recruiter() {
 
                       {/* Project Details */}
                       <div
-                        className={`space-y-3.5 ${imageSrc ? 'lg:col-span-7' : 'lg:col-span-12'}`}
+                        className={`space-y-3.5 ${hasImage ? 'lg:col-span-7' : 'lg:col-span-12'}`}
                       >
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <div className="flex items-center gap-2">

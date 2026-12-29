@@ -26,7 +26,7 @@ export default function EducationPage() {
   const canonicalUrl = `${siteUrl}/education`;
   const pageTitle = t('education.pageTitle', { name: personalInfo.name });
   const pageDescription = t('education.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   const educationSchema = {
     '@context': 'https://schema.org',

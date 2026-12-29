@@ -241,7 +241,7 @@ export default function DeveloperPage() {
   const canonicalUrl = `${siteUrl}/developer`;
   const pageTitle = t('developer.pageTitle', { name: personalInfo.name });
   const pageDescription = t('developer.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   const handleCopyProfile = () => {
     navigator.clipboard.writeText('https://msabbirhossen.github.io/developer');

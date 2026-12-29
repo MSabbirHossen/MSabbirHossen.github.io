@@ -17,7 +17,7 @@ export default function Home() {
   const pageTitle = t('home.pageTitle');
   const pageDescription = t('home.pageDescription');
   const canonicalUrl = 'https://msabbirhossen.github.io/';
-  const socialImage = 'https://msabbirhossen.github.io/og-image.svg';
+  const socialImage = 'https://msabbirhossen.github.io/og-image.png';
 
   const websiteSchema = {
     '@context': 'https://schema.org',

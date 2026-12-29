@@ -7,6 +7,7 @@ import Card from '../common/Card';
 import Typography from '../common/Typography';
 import Button from '../common/Button';
 import Badge from '../common/Badge';
+import ProjectScreenshot from '../projects/ProjectScreenshot';
 import { portfolioData } from '../../data';
 import { EASINGS } from '../../lib/motion';
 import { useTranslation } from '../../i18n';
@@ -132,12 +133,7 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
 
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               {associatedProjects.map((project) => {
-                const image = project.screenshots?.[0];
-                const imageSrc = image
-                  ? image.startsWith('http')
-                    ? image
-                    : `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`
-                  : null;
+                const hasImage = Boolean(project.images || project.screenshots?.length);
 
                 return (
                   <div
@@ -145,11 +141,12 @@ export default function SkillEvidencePanel({ selectedSkill, onClear }) {
                     className="group flex flex-col justify-between rounded-xl border border-default bg-surface/80 p-4 transition-all duration-300 hover:border-accent-primary/40 hover:bg-surface"
                   >
                     <div className="flex items-start gap-4">
-                      {imageSrc && (
+                      {hasImage && (
                         <div className="hidden h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-default surface sm:block">
-                          <img
-                            src={imageSrc}
-                            alt=""
+                          <ProjectScreenshot
+                            project={project}
+                            sizes="96px"
+                            loading="lazy"
                             aria-hidden="true"
                             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                           />

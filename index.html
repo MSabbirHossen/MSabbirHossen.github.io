@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <!-- main.jsx removes data-static-meta tags before React renders each page's own -->
+    <meta name="robots" content="index,follow,max-image-preview:large" data-static-meta />
     <meta
       name="keywords"
       content="Junior MERN Stack Developer, Full Stack Developer, React Developer, Node.js, Express, MongoDB, TypeScript, JavaScript, Md. Sabbir Hossen"
@@ -11,10 +12,11 @@
     <meta
       name="description"
       content="Junior MERN Stack Developer portfolio of Md. Sabbir Hossen showcasing practical full-stack JavaScript applications, React engineering, and secure development practices."
+      data-static-meta
     />
     <meta name="author" content="Md. Sabbir Hossen" />
     <meta name="theme-color" content="#0b0f19" />
-    <link rel="canonical" href="https://msabbirhossen.github.io/" />
+    <link rel="canonical" href="https://msabbirhossen.github.io/" data-static-meta />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     <link
       rel="alternate"
@@ -25,27 +27,42 @@
     <link rel="llms-txt" type="text/plain" href="/llms.txt" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Md. Sabbir Hossen | Junior MERN Stack Developer Portfolio" />
+    <meta
+      property="og:title"
+      content="Md. Sabbir Hossen | Junior MERN Stack Developer Portfolio"
+      data-static-meta
+    />
     <meta
       property="og:description"
       content="Junior MERN Stack Developer portfolio of Md. Sabbir Hossen showcasing practical full-stack JavaScript applications, React engineering, and secure development practices."
+      data-static-meta
     />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://msabbirhossen.github.io/" />
-    <meta property="og:image" content="https://msabbirhossen.github.io/og-image.svg" />
+    <meta property="og:type" content="website" data-static-meta />
+    <meta property="og:url" content="https://msabbirhossen.github.io/" data-static-meta />
+    <meta
+      property="og:image"
+      content="https://msabbirhossen.github.io/og-image.png"
+      data-static-meta
+    />
     <meta property="og:site_name" content="Md. Sabbir Hossen Portfolio" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary_large_image" data-static-meta />
     <meta
       name="twitter:title"
       content="Md. Sabbir Hossen | Junior MERN Stack Developer Portfolio"
+      data-static-meta
     />
     <meta
       name="twitter:description"
       content="Junior MERN Stack Developer portfolio of Md. Sabbir Hossen showcasing practical full-stack JavaScript applications, React engineering, and secure development practices."
+      data-static-meta
     />
-    <meta name="twitter:image" content="https://msabbirhossen.github.io/og-image.svg" />
+    <meta
+      name="twitter:image"
+      content="https://msabbirhossen.github.io/og-image.png"
+      data-static-meta
+    />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />

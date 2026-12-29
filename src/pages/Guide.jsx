@@ -31,10 +31,12 @@ import {
 import { HiMiniBolt, HiSparkles } from 'react-icons/hi2';
 
 import { portfolioData } from '../data';
+import { etaProject, lifeOsProject, reportbdProject } from '../data/projects';
 import Typography from '../components/common/Typography';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
 import Reveal from '../components/animations/Reveal';
+import ProjectScreenshot from '../components/projects/ProjectScreenshot';
 import { usePortfolioGuide } from '../contexts/PortfolioGuideContext';
 import { useTranslation } from '../i18n';
 
@@ -114,7 +116,7 @@ export default function GuidePage() {
   const canonicalUrl = `${siteUrl}/guide`;
   const pageTitle = t('guide.pageTitle', { name: personalInfo.name });
   const pageDescription = t('guide.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   useEffect(() => {
     let ticking = false;
@@ -899,10 +901,11 @@ export default function GuidePage() {
                         </ul>
                       </div>
                       <div className="rounded-xl overflow-hidden border border-default bg-surface-hover">
-                        <img
-                          src="/screenshots/reportbd-daily-report.png"
-                          alt="Report BD Daily Reporting Flow"
-                          className="w-full h-auto object-cover max-h-40"
+                        <ProjectScreenshot
+                          project={reportbdProject}
+                          sizes="(min-width: 1024px) 30vw, 100vw"
+                          alt="Report BD dashboard"
+                          className="w-full h-auto object-cover object-top max-h-40"
                           loading="lazy"
                         />
                         <p className="p-2 text-xs text-muted text-center font-medium">
@@ -1001,14 +1004,15 @@ export default function GuidePage() {
                         </ul>
                       </div>
                       <div className="rounded-xl overflow-hidden border border-default bg-surface-hover">
-                        <img
-                          src="/screenshots/eta-dashboard.png"
-                          alt="ETA LMS Dashboard"
-                          className="w-full h-auto object-cover max-h-40"
+                        <ProjectScreenshot
+                          project={etaProject}
+                          sizes="(min-width: 1024px) 30vw, 100vw"
+                          alt="ETA LMS homepage"
+                          className="w-full h-auto object-cover object-top max-h-40"
                           loading="lazy"
                         />
                         <p className="p-2 text-xs text-muted text-center font-medium">
-                          Figure 2: ETA LMS Academic Cohort Dashboard
+                          Figure 2: ETA LMS Homepage
                         </p>
                       </div>
                     </div>
@@ -1106,10 +1110,11 @@ export default function GuidePage() {
                         </ul>
                       </div>
                       <div className="rounded-xl overflow-hidden border border-default bg-surface-hover">
-                        <img
-                          src="/screenshots/life-os-dashboard.png"
+                        <ProjectScreenshot
+                          project={lifeOsProject}
+                          sizes="(min-width: 1024px) 30vw, 100vw"
                           alt="Life OS Productivity Dashboard"
-                          className="w-full h-auto object-cover max-h-40"
+                          className="w-full h-auto object-cover object-top max-h-40"
                           loading="lazy"
                         />
                         <p className="p-2 text-xs text-muted text-center font-medium">

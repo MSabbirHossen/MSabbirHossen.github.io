@@ -1,8 +1,9 @@
-export default function ProjectImage({ project, priority = false }) {
-  const { screenshots, title, category } = project;
-  const image = screenshots && screenshots.length > 0 ? screenshots[0] : null;
+import ProjectScreenshot from './ProjectScreenshot';
 
-  if (!image) {
+export default function ProjectImage({ project, priority = false }) {
+  const { images, screenshots, title, category } = project;
+
+  if (!images && !screenshots?.length) {
     return (
       <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-default/60 surface flex items-center justify-center text-muted text-sm">
         <span>{title} preview</span>
@@ -10,17 +11,12 @@ export default function ProjectImage({ project, priority = false }) {
     );
   }
 
-  const imageSrc = image.startsWith('http')
-    ? image
-    : `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`;
-
   return (
     <div className="group/img relative overflow-hidden rounded-xl border border-default/60 surface">
-      <img
-        src={imageSrc}
+      <ProjectScreenshot
+        project={project}
         alt={`${title} - ${category} application preview`}
         loading={priority ? 'eager' : 'lazy'}
-        decoding="async"
         sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw"
         className="aspect-video w-full object-cover object-left-top transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
       />

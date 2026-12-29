@@ -114,7 +114,11 @@ export const digitalLifeLessons = {
   ],
   githubUrl: 'https://github.com/MSabbirHossen/Digital-Life-Lessons',
   liveUrl: 'https://digital-life-lessons-client.vercel.app/',
-  screenshots: ['/screenshots/digital-life-lessons-hero.png'],
+  screenshots: ['/screenshots/themed/digital-life-lessons-share.jpg'],
+  images: {
+    light: 'screenshots/themed/digital-life-lessons-light',
+    dark: 'screenshots/themed/digital-life-lessons-dark',
+  },
   featured: true,
   status: 'Completed',
   year: '2026',

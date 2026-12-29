@@ -60,7 +60,10 @@ export const movieExplorer = {
   ],
   githubUrl: 'https://github.com/MSabbirHossen/movieExplorer',
   liveUrl: 'https://movieexplorer-pink.vercel.app',
-  screenshots: ['/screenshots/movie-explorer-hero.png'],
+  screenshots: ['/screenshots/themed/movie-explorer-share.jpg'],
+  images: {
+    light: 'screenshots/themed/movie-explorer-light',
+  },
   featured: true,
   status: 'Completed',
   year: '2026',

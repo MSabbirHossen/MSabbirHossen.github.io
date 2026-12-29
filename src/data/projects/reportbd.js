@@ -211,8 +211,11 @@ export const reportbdProject = {
   ],
   githubUrl: 'https://github.com/MSabbirHossen/personalreport',
   liveUrl: 'https://personalreport-iota.vercel.app/',
-  screenshots: ['/screenshots/reportbd-daily-report.png'],
-  previewImage: 'screenshots/previews/reportbd-daily-report',
+  screenshots: ['/screenshots/themed/reportbd-share.jpg'],
+  images: {
+    light: 'screenshots/themed/reportbd-light',
+    dark: 'screenshots/themed/reportbd-dark',
+  },
   deployment: 'Vercel (Frontend SPA) + Node.js / Docker (Backend API) + MongoDB Atlas',
   performanceMetrics: {
     lighthousePerformance:

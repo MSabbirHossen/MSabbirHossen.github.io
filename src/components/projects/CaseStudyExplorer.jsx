@@ -6,6 +6,7 @@ import { FaArrowRight, FaCheckCircle, FaExternalLinkAlt, FaGithub } from 'react-
 import Card from '../common/Card';
 import TagList from '../common/TagList';
 import Button from '../common/Button';
+import ProjectScreenshot from './ProjectScreenshot';
 import ProjectStatusBadge from './ProjectStatusBadge';
 import { localize } from '../../lib/localize';
 import { handleTabListKeyDown } from '../../lib/tabs';
@@ -138,21 +139,16 @@ export default function CaseStudyExplorer({ projects }) {
         padding=""
         className="overflow-hidden border-default"
       >
-        {project.previewImage && (
+        {project.images && (
           <Link
             to={`/projects/${project.id}`}
             aria-label={`${t('interactive.caseStudy.readFull', {}, 'Read the full case study')}: ${project.title}`}
             className="block aspect-[11/5] overflow-hidden border-b border-default bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-primary"
           >
-            <img
+            <ProjectScreenshot
               key={project.id}
-              src={`${import.meta.env.BASE_URL}${project.previewImage}.webp`}
-              srcSet={`${import.meta.env.BASE_URL}${project.previewImage}-800.webp 800w, ${import.meta.env.BASE_URL}${project.previewImage}.webp 1600w`}
+              project={project}
               sizes="(min-width: 1024px) 800px, 100vw"
-              width="1600"
-              height="727"
-              alt=""
-              decoding="async"
               className="h-full w-full object-cover object-top"
             />
           </Link>

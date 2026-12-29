@@ -6,6 +6,7 @@ import Card from '../common/Card';
 import Typography from '../common/Typography';
 import Badge from '../common/Badge';
 import Button from '../common/Button';
+import ProjectScreenshot from './ProjectScreenshot';
 import ProjectStatusBadge from './ProjectStatusBadge';
 import { useTranslation } from '../../i18n';
 
@@ -17,6 +18,7 @@ export default function FlagshipProjectCard({ project }) {
     title,
     category,
     overview,
+    images,
     screenshots,
     role,
     status,
@@ -26,12 +28,7 @@ export default function FlagshipProjectCard({ project }) {
     githubUrl,
   } = project;
 
-  const image = screenshots && screenshots.length > 0 ? screenshots[0] : null;
-  const imageSrc = image
-    ? image.startsWith('http')
-      ? image
-      : `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`
-    : null;
+  const hasImage = Boolean(images || screenshots?.length);
 
   const topTech = technologies?.slice(0, 8) ?? [];
   const highlights = keyFeatures?.slice(0, 3) ?? [];
@@ -56,15 +53,14 @@ export default function FlagshipProjectCard({ project }) {
               className="group/img relative block overflow-hidden rounded-xl border border-default surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary"
               aria-label={t('projects.viewCaseStudyAria', { title }, `View ${title} case study`)}
             >
-              {imageSrc ? (
-                <img
-                  src={imageSrc}
+              {hasImage ? (
+                <ProjectScreenshot
+                  project={project}
                   alt={`${title} - ${category} screenshot`}
                   loading="eager"
                   fetchPriority="high"
-                  decoding="async"
                   sizes="(min-width: 1024px) 55vw, 100vw"
-                  className="aspect-[16/10] w-full object-cover transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
+                  className="aspect-[16/10] w-full object-cover object-left-top transition-transform duration-500 ease-out group-hover/img:scale-[1.03]"
                 />
               ) : (
                 <div className="aspect-[16/10] w-full flex items-center justify-center bg-surface text-muted">

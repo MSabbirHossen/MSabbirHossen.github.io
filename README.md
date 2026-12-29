@@ -362,7 +362,7 @@ The application will launch at `http://localhost:5173`.
 npm run build
 ```
 
-Runs the automated prebuild pipeline (generating `public/sitemap.xml`, `public/llms.txt`, and `public/robots.txt`), then bundles optimized static assets into `./dist`.
+Runs the automated prebuild pipeline (generating `public/sitemap.xml`, `public/llms.txt`, and `public/robots.txt`), then bundles optimized static assets into `./dist`. Finally, `scripts/generate-project-pages.mjs` (`postbuild`) writes `dist/<route>.html` for the top-level pages and `dist/projects/<id>.html` with their own share metadata.
 
 ### 6. Preview Production Build Locally
 
