@@ -1,10 +1,13 @@
 # Md. Sabbir Hossen - Junior MERN Stack Developer
 
-Junior MERN stack developer in Madinah.
+> Junior MERN stack developer in Madinah.
 
 ## About
 
 Computer Science student at the Islamic University of Madinah who builds full-stack web apps with React, TypeScript, Node.js, Express and MongoDB. Main projects: Report BD, ETA and Life OS.
+
+- Location: Madinah, Saudi Arabia (Open to Remote & Relocation)
+- CV: [One-page PDF](https://msabbirhossen.github.io/resume/Md_Sabbir_Hossen_Resume.pdf)
 
 ## Skills
 
@@ -19,47 +22,66 @@ Computer Science student at the Islamic University of Madinah who builds full-st
 ### Report BD (BPS Report)
 A multi-tenant, mobile-first personal reporting and mentorship platform built as an npm workspace monorepo with TypeScript, Node.js/Express, MongoDB Atlas, React 19, and Firebase Authentication. Engineered for structured self-discipline and institutional mentorship, Report BD enables students to record daily spiritual, academic, and personal metrics, define monthly plans with dedicated A4 printable layouts, and submit immutable monthly outcome snapshots. The platform features strict role-based access control (RBAC), atomic supervisor review concurrency with optimistic revision locking, two-way threaded advice conversations, idempotent notification dispatching, an administrative audit log explorer with recursive metadata sanitization, dynamic user typography scaling, and complete trilingual internationalization (Bengali, English, Arabic RTL).
 - Tech stack: TypeScript, React 19, Node.js, Express, MongoDB Driver, Firebase Auth, Tailwind CSS, Vite, React Router 7, Docker, Vercel, Zod Validation, TanStack Query, Node Test Runner, Lucide Icons, Calendar & i18n
-- Links: [Live site](https://personalreport-iota.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/personalreport) | [Case study](/projects/report-bd)
+- Links: [Live site](https://personalreport-iota.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/personalreport) | [Case study](https://msabbirhossen.github.io/projects/report-bd)
 ### Exploratory Training Academy (ETA)
 A multi-tenant academic and training platform covering curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") in one Turborepo monorepo.
 - Tech stack: TypeScript, Next.js 15, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo, Vercel, OpenAI (RAG)
-- Links: [Live site](https://eta-web-omega.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/ETA) | [Case study](/projects/eta-digital-education-platform)
+- Links: [Live site](https://eta-web-omega.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/ETA) | [Case study](https://msabbirhossen.github.io/projects/eta-digital-education-platform)
 ### Life OS
 Life OS is a single-user dashboard for journaling, finance, habits, fitness, goals, Islamic tracking, study and reports.
 - Tech stack: React, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Recharts, Lucide React, Firebase, Vercel
-- Links: [Live site](https://lifeosclient.vercel.app) | [GitHub](https://github.com/MSabbirHossen/Life-OS) | [Case study](/projects/life-os)
+- Links: [Live site](https://lifeosclient.vercel.app) | [GitHub](https://github.com/MSabbirHossen/Life-OS) | [Case study](https://msabbirhossen.github.io/projects/life-os)
 ### Digital Life Lessons
 Built a full-stack learning and discussion platform for sharing practical life lessons with authenticated access, premium payment workflows, and admin moderation. Implemented with React, Node.js/Express, MongoDB, Firebase, and Stripe to demonstrate end-to-end MERN delivery, secure integration, and role-based access.
 - Tech stack: MongoDB, Express.js, React 18, Node.js, Mongoose, Vite, Tailwind CSS v3, Firebase Auth, Firebase Admin SDK, Stripe API, React Router v6, Axios, React Toastify, SweetAlert2, Lottie React
-- Links: [Live site](https://digital-life-lessons-client.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/Digital-Life-Lessons) | [Case study](/projects/digital-life-lessons)
+- Links: [Live site](https://digital-life-lessons-client.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/Digital-Life-Lessons) | [Case study](https://msabbirhossen.github.io/projects/digital-life-lessons)
 ### Import Export Hub
 Built a full-stack marketplace for connecting exporters and importers, covering product management, import workflows, and authenticated access. Implemented with React, Node.js/Express, MongoDB Atlas, Firebase, and security middleware to demonstrate MVC architecture, secure API design, and production-focused deployment.
 - Tech stack: MongoDB Atlas, Express.js, React 18, Node.js, Mongoose, Firebase Admin SDK, Vite, React Router, Tailwind CSS, Helmet, Express Rate Limit, Axios
-- Links: [Live site](https://import-export-hub-client.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/export-import-project) | [Case study](/projects/export-import-project)
+- Links: [Live site](https://import-export-hub-client.vercel.app/) | [GitHub](https://github.com/MSabbirHossen/export-import-project) | [Case study](https://msabbirhossen.github.io/projects/export-import-project)
 ### MovieExplorer — Discover TV Shows & Movies
 A modern, responsive, and feature-rich Movie & TV Show Explorer application built with React 19, Vite, and Tailwind CSS, powered by the TVMaze API. Users can browse thousands of titles, search dynamically, filter by genre and status, sort results, view rich details in a glassmorphic modal, and manage a persistent watchlist.
 - Tech stack: React, Vite, Tailwind CSS, TVMaze API, Context API, localStorage
-- Links: [Live site](https://movieexplorer-pink.vercel.app) | [GitHub](https://github.com/MSabbirHossen/movieExplorer) | [Case study](/projects/movie-explorer)
+- Links: [Live site](https://movieexplorer-pink.vercel.app) | [GitHub](https://github.com/MSabbirHossen/movieExplorer) | [Case study](https://msabbirhossen.github.io/projects/movie-explorer)
 ### GameHub - Online Game Library
 Built a modern game library experience for browsing, filtering, and exploring titles with protected routes and authenticated user flows. Implemented with React 19, Firebase, Tailwind CSS v4, DaisyUI, and Framer Motion to demonstrate responsive SPA architecture, state management, and polished UI delivery.
 - Tech stack: Vite 7.2.4, React 19.2.0, Firebase 12.12.1, React Router 7.13.0, React Toastify 11.0.5, React Fast Marquee 1.6.5, React Icons 5.5.0, Tailwind CSS 4.2.4, DaisyUI 5.5.14, Framer Motion 12.0.0, Date-fns 4.1.0
-- Links: [Live site](https://online-game-library.web.app/) | [GitHub](https://github.com/MSabbirHossen/Online-Game-Library) | [Case study](/projects/online-game-library)
+- Links: [Live site](https://online-game-library.web.app/) | [GitHub](https://github.com/MSabbirHossen/Online-Game-Library) | [Case study](https://msabbirhossen.github.io/projects/online-game-library)
 ### Personal App Store
 Built a responsive app discovery platform with search, sorting, protected routes, and persistent installation tracking. Implemented with React 19, Vite, Firebase Auth, React Router, Tailwind CSS, and DaisyUI to demonstrate client-side state management and multi-provider authentication workflows.
 - Tech stack: Vite 7.2, React 19.2, Firebase 12.12, React Router 7.12, Tailwind CSS 4.1, DaisyUI 5.5, Recharts 3.6, React Icons 5.5, React Toastify 11.0
-- Links: [Live site](https://personal-app-store-89cac.web.app/) | [GitHub](https://github.com/MSabbirHossen/Personal_App-Store_Authentication) | [Case study](/projects/personal-app-store)
+- Links: [Live site](https://personal-app-store-89cac.web.app/) | [GitHub](https://github.com/MSabbirHossen/Personal_App-Store_Authentication) | [Case study](https://msabbirhossen.github.io/projects/personal-app-store)
 
 ## Experience
 
 - **Solo Full-Stack Developer at Report BD (BPS Report) · Mentorship & Personal Reporting Platform (2026 · Active Development):** Built a multi-tenant personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.
+  - Added revision counters and atomic review updates, so two people editing the same report cannot overwrite each other.
+  - Wrote a shared calculation package with 148 automated tests, plus printable A4 reports in Bengali, English and Arabic.
 - **Solo Full-Stack Developer at Exploratory Training Academy (ETA) · EdTech Monorepo Architecture (2026 · Completed):** Built and deployed a multi-tenant academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.
+  - Shared types across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.
+  - Ran exam timing and scoring on the server, added English and Arabic (RTL) interfaces, and built a RAG study assistant ("Ask ETA").
 - **Full Stack MERN Developer at Life OS · Personal Productivity System (2026 · Completed):** Built and deployed a personal dashboard with 10 tracking modules, health and finance charts, and JWT login.
+  - Wrote MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.
+  - Added bcrypt password hashing, Helmet headers, rate limiting and a one-click JSON export.
 - **Community Administrator & Peer Mentor at Bangladeshi Saudi Scholarship Community · Non-Profit Peer Network (2025 – Present · Voluntary Leadership):** Co-administer an 8,000+ member student community providing voluntary, structured orientation for prospective Bangladeshi applicants navigating Saudi university admissions and academic scholarship procedures.
+  - Directly guided approximately 350 prospective applicants through documentation standards, institutional requirements, and portal submission workflows during the 2026 intake cycle.
+  - Facilitated peer-support operations across the community where 51 total applicants achieved primary institutional selection and 15 secured final university admission with visa issuance.
+  - Authored clear informational guides, clarified prerequisite academic equivalencies, and resolved applicant inquiries voluntarily and free of charge.
 - **Full Stack MERN Developer at Digital Life Lessons · Content & Monetization Platform (2026 · 2-week build):** Built and deployed an interactive community platform for sharing practical life lessons, featuring role-based admin moderation, Stripe payment checkout, and Firebase authentication.
+  - Integrated Stripe checkout sessions and webhooks to unlock premium tiered educational content securely.
+  - Implemented Firebase client/server authentication and structured MongoDB models for interactive community engagement.
 - **Full Stack Developer at Import Export Hub · Self-initiated product work (2026 · 2-week build):** Delivered a deployed import/export workflow marketplace, translating a multi-stakeholder business process into a secured full-stack product.
+  - Constructed Express REST APIs with MVC architecture and Firebase JWT authentication middleware.
+  - Hardened cloud deployment with CORS whitelisting, rate limiting, and MongoDB Atlas database security.
 - **Frontend & API Integration Engineer at MovieExplorer · Media Discovery Engine (2026 · 2-week build):** Built a movie and TV catalogue with debounced REST API search, multi-criteria filtering, accessible modals, and persistent client-side storage.
+  - Kept data fetching separate from the UI with a Context API store.
+  - Built a responsive UI and debounced search to cut unnecessary API calls.
 - **Full Stack Developer at GameHub · Online Game Library (2026 · 2-week build):** Built a game library app with login, a Firestore database and Framer Motion animations.
+  - Integrated Firebase OAuth multi-provider authentication with protected routes for user collections.
+  - Achieved WCAG 2.1 Level A compliance with responsive glassmorphism and high-contrast dark theme.
 - **Frontend Engineer at Personal App Store · Discovery Platform (2026 · 3-week build):** Built an app store interface with multi-provider OAuth, persistent installation state, and dynamic route loading with React Router v7.
+  - Implemented Google, GitHub, and email authentication via Firebase Auth and React Context.
+  - Saved installed apps in localStorage, with no backend.
 
 ## Education
 
@@ -75,6 +97,14 @@ Built a responsive app discovery platform with search, sorting, protected routes
 - **Master Git and GitHub - Beginner to Expert**, Udemy (2024) - [Verify](https://www.udemy.com/certificate/UC-b1ec25ee-3cce-4c6c-b922-efda23d0fc13/)
 - **VScode shortcuts & Extensions for Web Developer**, Udemy (2024) - [Verify](https://www.udemy.com/certificate/UC-827bbc34-b709-4213-bbc0-3dc50b8c6b33/)
 - **Spreadsheets for Beginners using Google Sheets**, Bangladeshi Students Community, Islamic University of Madinah (2025) - [Verify](https://drive.google.com/file/d/1r8K7y5FjHu3nPL9AxtILtfgzrNnhuu6O/view?usp=sharing)
+
+## Languages
+
+- **Bengali:** Native
+- **English:** Fluent
+- **Arabic:** Conversational
+- **Urdu:** Conversational
+- **Hindi:** Conversational
 
 ## Contact
 
