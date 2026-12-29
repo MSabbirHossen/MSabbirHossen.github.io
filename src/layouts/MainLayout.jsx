@@ -1,20 +1,19 @@
 import { lazy, Suspense } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import { motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 
 import Header from '../components/layout/Header';
 import Footer from '../components/footer/Footer';
-import useAIChat from '../hooks/useAIChat';
-import AIChatButton from '../components/common/AIChatButton';
+import useGuidePanel from '../hooks/useGuidePanel';
 import PortfolioGuideModal from '../components/guide/PortfolioGuideModal';
 import { EASINGS } from '../lib/motion';
 import { useTranslation } from '../i18n';
 
-const AIChatModal = lazy(() => import('../components/common/AIChatModal'));
+const GuidePanel = lazy(() => import('../components/guide/GuidePanel'));
 
 export default function MainLayout() {
   const { t } = useTranslation();
-  const chat = useAIChat();
+  const guide = useGuidePanel();
   const location = useLocation();
   const shouldReduceMotion = useReducedMotion();
 
@@ -26,41 +25,28 @@ export default function MainLayout() {
       >
         {t('common.skipToContent', {}, 'Skip to main content')}
       </a>
-      <Header />
-      <main id="main-content" tabIndex={-1} className="grow pt-24 outline-none">
-        <motion.div
-          key={location.pathname}
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: shouldReduceMotion ? 0 : 0.22,
-            ease: EASINGS.smooth,
-          }}
-        >
-          <Outlet />
-        </motion.div>
+      <Header onOpenGuide={guide.open} />
+      <main id="main-content" tabIndex={-1} className="grow outline-none">
+        {/* No entrance on first load: it would only delay the headline. */}
+        <AnimatePresence initial={false}>
+          <motion.div
+            key={location.pathname}
+            initial={shouldReduceMotion ? false : { opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              duration: shouldReduceMotion ? 0 : 0.22,
+              ease: EASINGS.smooth,
+            }}
+          >
+            <Outlet />
+          </motion.div>
+        </AnimatePresence>
       </main>
       <Footer />
       <PortfolioGuideModal />
-      <AIChatButton onClick={chat.toggleChat} isOpen={chat.isOpen} />
-      {chat.isOpen && (
+      {guide.isOpen && (
         <Suspense fallback={null}>
-          <AIChatModal
-            isOpen={chat.isOpen}
-            messages={chat.messages}
-            input={chat.input}
-            isTyping={chat.isTyping}
-            quickPrompts={chat.quickPrompts}
-            featuredProjectHighlights={chat.featuredProjectHighlights}
-            recentWorkHighlights={chat.recentWorkHighlights}
-            hasConversation={chat.hasConversation}
-            announcement={chat.announcement}
-            onClose={chat.closeChat}
-            onNewChat={chat.startNewChat}
-            onChange={chat.setInput}
-            onSend={chat.sendMessage}
-            onAction={chat.triggerAction}
-          />
+          <GuidePanel onClose={guide.close} />
         </Suspense>
       )}
     </div>

@@ -1,17 +1,20 @@
 export const education = [
   {
     period: '2023 – Present',
+    when: '2023 to now',
     status: 'In Progress',
     institution: 'Faculty of Science, Islamic University of Madinah',
     degree: 'Bachelor of Science in Computer Science (BS CS)',
     i18n: {
       ar: {
+        when: '2023 حتى الآن',
         status: 'قيد الدراسة',
         institution: 'كلية العلوم، الجامعة الإسلامية بالمدينة المنورة',
         degree: 'بكالوريوس العلوم في علوم الحاسب',
         desc: 'دراسة جامعية تركّز على أسس علوم الحاسب والخوارزميات وهياكل البيانات ومعمارية تطبيقات الويب والبرمجة الآمنة، في المدينة المنورة بالمملكة العربية السعودية.',
       },
       bn: {
+        when: '২০২৩ থেকে এখন',
         status: 'চলমান',
         institution: 'বিজ্ঞান অনুষদ, ইসলামিক ইউনিভার্সিটি অব মদিনা',
         degree: 'কম্পিউটার সায়েন্সে বিএসসি (BS CS)',
@@ -28,17 +31,20 @@ export const education = [
   },
   {
     period: 'Completed (2021 – 2023)',
+    when: '2021 to 2023',
     status: 'Completed',
     institution: 'Arabic Language Institute, Islamic University of Madinah',
     degree: 'Diploma in Arabic Language for Non-Native Speakers',
     i18n: {
       ar: {
+        when: '2021 إلى 2023',
         status: 'مكتمل',
         institution: 'معهد تعليم اللغة العربية، الجامعة الإسلامية بالمدينة المنورة',
         degree: 'دبلوم اللغة العربية لغير الناطقين بها',
         desc: 'أتممتُ منهجًا أكاديميًا مكثّفًا لمدة عامين في النحو العربي واللسانيات والبلاغة والقراءة الأكاديمية.',
       },
       bn: {
+        when: '২০২১ থেকে ২০২৩',
         status: 'সম্পন্ন',
         institution: 'আরবি ভাষা ইনস্টিটিউট, ইসলামিক ইউনিভার্সিটি অব মদিনা',
         degree: 'অনারব শিক্ষার্থীদের জন্য আরবি ভাষা ডিপ্লোমা',
@@ -50,17 +56,51 @@ export const education = [
   },
   {
     period: '2019 – 2021',
+    when: '2019 to 2021',
     status: 'Completed',
     institution: 'Ta’mirul Millat Kamil Madrasah, Tongi, Gazipur',
     degree: 'Higher Secondary Certificate (Alim) – Science Track',
+    i18n: {
+      ar: {
+        when: '2019 إلى 2021',
+        status: 'مكتمل',
+        institution: 'مدرسة تعمير الملة كامل، تونغي، غازيبور',
+        degree: 'الشهادة الثانوية العليا (عالم)، القسم العلمي',
+        desc: 'تخرجت بمعدل 5.00 من 5.00، ودرست الفيزياء والكيمياء والرياضيات المتقدمة.',
+      },
+      bn: {
+        when: '২০১৯ থেকে ২০২১',
+        status: 'সম্পন্ন',
+        institution: 'তা’মীরুল মিল্লাত কামিল মাদ্রাসা, টঙ্গী, গাজীপুর',
+        degree: 'আলিম (এইচএসসি সমমান), বিজ্ঞান বিভাগ',
+        desc: 'জিপিএ ৫.০০ পেয়ে পাস করেছি। পড়েছি পদার্থবিজ্ঞান, রসায়ন ও উচ্চতর গণিত।',
+      },
+    },
     desc: 'Graduated with GPA 5.00/5.00, studying Physics, Chemistry, and Higher Mathematics.',
     topics: ['Higher Mathematics', 'Physics', 'Chemistry', 'Science Fundamentals'],
   },
   {
     period: '2017 – 2019',
+    when: '2017 to 2019',
     status: 'Completed',
     institution: 'Setabgonj Kamil Madrasah, Dinajpur',
     degree: 'Secondary School Certificate (Dakhil) – Science Track',
+    i18n: {
+      ar: {
+        when: '2017 إلى 2019',
+        status: 'مكتمل',
+        institution: 'مدرسة سيتابغنج كامل، ديناجبور',
+        degree: 'الشهادة الثانوية (داخل)، القسم العلمي',
+        desc: 'تخرجت بمعدل 5.00 من 5.00.',
+      },
+      bn: {
+        when: '২০১৭ থেকে ২০১৯',
+        status: 'সম্পন্ন',
+        institution: 'সেতাবগঞ্জ কামিল মাদ্রাসা, দিনাজপুর',
+        degree: 'দাখিল (এসএসসি সমমান), বিজ্ঞান বিভাগ',
+        desc: 'জিপিএ ৫.০০ পেয়ে পাস করেছি।',
+      },
+    },
     desc: 'Graduated with GPA 5.00/5.00, science track.',
     topics: ['General Science', 'Mathematics', 'Secondary Foundations'],
   },

@@ -1,44 +1,32 @@
-import { useMemo, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import {
-  FaArrowLeft,
-  FaBriefcase,
-  FaExternalLinkAlt,
-  FaGithub,
-  FaGraduationCap,
-  FaRocket,
-} from 'react-icons/fa';
 
 import { portfolioData } from '../data';
+import { getProjectCopy } from '../data/projectCopy';
+import ContactBand from '../components/page/ContactBand';
+import MentorStats from '../components/page/MentorStats';
+import PageHeader from '../components/page/PageHeader';
+import PageLinks from '../components/page/PageLinks';
+import PageSection from '../components/page/PageSection';
+import RuledRow from '../components/page/RuledRow';
 import Typography from '../components/common/Typography';
-import Badge from '../components/common/Badge';
-import Button from '../components/common/Button';
-import Card from '../components/common/Card';
-import TagList from '../components/common/TagList';
-import Reveal from '../components/animations/Reveal';
+import Skills from '../components/skills/Skills';
+import { localize } from '../lib/localize';
 import { useTranslation } from '../i18n';
 
 export default function ExperiencePage() {
-  const { t, isRTL } = useTranslation();
-  const { experience, education, personalInfo } = portfolioData;
-  const [activeFilter, setActiveFilter] = useState('All');
+  const { t, language } = useTranslation();
+  const { experience, projects, personalInfo } = portfolioData;
+  const mentor = localize(
+    experience.find(({ id }) => id === 'community-mentorship'),
+    language
+  );
 
   const siteUrl = personalInfo.website.replace(/\/$/, '');
   const canonicalUrl = `${siteUrl}/experience`;
   const pageTitle = t('experience.pageTitle', { name: personalInfo.name });
   const pageDescription = t('experience.pageDescription');
   const socialImage = `${siteUrl}/og-image.png`;
-
-  const filterOptions = useMemo(() => {
-    const categories = Array.from(new Set(experience.map((item) => item.category).filter(Boolean)));
-    return ['All', ...categories];
-  }, [experience]);
-
-  const filteredTimeline = useMemo(() => {
-    if (activeFilter === 'All') return experience;
-    return experience.filter((item) => item.category === activeFilter);
-  }, [experience, activeFilter]);
 
   const experienceSchema = {
     '@context': 'https://schema.org',
@@ -69,237 +57,60 @@ export default function ExperiencePage() {
         <script type="application/ld+json">{JSON.stringify(experienceSchema)}</script>
       </Helmet>
 
-      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-        {/* Navigation & Header */}
-        <div className="mb-10">
-          <Reveal>
-            <Button
-              as={Link}
-              to="/#experience"
-              state={{ scrollToSection: 'experience' }}
-              variant="ghost"
-              size="sm"
-              icon={FaArrowLeft}
-              className={`mb-8 px-0 ${isRTL ? '[&>svg]:rotate-180' : ''}`}
-            >
-              {t('common.backToHome')}
-            </Button>
-          </Reveal>
+      <PageHeader
+        title={t('experience.pageHeading')}
+        back={{ to: '/', state: { scrollToSection: 'background' }, label: t('common.backToHome') }}
+      />
 
-          <div className="space-y-2">
-            <Reveal delay={0.05}>
-              <Typography variant="h1" className="text-balance text-3xl sm:text-4xl md:text-5xl">
-                {t('experience.pageHeading')}
-              </Typography>
-            </Reveal>
-          </div>
+      <PageSection title={t('pages.volunteerWork')}>
+        <div>
+          <Typography variant="item" as="h3" className="text-primary">
+            {mentor.role}
+          </Typography>
+          <p className="mt-1 text-xl text-muted">{mentor.company.split(' · ')[0]}</p>
         </div>
+        <p className="max-w-[34em] text-reading leading-normal text-primary">
+          {t('pages.mentorText')}
+        </p>
+        <MentorStats />
+      </PageSection>
 
-        {/* Timeline Metrics Ribbon */}
-        <Reveal delay={0.2}>
-          <div className="mb-12 grid grid-cols-1 gap-5 border-y border-slate-300 dark:border-slate-800 py-5 sm:grid-cols-3">
-            <div>
-              <div>
-                <p className="text-base font-bold text-primary">
-                  {experience.filter((item) => item.projectSlug).length}
-                </p>
-                <p className="mt-1 text-sm text-muted">{t('experience.shippedMilestones')}</p>
-              </div>
-            </div>
-
-            <div>
-              <div>
-                <p className="text-base font-bold text-primary">{t('experience.techStackLabel')}</p>
-                <p className="mt-1 text-sm text-muted">{t('experience.techStackSub')}</p>
-              </div>
-            </div>
-
-            <div>
-              <div>
-                <p className="text-base font-bold text-primary">{t('experience.deployedLabel')}</p>
-                <p className="mt-1 text-sm text-muted">{t('experience.deployedSub')}</p>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-
-        {/* Category Filter Pills */}
-        <Reveal delay={0.25}>
-          <div className="mb-10 flex flex-wrap gap-2.5">
-            {filterOptions.map((option) => (
-              <Button
-                key={option}
-                variant={activeFilter === option ? 'primary' : 'outline'}
-                size="sm"
-                onClick={() => setActiveFilter(option)}
-                aria-pressed={activeFilter === option}
-              >
-                {option === 'All' ? t('common.all') : option}
-              </Button>
-            ))}
-          </div>
-        </Reveal>
-
-        {/* The Chain of Time Timeline */}
-        <div className="relative">
-          {/* Continuous Vertical Glowing Line */}
-          <div
-            className={`absolute top-0 h-full w-0.5 bg-slate-300 dark:bg-slate-700 ${
-              isRTL ? 'right-4 md:right-6' : 'left-4 md:left-6'
-            }`}
-          />
-
-          {/* Project & Experience Nodes */}
-          {filteredTimeline.map((item, index) => (
-            <Reveal
-              key={`${item.id || item.company}-${index}`}
-              className="relative mb-12 flex items-start gap-6 last:mb-12"
-              y={20}
-              duration={0.45}
-              delay={index * 0.06}
-              amount={0.15}
-            >
-              {/* Timeline Chain Node */}
-              <div
-                className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-accent-primary bg-surface ${
-                  isRTL ? 'md:right-2 md:translate-x-1/2' : 'md:left-2 md:-translate-x-1/2'
-                }`}
-                aria-hidden="true"
-              >
-                {index === 0 ? (
-                  <FaRocket className="h-4 w-4 text-accent-primary" />
-                ) : (
-                  <FaBriefcase className="h-3.5 w-3.5 text-accent-secondary" />
-                )}
-              </div>
-
-              {/* Milestone Card */}
-              <div className="w-full">
-                <Card className="group space-y-5 border-default">
-                  <div className="flex flex-wrap items-center justify-between gap-3">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-sm font-semibold text-accent-primary">
-                        {item.period}
-                      </span>
-                      {item.category && <Badge variant="neutral">{item.category}</Badge>}
-                    </div>
-                  </div>
-
-                  <div>
-                    <Typography variant="h3" className="text-primary font-bold">
-                      {item.role}
-                    </Typography>
-                    <Typography variant="body" className="text-secondary font-medium mt-1">
-                      {item.company}
-                    </Typography>
-                  </div>
-
-                  <Typography
-                    variant="body"
-                    className="text-muted text-sm sm:text-base leading-relaxed"
+      <PageSection title={t('navigation.projects')} tint>
+        <ul className="border-b border-line">
+          {projects.map((project) => {
+            const { title, summary } = getProjectCopy(project, language);
+            return (
+              <RuledRow
+                key={project.id}
+                aside={project.year}
+                title={
+                  <Link
+                    to={`/projects/${project.id}`}
+                    className="underline decoration-2 underline-offset-6 hover:decoration-4"
                   >
-                    {item.desc}
-                  </Typography>
+                    {title}
+                  </Link>
+                }
+              >
+                <p className="mt-0.5 leading-normal">{summary}</p>
+              </RuledRow>
+            );
+          })}
+        </ul>
+      </PageSection>
 
-                  {/* Measurable Outcomes */}
-                  {item.outcomes && (
-                    <div className="space-y-2 pt-1">
-                      <p className="text-sm font-semibold text-primary">
-                        {t('experience.keyOutcomes')}
-                      </p>
-                      <ul className="space-y-2">
-                        {item.outcomes.map((outcome) => (
-                          <li key={outcome} className="flex gap-2.5 text-sm text-muted">
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-secondary" />
-                            <span>{outcome}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
+      <Skills />
 
-                  {/* Technology Tags */}
-                  {item.technologies?.length > 0 && (
-                    <TagList items={item.technologies} className="pt-1" />
-                  )}
-
-                  {/* Action Link Row */}
-                  <div className="flex flex-wrap items-center gap-3 pt-3 border-t border-default/50">
-                    {item.projectSlug && (
-                      <Button
-                        as={Link}
-                        to={`/projects/${item.projectSlug}`}
-                        variant="primary"
-                        size="sm"
-                      >
-                        {t('common.caseStudy')}
-                      </Button>
-                    )}
-
-                    {item.liveUrl && (
-                      <Button
-                        href={item.liveUrl}
-                        variant="outline"
-                        size="sm"
-                        icon={FaExternalLinkAlt}
-                        iconPosition="right"
-                      >
-                        {t('common.liveDemo')}
-                      </Button>
-                    )}
-
-                    {item.githubUrl && (
-                      <Button href={item.githubUrl} variant="ghost" size="sm" icon={FaGithub}>
-                        {t('common.sourceCode')}
-                      </Button>
-                    )}
-                  </div>
-                </Card>
-              </div>
-            </Reveal>
-          ))}
-
-          {/* Foundational Milestone Node (Origin of the Chain) */}
-          <Reveal
-            className="relative flex items-start gap-6"
-            y={20}
-            duration={0.45}
-            delay={0.2}
-            amount={0.15}
-          >
-            <div
-              className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-emerald-400 bg-surface ${
-                isRTL ? 'md:right-2 md:translate-x-1/2' : 'md:left-2 md:-translate-x-1/2'
-              }`}
-              aria-hidden="true"
-            >
-              <FaGraduationCap className="h-4 w-4 text-emerald-400" />
-            </div>
-
-            <div className="w-full">
-              <Card className="space-y-4 border-dashed border-accent-secondary/30 bg-surface/50">
-                <div className="flex flex-wrap items-center gap-2">
-                  <Badge variant="neutral">{t('experience.foundationsBadge')}</Badge>
-                  <span className="text-xs text-muted">{t('experience.foundationsSub')}</span>
-                </div>
-
-                <Typography variant="h3" className="text-primary font-bold">
-                  {t('experience.csStudiesTitle')}
-                </Typography>
-
-                <Typography variant="body" className="text-secondary font-medium">
-                  {education[0]?.institution || 'Islamic University of Madinah'} ·{' '}
-                  {education[0]?.degree || 'Bachelor in Computer Science'}
-                </Typography>
-
-                <Typography variant="body" className="text-muted text-sm leading-relaxed">
-                  {t('experience.foundationsDesc')}
-                </Typography>
-              </Card>
-            </div>
-          </Reveal>
-        </div>
+      <div className="wide-shell pb-[clamp(3rem,6vw,5rem)]">
+        <PageLinks
+          links={[
+            { to: '/education', label: t('navigation.education') },
+            { to: '/certifications', label: t('site.certificates') },
+          ]}
+        />
       </div>
+
+      <ContactBand />
     </>
   );
 }

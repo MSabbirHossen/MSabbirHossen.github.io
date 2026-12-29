@@ -1,5 +1,11 @@
 export default function Typography({ variant = 'body', as, children, className = '', ...props }) {
   const styles = {
+    // Homepage levels carry no colour, so they also work on navy bands.
+    headline: 'display-type text-headline text-balance',
+    contact: 'display-type text-contact text-balance',
+    section: 'display-type text-section text-balance',
+    item: 'text-item font-bold leading-tight',
+    row: 'text-row font-bold leading-snug',
     h1: 'text-primary text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl',
     h2: 'font-display text-primary text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl',
     h3: 'text-primary text-xl font-semibold sm:text-2xl',

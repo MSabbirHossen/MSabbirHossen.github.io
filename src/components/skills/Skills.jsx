@@ -1,107 +1,82 @@
-import { useState, useRef } from 'react';
-import { AnimatePresence } from 'framer-motion';
-import { FaLaptopCode, FaTimes } from 'react-icons/fa';
+import { useId, useState } from 'react';
+import { Link } from 'react-router-dom';
 
-import SkillCategoryCard from './SkillCategoryCard';
-import SkillEvidencePanel from './SkillEvidencePanel';
-import SectionWrapper from '../common/SectionWrapper';
+import OptionButton from '../page/OptionButton';
+import PageSection from '../page/PageSection';
 import { portfolioData } from '../../data';
+import { getProjectCopy } from '../../data/projectCopy';
 import { useTranslation } from '../../i18n';
 
-export default function Skills({ limit }) {
-  const { t } = useTranslation();
-  const { skills } = portfolioData;
-  const displayedSkills = limit ? skills.slice(0, limit) : skills;
-
-  const [selectedSkill, setSelectedSkill] = useState(null);
-  const evidenceRef = useRef(null);
-
-  const handleSelectSkill = (skill) => {
-    if (selectedSkill?.name === skill.name) {
-      setSelectedSkill(null);
-    } else {
-      setSelectedSkill(skill);
-      setTimeout(() => {
-        evidenceRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }, 100);
-    }
-  };
-
-  const handleClear = () => {
-    setSelectedSkill(null);
-  };
+function SkillGroup({ group, selected, onSelect }) {
+  const { t, language } = useTranslation();
+  const panelId = useId();
+  const active = group.items.find(({ name }) => name === selected);
+  const projects = portfolioData.projects.filter(({ id }) => active?.projectSlugs?.includes(id));
 
   return (
-    <SectionWrapper
-      id="skills"
-      title={t('skills.title', {}, 'Skills')}
-      description={t(
-        'skills.description',
-        {},
-        'The tools I use, and the projects where I used them.'
-      )}
-      className="mx-auto max-w-5xl px-4 sm:px-6"
-    >
-      {/* Recruiter Instruction & Filter Bar */}
-      <div className="mb-6 flex min-h-8 flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2.5 text-xs text-secondary sm:text-sm">
-          <FaLaptopCode className="h-4 w-4 shrink-0 text-accent-primary" aria-hidden="true" />
-          <span>
-            {selectedSkill ? (
-              <span>
-                {t(
-                  'skills.filterActive',
-                  { name: selectedSkill.name },
-                  `Filtering by ${selectedSkill.name} — inspecting real-world applications below.`
-                )}
-              </span>
-            ) : (
-              <span>
-                {t('skills.filterPrompt', {}, 'Pick a skill to see the projects that use it.')}
-              </span>
-            )}
-          </span>
-        </div>
-
-        {selectedSkill && (
-          <button
-            type="button"
-            onClick={handleClear}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-default bg-surface px-2.5 py-1 text-xs font-medium text-secondary hover:text-primary hover:border-accent-primary/50 transition-colors cursor-pointer"
-            aria-label={t('skills.resetAria', {}, 'Clear skill filter')}
+    <li className="border-t border-line py-6">
+      <h3 className="text-row leading-snug font-bold text-primary">
+        {t(`pages.skillGroups.${group.shortCategory.toLowerCase()}`)}
+      </h3>
+      <div className="mt-4 flex flex-wrap gap-2">
+        {group.items.map(({ name }) => (
+          <OptionButton
+            key={name}
+            lang="en"
+            selected={name === selected}
+            aria-controls={panelId}
+            onClick={() => onSelect(name === selected ? null : name)}
           >
-            <span>{t('skills.resetFilter', {}, 'Reset')}</span>
-            <FaTimes className="h-3 w-3" />
-          </button>
-        )}
-      </div>
-
-      {/* 5-Category Grid */}
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-        {displayedSkills.map((category, idx) => (
-          <SkillCategoryCard
-            key={category.category}
-            category={category}
-
-            isFullWidth={idx === displayedSkills.length - 1 && displayedSkills.length % 2 !== 0}
-            selectedSkill={selectedSkill}
-            onSelectSkill={handleSelectSkill}
-          />
+            {name}
+          </OptionButton>
         ))}
       </div>
-
-      {/* Verified Evidence Panel Container */}
-      <div ref={evidenceRef}>
-        <AnimatePresence mode="wait">
-          {selectedSkill && (
-            <SkillEvidencePanel
-              key={selectedSkill.name}
-              selectedSkill={selectedSkill}
-              onClear={handleClear}
-            />
-          )}
-        </AnimatePresence>
+      <div id={panelId} aria-live="polite">
+        {active && (
+          <div className="mt-4 rounded-sm bg-mist px-6 py-5 text-lg text-primary">
+            {projects.length > 0 ? (
+              <>
+                <p>{t('pages.usedIn', { name: active.name })}</p>
+                <div className="mt-1 flex flex-wrap gap-x-6">
+                  {projects.map((project) => (
+                    <Link
+                      key={project.id}
+                      to={`/projects/${project.id}`}
+                      className="text-link font-bold"
+                    >
+                      {getProjectCopy(project, language).title}
+                    </Link>
+                  ))}
+                </div>
+              </>
+            ) : (
+              <p>{t('skills.activeLearningDesc', { name: active.name })}</p>
+            )}
+          </div>
+        )}
       </div>
-    </SectionWrapper>
+    </li>
+  );
+}
+
+/** Skills by area. Picking one lists the projects that use it. */
+export default function Skills() {
+  const { t } = useTranslation();
+  const [selected, setSelected] = useState(null);
+
+  return (
+    <PageSection id="skills" title={t('skills.title')}>
+      <p className="text-xl text-muted">{t('pages.pickSkill')}</p>
+      <ul className="border-b border-line">
+        {portfolioData.skills.map((group) => (
+          <SkillGroup
+            key={group.category}
+            group={group}
+            selected={selected}
+            onSelect={setSelected}
+          />
+        ))}
+      </ul>
+    </PageSection>
   );
 }
