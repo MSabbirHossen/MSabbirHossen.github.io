@@ -177,7 +177,7 @@ export default function ProjectDetails() {
             )}
 
             <Reveal delay={0.15} className="md:hidden">
-              <ProjectPreview title={project.title} screenshots={project.screenshots} />
+              <ProjectPreview project={project} />
             </Reveal>
           </aside>
         </div>

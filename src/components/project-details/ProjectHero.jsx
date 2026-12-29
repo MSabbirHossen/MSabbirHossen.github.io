@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from '../../i18n';
 import ProjectMeta from '../projects/ProjectMeta';
 import Typography from '../common/Typography';
+import ProjectScreenshot from '../projects/ProjectScreenshot';
 import ProjectStatusBadge from '../projects/ProjectStatusBadge';
 import TagList from '../common/TagList';
 import Button from '../common/Button';
@@ -12,12 +13,7 @@ import Reveal from '../animations/Reveal';
 const ProjectHero = ({ project }) => {
   const { t, isRTL } = useTranslation();
   const heroTech = project.technologies?.slice(0, 6) ?? [];
-  const heroImage = project.screenshots?.[0];
-  const imageSrc = heroImage
-    ? heroImage.startsWith('http')
-      ? heroImage
-      : `${import.meta.env.BASE_URL}${heroImage.replace(/^\//, '')}`
-    : null;
+  const hasImage = Boolean(project.images || project.screenshots?.length);
 
   return (
     <div className="mb-10 sm:mb-14">
@@ -114,15 +110,14 @@ const ProjectHero = ({ project }) => {
           )}
         </div>
 
-        {imageSrc && (
+        {hasImage && (
           <Reveal delay={0.2}>
             <Card className="group overflow-hidden p-0 border-default shadow-xl shadow-black/10">
-              <img
-                src={imageSrc}
+              <ProjectScreenshot
+                project={project}
                 alt={`${project.title} banner preview`}
                 loading="eager"
                 fetchPriority="high"
-                decoding="async"
                 sizes="(min-width: 1024px) 40vw, 100vw"
                 className="aspect-[16/10] w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.02]"
               />

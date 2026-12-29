@@ -158,8 +158,11 @@ export const etaProject = {
   ],
   githubUrl: 'https://github.com/MSabbirHossen/ETA',
   liveUrl: 'https://eta-web-omega.vercel.app/',
-  screenshots: ['/screenshots/eta-dashboard.png'],
-  previewImage: 'screenshots/previews/eta-dashboard',
+  screenshots: ['/screenshots/themed/eta-share.jpg'],
+  images: {
+    light: 'screenshots/themed/eta-light',
+    dark: 'screenshots/themed/eta-dark',
+  },
   deployment: 'Vercel (Frontend) + Node.js / Docker (Backend API)',
   performanceMetrics: {
     lighthousePerformance: '~94+',

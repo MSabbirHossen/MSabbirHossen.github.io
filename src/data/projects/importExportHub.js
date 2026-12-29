@@ -101,7 +101,11 @@ export const importExportHub = {
   githubUrl: 'https://github.com/MSabbirHossen/export-import-project',
   liveUrl: 'https://import-export-hub-client.vercel.app/',
   featured: true,
-  screenshots: ['/screenshots/import-export-hub-hero.png'],
+  screenshots: ['/screenshots/themed/import-export-hub-share.jpg'],
+  images: {
+    light: 'screenshots/themed/import-export-hub-light',
+    dark: 'screenshots/themed/import-export-hub-dark',
+  },
   status: 'Completed',
   year: '2026',
   role: 'Solo Developer',

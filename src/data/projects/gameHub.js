@@ -57,7 +57,11 @@ export const gameHub = {
   githubUrl: 'https://github.com/MSabbirHossen/Online-Game-Library',
   liveUrl: 'https://online-game-library.web.app/',
   featured: true,
-  screenshots: ['/screenshots/game-library-hero.png'],
+  screenshots: ['/screenshots/themed/game-library-share.jpg'],
+  images: {
+    light: 'screenshots/themed/game-library-light',
+    dark: 'screenshots/themed/game-library-dark',
+  },
   status: 'Completed',
   year: '2026',
   role: 'Solo Developer',

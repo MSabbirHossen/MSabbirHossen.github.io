@@ -79,7 +79,10 @@ export const personalAppStore = {
   githubUrl: 'https://github.com/MSabbirHossen/Personal_App-Store_Authentication',
   liveUrl: 'https://personal-app-store-89cac.web.app/',
   featured: false,
-  screenshots: ['/screenshots/app-store-hero.png'],
+  screenshots: ['/screenshots/themed/app-store-share.jpg'],
+  images: {
+    light: 'screenshots/themed/app-store-light',
+  },
   status: 'Completed',
   year: '2026',
   role: 'Solo Developer',

@@ -263,7 +263,11 @@ export const myProject = {
   futureImprovements: ['Describe a possible next feature or improvement.'],
   githubUrl: 'https://github.com/username/repository',
   liveUrl: 'https://project.example.com/',
-  screenshots: ['/screenshots/project-hero.png'],
+  screenshots: ['/screenshots/themed/project-share.jpg'],
+  images: {
+    light: 'screenshots/themed/project-light',
+    dark: 'screenshots/themed/project-dark',
+  },
   featured: false,
   status: 'Completed',
   year: '2026',
@@ -278,30 +282,30 @@ export const myProject = {
 
 ### Project fields
 
-| Field                | Type     | Required      | Notes                                                       |
-| -------------------- | -------- | ------------- | ----------------------------------------------------------- |
-| `id`                 | string   | Yes           | Unique URL-safe identifier. Keep it stable.                 |
-| `title`              | string   | Yes           | Display title.                                              |
-| `category`           | string   | Yes           | Group such as `MERN Stack` or `React + Firebase`.           |
-| `overview`           | string   | Yes           | Main project summary.                                       |
-| `technologies`       | array    | Yes           | Objects with `name` and optional React `icon`.              |
-| `architecture`       | string[] | Yes           | Architecture decisions or structure.                        |
-| `challenges`         | string[] | Yes           | Technical or product challenges.                            |
-| `lessonsLearned`     | string[] | Yes           | Lessons gained from the work.                               |
-| `futureImprovements` | string[] | Yes           | Planned or possible improvements.                           |
-| `githubUrl`          | string   | Yes           | Repository URL.                                             |
-| `liveUrl`            | string   | Yes           | Deployed application URL.                                   |
-| `screenshots`        | string[] | Yes           | Public paths beginning with `/screenshots/`.                |
-| `previewImage`       | string   | Homepage only | WebP path without extension; needs `.webp` and `-800.webp`. |
-| `featured`           | boolean  | Yes           | Controls whether the project appears in featured sections.  |
-| `status`             | string   | Recommended   | For example, `Completed` or `In Progress`.                  |
-| `year`               | string   | Recommended   | Keep it as a string for ranges or labels.                   |
-| `role`               | string   | Recommended   | Your role on the project.                                   |
-| `duration`           | string   | Recommended   | For example, `2 Weeks`.                                     |
-| `teamSize`           | string   | Recommended   | String allows values such as `1` or `4 developers`.         |
-| `client`             | string   | Recommended   | For example, `Personal` or a client name.                   |
-| `difficulty`         | string   | Recommended   | For example, `Intermediate` or `Advanced`.                  |
-| `featuredOrder`      | number   | When featured | Lower numbers appear first in assistant featured results.   |
+| Field                | Type     | Required      | Notes                                                                                         |
+| -------------------- | -------- | ------------- | --------------------------------------------------------------------------------------------- |
+| `id`                 | string   | Yes           | Unique URL-safe identifier. Keep it stable.                                                   |
+| `title`              | string   | Yes           | Display title.                                                                                |
+| `category`           | string   | Yes           | Group such as `MERN Stack` or `React + Firebase`.                                             |
+| `overview`           | string   | Yes           | Main project summary.                                                                         |
+| `technologies`       | array    | Yes           | Objects with `name` and optional React `icon`.                                                |
+| `architecture`       | string[] | Yes           | Architecture decisions or structure.                                                          |
+| `challenges`         | string[] | Yes           | Technical or product challenges.                                                              |
+| `lessonsLearned`     | string[] | Yes           | Lessons gained from the work.                                                                 |
+| `futureImprovements` | string[] | Yes           | Planned or possible improvements.                                                             |
+| `githubUrl`          | string   | Yes           | Repository URL.                                                                               |
+| `liveUrl`            | string   | Yes           | Deployed application URL.                                                                     |
+| `screenshots`        | string[] | Yes           | Public paths beginning with `/screenshots/`. The first is the link-share image.               |
+| `images`             | object   | Yes           | `light` and optional `dark` WebP paths without extension; each needs `.webp` and `-800.webp`. |
+| `featured`           | boolean  | Yes           | Controls whether the project appears in featured sections.                                    |
+| `status`             | string   | Recommended   | For example, `Completed` or `In Progress`.                                                    |
+| `year`               | string   | Recommended   | Keep it as a string for ranges or labels.                                                     |
+| `role`               | string   | Recommended   | Your role on the project.                                                                     |
+| `duration`           | string   | Recommended   | For example, `2 Weeks`.                                                                       |
+| `teamSize`           | string   | Recommended   | String allows values such as `1` or `4 developers`.                                           |
+| `client`             | string   | Recommended   | For example, `Personal` or a client name.                                                     |
+| `difficulty`         | string   | Recommended   | For example, `Intermediate` or `Advanced`.                                                    |
+| `featuredOrder`      | number   | When featured | Lower numbers appear first in assistant featured results.                                     |
 
 ### Optional project variations
 

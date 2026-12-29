@@ -1,13 +1,9 @@
 import Card from '../common/Card';
 import Typography from '../common/Typography';
+import ProjectScreenshot from '../projects/ProjectScreenshot';
 
-const ProjectPreview = ({ title, screenshots }) => {
-  if (!screenshots?.length) return null;
-
-  const image = screenshots[0];
-  const imageSrc = image.startsWith('http')
-    ? image
-    : `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`;
+const ProjectPreview = ({ project }) => {
+  if (!project.images && !project.screenshots?.length) return null;
 
   return (
     <Card className="space-y-4 border-default p-5">
@@ -19,11 +15,10 @@ const ProjectPreview = ({ title, screenshots }) => {
       </Typography>
 
       <div className="group overflow-hidden rounded-xl border border-default surface">
-        <img
-          src={imageSrc}
-          alt={`${title} interface preview`}
+        <ProjectScreenshot
+          project={project}
+          alt={`${project.title} interface preview`}
           loading="lazy"
-          decoding="async"
           sizes="(min-width: 1024px) 28vw, 100vw"
           className="aspect-video w-full object-cover transition-all duration-500 group-hover:scale-[1.03]"
         />
