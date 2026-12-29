@@ -28,7 +28,7 @@ export default function ExperiencePage() {
   const canonicalUrl = `${siteUrl}/experience`;
   const pageTitle = t('experience.pageTitle', { name: personalInfo.name });
   const pageDescription = t('experience.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   const filterOptions = useMemo(() => {
     const categories = Array.from(new Set(experience.map((item) => item.category).filter(Boolean)));

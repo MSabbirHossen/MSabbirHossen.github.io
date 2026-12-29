@@ -99,7 +99,7 @@ export default function CertificationsPage() {
   const canonicalUrl = `${siteUrl}/certifications`;
   const pageTitle = t('certifications.pageTitle', { name: personalInfo.name });
   const pageDescription = t('certifications.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   const certificationsSchema = {
     '@context': 'https://schema.org',

@@ -22,7 +22,7 @@ export default function ProjectsPage() {
   const canonicalUrl = `${siteUrl}/projects`;
   const pageTitle = t('projects.pageTitle', { name: personalInfo.name });
   const pageDescription = t('projects.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   const categories = useMemo(
     () => ['All', ...new Set(projects.map((project) => project.category))],

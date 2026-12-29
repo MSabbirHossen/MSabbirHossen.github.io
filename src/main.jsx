@@ -3,6 +3,9 @@ import { createRoot } from 'react-dom/client';
 import './index.css';
 import App from './App.jsx';
 
+// Each page renders its own tags through Helmet, so drop the static ones to avoid duplicates.
+document.head.querySelectorAll('[data-static-meta]').forEach((tag) => tag.remove());
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />

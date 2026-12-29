@@ -116,7 +116,7 @@ export default function GuidePage() {
   const canonicalUrl = `${siteUrl}/guide`;
   const pageTitle = t('guide.pageTitle', { name: personalInfo.name });
   const pageDescription = t('guide.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   useEffect(() => {
     let ticking = false;

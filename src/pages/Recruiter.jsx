@@ -33,7 +33,7 @@ export default function Recruiter() {
   const canonicalUrl = `${siteUrl}/recruiter`;
   const pageTitle = t('recruiter.pageTitle', { name: personalInfo.name });
   const pageDescription = t('recruiter.pageDescription');
-  const socialImage = `${siteUrl}/og-image.svg`;
+  const socialImage = `${siteUrl}/og-image.png`;
 
   // Top 3 Flagship Projects in approved ranking
   const topProjects = ['report-bd', 'eta-digital-education-platform', 'life-os']
