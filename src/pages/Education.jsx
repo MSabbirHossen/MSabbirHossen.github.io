@@ -63,8 +63,8 @@ export default function EducationPage() {
           <Reveal>
             <Button
               as={Link}
-              to="/#education"
-              state={{ scrollToSection: 'education' }}
+              to="/"
+              state={{ scrollToSection: 'background' }}
               variant="ghost"
               size="sm"
               icon={FaArrowLeft}
@@ -72,7 +72,7 @@ export default function EducationPage() {
                 isRTL ? '[&>svg]:rotate-180' : ''
               }`}
             >
-              {t('education.backToEducation')}
+              {t('common.backToHome')}
             </Button>
           </Reveal>
 

@@ -1,212 +1,100 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { HiMenu, HiX } from 'react-icons/hi';
-import { portfolioData } from '../../data';
-import { NAV_LINKS } from '../../data/navigation';
-import NavLinks from '../layout/NavLinks.jsx';
-import ThemeToggle from '../layout/ThemeToggle';
-import LanguageToggle from '../layout/LanguageToggle';
-import CommandPalette from '../layout/CommandPalette';
-import { useTranslation } from '../../i18n';
-import MobileMenu from '../layout/MobileMenu.jsx';
-import { scrollToSection } from '../../lib/navigation';
-import Logo from '../common/Logo';
+import { HiMenu } from 'react-icons/hi';
 
-export default function Header() {
+import Button from '../common/Button';
+import LanguageToggle from './LanguageToggle';
+import SiteMenu from './SiteMenu';
+import ThemeToggle from './ThemeToggle';
+import { HEADER_LINKS } from '../../data/navigation';
+import { getMovedSectionPath, navigateToSection, scrollToSection } from '../../lib/navigation';
+import { useTranslation } from '../../i18n';
+
+export default function Header({ onOpenGuide }) {
   const { t } = useTranslation();
-  const [isOpen, setIsOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState('hero');
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
-  const { name } = portfolioData.personalInfo;
-  const sectionIds = useMemo(() => NAV_LINKS.map((link) => link.href), []);
 
+  // Section links arrive as a hash (/#contact) or as router state. Scroll once,
+  // then clean the URL so a refresh starts at the top.
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
+    const isHome = location.pathname === '/';
+    const target = location.hash.slice(1) || (isHome ? location.state?.scrollToSection : undefined);
+    if (!target) return;
 
-    handleScroll();
-    window.addEventListener('scroll', handleScroll);
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!location.hash) {
+    const movedTo = isHome ? getMovedSectionPath(target) : null;
+    if (movedTo) {
+      navigate(movedTo, { replace: true });
       return;
     }
 
-    if (location.pathname === '/') {
-      scrollToSection(location.hash.slice(1), 'auto');
-      navigate('/', { replace: true });
-      return;
-    }
+    scrollToSection(target, location.hash ? 'auto' : 'smooth');
+    navigate(
+      { pathname: location.pathname, search: location.search },
+      { replace: true, state: null }
+    );
+  }, [location, navigate]);
 
-    navigate({ pathname: location.pathname }, { replace: true });
-  }, [location.hash, location.pathname, navigate]);
-
-  useEffect(() => {
-    if (location.pathname !== '/') {
-      return;
-    }
-
-    const updateActiveSection = () => {
-      const elements = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
-
-      if (elements.length === 0) {
-        return;
-      }
-
-      const scrollBottom = window.innerHeight + window.scrollY;
-      const isAtBottom = scrollBottom >= document.documentElement.scrollHeight - 60;
-      if (isAtBottom) {
-        if (sectionIds.includes('contact')) {
-          setActiveSection('contact');
-          return;
-        }
-      }
-
-      if (window.scrollY < 120) {
-        setActiveSection('hero');
-        return;
-      }
-
-      elements.sort(
-        (a, b) =>
-          a.getBoundingClientRect().top +
-          window.scrollY -
-          (b.getBoundingClientRect().top + window.scrollY)
-      );
-
-      const anchorY = Math.max(120, window.innerHeight * 0.35);
-      let nextActive = elements[0].id;
-
-      for (const element of elements) {
-        const rect = element.getBoundingClientRect();
-        if (rect.top <= anchorY && rect.bottom > anchorY) {
-          nextActive = element.id;
-          break;
-        } else if (rect.top <= anchorY) {
-          nextActive = element.id;
-        }
-      }
-
-      setActiveSection((previous) => (previous === nextActive ? previous : nextActive));
-    };
-
-    updateActiveSection();
-
-    window.addEventListener('scroll', updateActiveSection, { passive: true });
-    window.addEventListener('resize', updateActiveSection);
-
-    const timer1 = setTimeout(updateActiveSection, 150);
-    const timer2 = setTimeout(updateActiveSection, 500);
-    const timer3 = setTimeout(updateActiveSection, 1200);
-
-    return () => {
-      window.removeEventListener('scroll', updateActiveSection);
-      window.removeEventListener('resize', updateActiveSection);
-      clearTimeout(timer1);
-      clearTimeout(timer2);
-      clearTimeout(timer3);
-    };
-  }, [location.pathname, sectionIds]);
-
-  useEffect(() => {
-    if (location.pathname !== '/') {
-      return;
-    }
-
-    const targetSection = location.state?.scrollToSection;
-    if (!targetSection || !sectionIds.includes(targetSection)) {
-      return;
-    }
-
-    scrollToSection(targetSection);
-    navigate('/', { replace: true, state: null });
-  }, [location.pathname, location.state, navigate, sectionIds]);
-
-  const handleNavClick = (e, sectionId) => {
-    e.preventDefault();
-    const clickedElement = e.currentTarget;
-
-    if (e.detail > 0 && clickedElement instanceof window.HTMLElement) {
-      clickedElement.blur();
-    }
-
-    if (!sectionIds.includes(sectionId)) {
-      return;
-    }
-
-    setIsOpen(false);
-    setActiveSection(sectionId);
-
-    if (location.pathname !== '/') {
-      navigate('/', { state: { scrollToSection: sectionId } });
-      return;
-    }
-
-    scrollToSection(sectionId);
-  };
+  const goTo = (sectionId) => (event) =>
+    navigateToSection({ event, sectionId, location, navigate });
 
   return (
-    <header
-      className={`fixed left-0 top-0 z-50 w-full transition-all duration-300 ${
-        isScrolled ? 'glass py-4 shadow-lg' : 'bg-transparent py-6'
-      }`}
-    >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6">
+    <header className="on-navy sticky top-0 z-50">
+      <div className="wide-shell flex items-center gap-1 py-3 sm:gap-3">
         <Link
           to="/"
-          onClick={(e) => handleNavClick(e, 'hero')}
-          className="transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary rounded-xl"
-          aria-label={`${name} - ${t('navigation.home', {}, 'Home')}`}
+          onClick={() => window.scrollTo({ top: 0 })}
+          className="inline-flex min-h-11 items-center whitespace-nowrap text-xl font-bold"
         >
-          <Logo size="md" />
+          {t('site.name')}
         </Link>
 
-        <nav
-          className="hidden items-center gap-5 lg:gap-6 md:flex"
-          aria-label={t('navigation.primaryNav', {}, 'Primary navigation')}
-        >
-          <NavLinks activeSection={activeSection} onNavigate={handleNavClick} />
-          <div className="h-4 w-px bg-default/60" />
-          <CommandPalette enableShortcut />
-          <LanguageToggle />
-          <ThemeToggle />
+        <nav className="ms-9 hidden gap-7 md:flex" aria-label={t('navigation.primaryNav')}>
+          {HEADER_LINKS.map(({ section, labelKey }) => (
+            <a
+              key={section}
+              href={`/#${section}`}
+              onClick={goTo(section)}
+              className="inline-flex min-h-11 items-center text-lg text-on-navy transition-colors hover:text-white"
+            >
+              {t(labelKey)}
+            </a>
+          ))}
         </nav>
 
-        <div className="flex items-center gap-2 md:hidden">
-          <CommandPalette />
+        <span className="grow" />
+
+        <div className="hidden items-center gap-1 md:flex">
           <LanguageToggle />
           <ThemeToggle />
-
-          <button
-            type="button"
-            onClick={() => setIsOpen((value) => !value)}
-            className="rounded-lg p-2 text-primary transition-colors hover:bg-accent-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg"
-            aria-label={
-              isOpen
-                ? t('navigation.navMenuClose', {}, 'Close navigation menu')
-                : t('navigation.navMenuOpen', {}, 'Open navigation menu')
-            }
-            aria-expanded={isOpen}
-            aria-controls="mobile-navigation"
-          >
-            {isOpen ? <HiX className="h-6 w-6" /> : <HiMenu className="h-6 w-6" />}
-          </button>
         </div>
+
+        <Button
+          as="a"
+          href="/#contact"
+          variant="cta"
+          onClick={goTo('contact')}
+          className="min-h-11 px-4 text-lg! sm:px-5"
+        >
+          {t('site.messageMe')}
+        </Button>
+
+        <button
+          type="button"
+          onClick={() => setIsMenuOpen(true)}
+          aria-label={t('navigation.navMenuOpen')}
+          aria-haspopup="dialog"
+          className="-me-2.5 grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-xs text-white"
+        >
+          <HiMenu className="h-7 w-7" aria-hidden="true" />
+        </button>
       </div>
 
-      <MobileMenu
-        isOpen={isOpen}
-        setIsOpen={setIsOpen}
-        activeSection={activeSection}
-        onNavigate={handleNavClick}
+      <SiteMenu
+        isOpen={isMenuOpen}
+        onClose={() => setIsMenuOpen(false)}
+        onOpenGuide={onOpenGuide}
       />
     </header>
   );

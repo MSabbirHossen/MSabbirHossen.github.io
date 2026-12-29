@@ -3,6 +3,7 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { assistantPortfolioData } from '../data/assistantPortfolioData';
 import { createKnowledgeEngine } from '../lib/ai/knowledgeEngine';
 import { generateAIResponse, getErrorFallbackResponse } from '../lib/ai/responseBuilder';
+import { getMovedSectionPath } from '../lib/navigation';
 import { useTranslation } from '../i18n';
 
 const DEFAULT_WELCOME = {
@@ -98,10 +99,6 @@ export default function useAIChat() {
     setAnnouncement('Portfolio guide closed.');
   }, []);
 
-  const toggleChat = useCallback(() => {
-    setIsOpen((value) => !value);
-  }, []);
-
   const startNewChat = useCallback(() => {
     generationRef.current += 1;
     messagesRef.current = [welcomeMessage];
@@ -133,6 +130,12 @@ export default function useAIChat() {
 
   const navigateToSection = useCallback(
     (sectionId) => {
+      const movedTo = getMovedSectionPath(sectionId);
+      if (movedTo) {
+        navigate(movedTo);
+        return;
+      }
+
       if (location.pathname === '/') {
         if (!scrollToSection(sectionId)) {
           pendingScrollTargetRef.current = sectionId;
@@ -447,7 +450,6 @@ export default function useAIChat() {
     hasConversation,
     closeChat,
     openChat,
-    toggleChat,
     startNewChat,
     setInput,
     sendMessage,

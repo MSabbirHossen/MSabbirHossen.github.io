@@ -159,7 +159,7 @@ export default function AIWindow({
                     </Typography>
                   </div>
                 </div>
-                <div className="flex items-center gap-1">
+                <div className="flex shrink-0 items-center gap-1">
                   <button
                     type="button"
                     onClick={onNewChat}
@@ -167,7 +167,7 @@ export default function AIWindow({
                     aria-label={t('ai.newChat', {}, 'New chat')}
                     title={t('ai.newChat', {}, 'New chat')}
                   >
-                    <FaPlus className="h-3.5 w-3.5" aria-hidden="true" />
+                    <FaPlus className="h-5 w-5 shrink-0" aria-hidden="true" />
                   </button>
                   <button
                     type="button"
@@ -175,7 +175,7 @@ export default function AIWindow({
                     className="rounded-full p-2 text-muted transition-colors hover:bg-accent-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary/40 cursor-pointer"
                     aria-label={t('ai.closeChat', {}, 'Close Portfolio Guide')}
                   >
-                    <FaTimes className="h-4 w-4" aria-hidden="true" />
+                    <FaTimes className="h-5 w-5 shrink-0" aria-hidden="true" />
                   </button>
                 </div>
               </div>

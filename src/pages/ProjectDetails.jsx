@@ -274,7 +274,7 @@ export default function ProjectDetails() {
               </div>
 
               <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
-                <Button as={Link} to="/contact" variant="primary" size="md" icon={FaComments}>
+                <Button as={Link} to="/contact" variant="cta" size="md" icon={FaComments}>
                   {t('projectDetails.discussBtn')}
                 </Button>
                 <Button as={Link} to="/recruiter" variant="outline" size="md" icon={FaBriefcase}>

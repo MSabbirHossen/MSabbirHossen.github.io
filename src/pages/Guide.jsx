@@ -624,7 +624,8 @@ export default function GuidePage() {
                       <span>Global Header Bar</span>
                     </div>
                     <p className="text-xs text-secondary">
-                      Stays at the top, with links, search, language and theme.
+                      Stays at the top, with the message button, language, theme and a menu of every
+                      page.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-default bg-surface/60 p-4 space-y-1.5">
@@ -634,8 +635,7 @@ export default function GuidePage() {
                     </div>
                     <p className="text-xs text-secondary">
                       Homepage sections link to hash anchors (<code>#projects</code>,{' '}
-                      <code>#skills</code>, <code>#experience</code>, <code>#contact</code>) with
-                      native smooth scrolling.
+                      <code>#background</code>, <code>#contact</code>) with native smooth scrolling.
                     </p>
                   </div>
                 </div>
@@ -653,7 +653,7 @@ export default function GuidePage() {
                       <tr>
                         <td className="p-3 sm:p-4 font-mono font-bold text-primary">/</td>
                         <td className="p-3 sm:p-4">
-                          Full interactive homepage (Hero, Flagships, Skills, Experience, Contact)
+                          Homepage: three main projects, background and contact
                         </td>
                         <td className="p-3 sm:p-4">
                           <Link
@@ -709,10 +709,7 @@ export default function GuidePage() {
                       </tr>
                       <tr>
                         <td className="p-3 sm:p-4 font-mono font-bold text-primary">/experience</td>
-                        <td className="p-3 sm:p-4">
-                          Chronological developer experience, project milestones, and community
-                          leadership
-                        </td>
+                        <td className="p-3 sm:p-4">Projects, volunteer mentoring and skills</td>
                         <td className="p-3 sm:p-4">
                           <Link
                             to="/experience"
@@ -1141,7 +1138,7 @@ export default function GuidePage() {
                   Skills &amp; Technology Stack
                 </Typography>
                 <p className="text-sm text-secondary">
-                  Grouped by area. The homepage shows which projects use each one:
+                  Grouped by area. The Experience page shows which projects use each one:
                 </p>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-4">
@@ -1328,21 +1325,8 @@ export default function GuidePage() {
                       <span>Portfolio guide (Ctrl+K)</span>
                     </div>
                     <p className="text-xs text-secondary leading-relaxed">
-                      A chat window with prepared answers about projects, skills and contact. It
-                      matches keywords and does not use an AI model.
-                    </p>
-                  </Card>
-
-                  {/* GitHub stats */}
-                  <Card className="border-default p-5 space-y-2.5">
-                    <div className="flex items-center gap-2 text-primary font-bold text-sm">
-                      <FaGithub className="h-4 w-4 text-purple-400" />
-                      <span>GitHub Analytics Engine</span>
-                    </div>
-                    <p className="text-xs text-secondary leading-relaxed">
-                      Real statistics rendered from{' '}
-                      <code className="text-primary font-mono text-xs">public/stats.json</code>,
-                      updated periodically via automated GitHub Actions for reliable load times.
+                      Open it from the menu. It gives prepared answers about projects, skills and
+                      contact. It matches keywords and does not use an AI model.
                     </p>
                   </Card>
 

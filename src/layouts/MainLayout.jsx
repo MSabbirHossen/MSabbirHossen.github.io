@@ -1,11 +1,10 @@
 import { lazy, Suspense } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import { motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 
 import Header from '../components/layout/Header';
 import Footer from '../components/footer/Footer';
 import useAIChat from '../hooks/useAIChat';
-import AIChatButton from '../components/common/AIChatButton';
 import PortfolioGuideModal from '../components/guide/PortfolioGuideModal';
 import { EASINGS } from '../lib/motion';
 import { useTranslation } from '../i18n';
@@ -26,23 +25,25 @@ export default function MainLayout() {
       >
         {t('common.skipToContent', {}, 'Skip to main content')}
       </a>
-      <Header />
-      <main id="main-content" tabIndex={-1} className="grow pt-24 outline-none">
-        <motion.div
-          key={location.pathname}
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: shouldReduceMotion ? 0 : 0.22,
-            ease: EASINGS.smooth,
-          }}
-        >
-          <Outlet />
-        </motion.div>
+      <Header onOpenGuide={chat.openChat} />
+      <main id="main-content" tabIndex={-1} className="grow outline-none">
+        {/* No entrance on first load: it would only delay the headline. */}
+        <AnimatePresence initial={false}>
+          <motion.div
+            key={location.pathname}
+            initial={shouldReduceMotion ? false : { opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              duration: shouldReduceMotion ? 0 : 0.22,
+              ease: EASINGS.smooth,
+            }}
+          >
+            <Outlet />
+          </motion.div>
+        </AnimatePresence>
       </main>
       <Footer />
       <PortfolioGuideModal />
-      <AIChatButton onClick={chat.toggleChat} isOpen={chat.isOpen} />
       {chat.isOpen && (
         <Suspense fallback={null}>
           <AIChatModal

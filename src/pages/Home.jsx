@@ -1,16 +1,9 @@
-import { lazy, Suspense } from 'react';
 import { Helmet } from 'react-helmet-async';
-import Hero from '../components/sections/Hero';
-import About from '../components/about/About';
+import HomeHero from '../components/home/HomeHero';
+import HomeWork from '../components/home/HomeWork';
+import HomeBackground from '../components/home/HomeBackground';
+import HomeContact from '../components/home/HomeContact';
 import { useTranslation } from '../i18n';
-
-const Skills = lazy(() => import('../components/skills/Skills'));
-const Experience = lazy(() => import('../components/experience/Experience'));
-const Projects = lazy(() => import('../components/projects/Projects'));
-const GitHubStats = lazy(() => import('../components/github/GitHubStats'));
-const Education = lazy(() => import('../components/sections/Education'));
-const Certifications = lazy(() => import('../components/sections/Certifications'));
-const Contact = lazy(() => import('../components/sections/Contact'));
 
 export default function Home() {
   const { t } = useTranslation();
@@ -89,46 +82,10 @@ export default function Home() {
         <script type="application/ld+json">{JSON.stringify(websiteSchema)}</script>
       </Helmet>
 
-      {/* 1. Hero & Professional Introduction */}
-      <Hero />
-
-      {/* 2. Featured Projects (Primary Evidence) */}
-      <Suspense fallback={<div className="sr-only">{t('home.loadingProjects')}</div>}>
-        <Projects />
-      </Suspense>
-
-      {/* 3. About Sabbir & Practical Experience */}
-      <About />
-
-      {/* 4. Chronological Experience & Milestones */}
-      <Suspense fallback={<div className="sr-only">Loading Experience...</div>}>
-        <Experience limit={3} />
-      </Suspense>
-
-      {/* 5. Technical Stack & Evidence-Based Competencies */}
-      <Suspense fallback={<div className="sr-only">Loading Skills...</div>}>
-        <Skills />
-      </Suspense>
-
-      {/* 6. Academic Foundations & Degrees */}
-      <Suspense fallback={<div className="sr-only">Loading Education...</div>}>
-        <Education limit={2} />
-      </Suspense>
-
-      {/* 7. Professional Certifications & Training */}
-      <Suspense fallback={<div className="sr-only">Loading Certifications...</div>}>
-        <Certifications limit={2} />
-      </Suspense>
-
-      {/* 8. GitHub Activity & Verified Metrics */}
-      <Suspense fallback={<div className="sr-only">Loading GitHub Metrics...</div>}>
-        <GitHubStats />
-      </Suspense>
-
-      {/* 9. Direct Contact & Collaboration Form */}
-      <Suspense fallback={<div className="sr-only">Loading Contact...</div>}>
-        <Contact />
-      </Suspense>
+      <HomeHero />
+      <HomeWork />
+      <HomeBackground />
+      <HomeContact />
     </div>
   );
 }

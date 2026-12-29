@@ -136,8 +136,8 @@ export default function CertificationsPage() {
           <Reveal>
             <Button
               as={Link}
-              to="/#certifications"
-              state={{ scrollToSection: 'certifications' }}
+              to="/"
+              state={{ scrollToSection: 'background' }}
               variant="ghost"
               size="sm"
               icon={FaArrowLeft}
@@ -145,7 +145,7 @@ export default function CertificationsPage() {
                 isRTL ? '[&>svg]:rotate-180' : ''
               }`}
             >
-              {t('certifications.backToCertifications')}
+              {t('common.backToHome')}
             </Button>
           </Reveal>
 

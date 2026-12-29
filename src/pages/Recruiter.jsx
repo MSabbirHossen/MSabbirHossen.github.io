@@ -206,7 +206,7 @@ export default function Recruiter() {
                 {personalInfo.whatsappUrl && (
                   <Button
                     href={personalInfo.whatsappUrl}
-                    variant="primary"
+                    variant="cta"
                     size="md"
                     icon={FaWhatsapp}
                     className="w-full justify-center"
@@ -638,12 +638,7 @@ export default function Recruiter() {
 
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               {personalInfo.whatsappUrl && (
-                <Button
-                  href={personalInfo.whatsappUrl}
-                  variant="primary"
-                  size="lg"
-                  icon={FaWhatsapp}
-                >
+                <Button href={personalInfo.whatsappUrl} variant="cta" size="lg" icon={FaWhatsapp}>
                   {t('recruiter.whatsappChat')}
                 </Button>
               )}
@@ -684,7 +679,7 @@ export default function Recruiter() {
             {personalInfo.whatsappUrl && (
               <Button
                 href={personalInfo.whatsappUrl}
-                variant="primary"
+                variant="cta"
                 size="md"
                 icon={FaWhatsapp}
                 className="min-w-0 flex-1 justify-center whitespace-nowrap px-3"

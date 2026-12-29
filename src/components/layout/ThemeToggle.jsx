@@ -63,7 +63,7 @@ export default function ThemeToggle() {
         aria-haspopup="menu"
         aria-expanded={open}
         aria-label={t('navigation.themeSelector', {}, 'Theme selector')}
-        className="flex items-center gap-1.5 rounded-lg px-2 py-2 text-secondary transition-all hover:text-accent-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-bg dark:focus-visible:ring-offset-dark-bg cursor-pointer"
+        className="flex min-h-11 cursor-pointer items-center gap-1.5 rounded-xs px-2 text-on-navy transition-colors hover:text-white"
       >
         <CurrentIcon className="h-5 w-5" />
 
@@ -80,7 +80,7 @@ export default function ThemeToggle() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={shouldReduceMotion ? undefined : { opacity: 0, y: -8, scale: 0.96 }}
             transition={{ duration: shouldReduceMotion ? 0 : 0.15 }}
-            className={`glass absolute top-full z-50 mt-2 w-44 overflow-hidden rounded-xl shadow-xl ${
+            className={`dropdown-menu absolute top-full z-50 mt-2 w-44 overflow-hidden rounded-sm shadow-xl ${
               isRTL ? 'left-0 right-auto' : 'right-0 left-auto'
             }`}
           >
@@ -93,7 +93,7 @@ export default function ThemeToggle() {
                   setTheme(value);
                   setOpen(false);
                 }}
-                className={`flex w-full items-center justify-between px-4 py-3 text-sm transition-colors cursor-pointer ${
+                className={`flex w-full items-center justify-between min-h-12 px-4 py-2 text-lg transition-colors cursor-pointer ${
                   theme === value
                     ? 'bg-accent-primary/10 text-accent-primary font-bold'
                     : 'text-secondary hover:bg-accent-primary/10 hover:text-primary'

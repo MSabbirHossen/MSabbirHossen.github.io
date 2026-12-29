@@ -16,6 +16,7 @@ import Badge from '../components/common/Badge';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
 import TagList from '../components/common/TagList';
+import Skills from '../components/skills/Skills';
 import Reveal from '../components/animations/Reveal';
 import { useTranslation } from '../i18n';
 
@@ -75,8 +76,8 @@ export default function ExperiencePage() {
           <Reveal>
             <Button
               as={Link}
-              to="/#experience"
-              state={{ scrollToSection: 'experience' }}
+              to="/"
+              state={{ scrollToSection: 'background' }}
               variant="ghost"
               size="sm"
               icon={FaArrowLeft}
@@ -299,6 +300,8 @@ export default function ExperiencePage() {
             </div>
           </Reveal>
         </div>
+
+        <Skills />
       </div>
     </>
   );

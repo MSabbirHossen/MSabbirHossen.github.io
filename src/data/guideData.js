@@ -72,7 +72,7 @@ export const getGuideSteps = () => {
       highlights: [
         {
           route: '/#projects',
-          label: 'Featured Projects Grid',
+          label: 'Main projects',
           desc: 'The three main projects.',
         },
         {
@@ -83,7 +83,7 @@ export const getGuideSteps = () => {
         {
           route: '/experience',
           label: 'Experience',
-          desc: 'Projects and volunteer mentoring, by date.',
+          desc: 'Projects, mentoring and skills.',
         },
         {
           route: '/education & /certifications',
@@ -137,7 +137,7 @@ export const getGuideSteps = () => {
       title: 'Skills',
       subtitle: 'Linked to the projects that use them',
       icon: FaLaptopCode,
-      description: 'Pick a skill on the homepage to see which projects use it.',
+      description: 'Pick a skill on the Experience page to see which projects use it.',
       skillCategories: coreSkills.map((cat) => ({
         category: cat.category,
         count: cat.items.length,
@@ -148,7 +148,7 @@ export const getGuideSteps = () => {
         type: 'next',
       },
       destinationLink: {
-        to: '/#skills',
+        to: '/experience#skills',
         label: 'See skills',
       },
     },
@@ -271,7 +271,7 @@ export const getGuideSteps = () => {
       },
       destinationLink: {
         to: '/#contact',
-        label: 'Open Contact Form',
+        label: 'Message on WhatsApp',
       },
     },
   ];

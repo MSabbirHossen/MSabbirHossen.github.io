@@ -351,7 +351,7 @@ export default function DeveloperPage() {
               <div className="flex flex-wrap items-center gap-2 pt-2">
                 <Button
                   size="sm"
-                  variant="primary"
+                  variant="cta"
                   icon={FaWhatsapp}
                   onClick={() =>
                     window.open('https://wa.me/8801773511874', '_blank', 'noopener,noreferrer')
@@ -750,7 +750,7 @@ export default function DeveloperPage() {
 
                   <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:justify-between">
                     <span className="text-xs text-muted">{t('contact.directChannelNote')}</span>
-                    <Button type="submit" variant="primary" size="md" icon={FaPaperPlane}>
+                    <Button type="submit" variant="cta" size="md" icon={FaPaperPlane}>
                       {t('developer.sendWhatsAppBtn')}
                     </Button>
                   </div>
