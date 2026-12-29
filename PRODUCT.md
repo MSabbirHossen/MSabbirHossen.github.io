@@ -34,8 +34,8 @@ The work is production software, not templates: three flagship full-stack system
 
 - Routes: `/` (home sections), `/projects`, `/projects/:slug` case studies, `/experience`, `/education`, `/certifications`, `/developer` (WhatsApp note generator), `/recruiter` (candidate dossier), `/guide`, 404.
 - Content source of truth is `src/data/` (split modules, unified in `src/data/index.js`); UI strings live in `src/i18n/locales/{en,ar,bn}`. Nothing user-facing is hardcoded.
-- **Trilingual with full RTL is binding:** every surface must work in English, Arabic (`dir="rtl"`, mirrored layout, Noto Sans Arabic) and Bengali (Hind Siliguri).
-- **AI chat assistant and the 8-step guided tour (`?tour=true`) are core features** and must be kept.
+- **Trilingual with full RTL is binding:** every surface must work in English, Arabic (`dir="rtl"`, mirrored layout, Noto Kufi Arabic) and Bengali (Anek Bangla).
+- **The Portfolio Guide (prepared answers, Ctrl/Cmd + K) and the 8-step guided tour (`?tour=true`) are core features** and must be kept.
 - Dark, light, and system themes must all work.
 - Contact goes directly to WhatsApp; no third-party mailer dependency in the contact flow.
 - Client-side only; no backend owned by this repo.

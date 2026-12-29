@@ -65,11 +65,11 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 ## ⚡ Core Architecture & Highlights
 
 - **React 19 & Vite 8:** Sub-second cold starts, Rollup-optimized manual chunk splitting (`react`, `router`, `motion`, `ui`), and minimal bundle weight.
-- **Tailwind CSS v4 Design System:** Modern semantic tokens defined via CSS custom variables (`text-primary`, `surface`, `border-default`, `accent-primary`), ensuring cohesive dark and light surfaces.
+- **Tailwind CSS v4 Design System:** Modern semantic tokens defined via CSS custom variables (`text-primary`, `bg-mist`, `border-line`, `on-navy`), ensuring cohesive dark and light surfaces.
 - **Accessible Motion Design:** Framer Motion animations with native `prefers-reduced-motion` handling, custom entrance reveals, and responsive transitions.
 - **Zero-Flash Theme Switching:** System-aware theme state (`dark` / `light` / `system`) persisting in `localStorage` with inline script injection to prevent FOUC (flash of unstyled content).
 - **Interactive Onboarding Modal:** Centralized 8-stage guided tour modal with step spine, keyboard accessibility (`Escape`, arrow keys), and URL deep-linking support (`?tour=true`).
-- **Centralized Multilingual Localization:** Zero-dependency i18n architecture with instant client-side switching, automated browser language detection, English fallback, native Arabic RTL (`dir="rtl"`), and multilingual typography (`Noto Sans Arabic`, `Hind Siliguri`).
+- **Centralized Multilingual Localization:** Zero-dependency i18n architecture with instant client-side switching, automated browser language detection, English fallback, native Arabic RTL (`dir="rtl"`), and multilingual typography (`Noto Kufi Arabic`, `Anek Bangla`).
 - **Direct WhatsApp Communication:** Structured form serialization launching directly into WhatsApp with zero middleman mailer failure points or quota restrictions.
 
 ---
@@ -85,7 +85,8 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 ### 2. Interactive Portfolio Guide (`/guide` & `?tour=true`)
 
 - **8-Step Tour Modal:** Guided overlay walking visitors through flagship projects, skill evidence, credentials, and recruiter tools.
-- **11-Section In-Page Walkthrough:** Comprehensive documentation featuring active scroll-spy navigation, reading progress bar, project screenshots, and troubleshooting accordions.
+- **Guide Page:** A list of every page, common questions and keyboard shortcuts.
+- **Ask the Guide:** A side panel with short prepared answers.
 
 ### 3. Flagship Project Case Studies (`/projects/:slug`)
 
@@ -105,13 +106,13 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 
 ### 6. Developer Hub & WhatsApp Note Generator (`/developer`)
 
-- Interactive note builder allowing visitors to pre-compose inquiries by topic (Recruiter, Collaboration, Mentorship, Feedback) and launch directly into WhatsApp.
+- Interactive note builder allowing visitors to start from a ready message (remote role, internship, freelance project) and launch directly into WhatsApp.
 
 ### 7. Comprehensive Multilingual System & Native Arabic RTL (`en` / `ar` / `bn`)
 
 - **Centralized UI Localization:** Zero hardcoded UI strings; all navigational labels, hero copy, metric milestones, skill evidence states, case study tabs, recruiter dossiers, and modal controls are localized across English, Arabic, and Bengali.
-- **Native RTL Engine:** Seamless bidirectional switching dynamically toggling `dir="rtl"`, flipping mobile menu drawer slide directions, repositioning fixed floating controls (AI Assistant vs Back-to-Top), and adapting timeline spines.
-- **Typography Engine:** Tailored font stacks with `Noto Sans Arabic` for Arabic, `Hind Siliguri` for Bengali, and modern system geometric sans for English.
+- **Native RTL Engine:** Seamless bidirectional switching dynamically toggling `dir="rtl"`, flipping menu and guide panel slide directions, and mirroring layouts.
+- **Typography Engine:** `Anek Latin` for English, `Anek Bangla` for Bengali and `Noto Kufi Arabic` for Arabic.
 - **Intelligent Detection & Persistence:** Automatically detects browser locale on first visit (`ar`, `bn`, `en`), provides instant UI switcher dropdown in native scripts, and preserves manual preferences independently from Light/Dark/System themes in `localStorage`.
 
 ---
@@ -178,20 +179,15 @@ Portfolio/
 ├── src/
 │   ├── assets/                          # Static branding, banners, and profile images
 │   ├── components/                      # Modular UI components
-│   │   ├── about/                       # About section components
-│   │   ├── animations/                  # Motion primitives (Reveal, etc.)
-│   │   ├── common/                      # Shared design tokens (Badge, Button, Card, Typography)
-│   │   ├── contact/                     # WhatsApp-first contact form and direct links
-│   │   ├── experience/                  # Career timeline and community leadership
-│   │   ├── footer/                      # Modernized global footer with site directory
-│   │   ├── github/                      # Verified GitHub stats visualizer
-│   │   ├── guide/                       # Interactive 8-step onboarding modal
-│   │   ├── hero/                        # Hero section with status badges & fast jump
-│   │   ├── layout/                      # Navbar, mobile drawer, SectionWrapper
-│   │   ├── project-details/             # Case study layout and architecture displays
-│   │   ├── projects/                    # Featured projects grid and filtering
-│   │   └── skills/                      # Interactive skills grid with project evidence
-│   ├── config/                          # Motion and transition configuration
+│   │   ├── common/                      # Button, Typography, ChoiceButton, loader
+│   │   ├── footer/                      # Global footer
+│   │   ├── guide/                       # Portfolio Guide panel and 8-step tour
+│   │   ├── home/                        # Homepage hero, work, background, contact
+│   │   ├── layout/                      # Header, site menu, language and theme pickers
+│   │   ├── page/                        # Shared pieces for inner pages
+│   │   ├── project-details/             # Fallback for unknown projects
+│   │   ├── projects/                    # Project tile and themed screenshot
+│   │   └── skills/                      # Skills picker linked to projects
 │   ├── contexts/                        # ThemeContext & PortfolioGuideContext
 │   ├── data/                            # Single source of truth for portfolio content
 │   │   ├── certifications/              # 5 verified technical credentials
@@ -203,7 +199,7 @@ Portfolio/
 │   │   ├── guideData.js                 # 8-step interactive tour data
 │   │   ├── index.js                     # Unified portfolioData export
 │   │   └── navigation.js                # Canonical route registry
-│   ├── hooks/                           # Custom React hooks (useAIChat, useCountAnimation)
+│   ├── hooks/                           # Custom React hooks (useGuidePanel)
 │   ├── i18n/                            # Centralized Multilingual Localization System
 │   │   ├── config.js                    # Supported languages, directions, locales, storage config
 │   │   ├── languageDetector.js          # Browser language detection & localStorage resolver
@@ -224,7 +220,7 @@ Portfolio/
 │   │   ├── Certifications.jsx           # 5 verified certificates (/certifications)
 │   │   ├── Developer.jsx                # Developer & Community Hub (/developer)
 │   │   ├── Recruiter.jsx                # Recruiter candidate dossier (/recruiter)
-│   │   ├── Guide.jsx                    # 11-section Portfolio Guide (/guide)
+│   │   ├── Guide.jsx                    # Portfolio Guide (/guide)
 │   │   └── NotFound.jsx                 # Accessible 404 page (*)
 │   ├── App.jsx                          # Route provider and global modal mounting
 │   ├── index.css                        # Tailwind v4 theme tokens and semantic utilities
@@ -244,11 +240,11 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 
 ### Supported Languages & Scripts
 
-| Code | Language | Native Name | Direction           | Font Family          | Locale Format |
-| :--- | :------- | :---------- | :------------------ | :------------------- | :------------ |
-| `en` | English  | English     | Left-to-Right (LTR) | Sans-serif geometric | `en-US`       |
-| `ar` | Arabic   | العربية     | Right-to-Left (RTL) | Noto Sans Arabic     | `ar-SA`       |
-| `bn` | Bengali  | বাংলা       | Left-to-Right (LTR) | Hind Siliguri        | `bn-BD`       |
+| Code | Language | Native Name | Direction           | Font Family      | Locale Format |
+| :--- | :------- | :---------- | :------------------ | :--------------- | :------------ |
+| `en` | English  | English     | Left-to-Right (LTR) | Anek Latin       | `en-US`       |
+| `ar` | Arabic   | العربية     | Right-to-Left (RTL) | Noto Kufi Arabic | `ar-SA`       |
+| `bn` | Bengali  | বাংলা       | Left-to-Right (LTR) | Anek Bangla      | `bn-BD`       |
 
 ### Key Capabilities
 
@@ -260,18 +256,15 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 
 2. **Native Right-to-Left (RTL) Layout Engine:**
    - Switching to Arabic immediately updates `<html lang="ar" dir="rtl">` and adds the `rtl` class.
-   - Mobile navigation drawer dynamically anchors and slides from `left-0` (`-100%`) instead of `right-0`.
-   - Symmetrical floating action buttons swap corners: AI Assistant floats on `left-4` while Back-to-Top floats on `right-4` in RTL mode.
-   - Directional navigation arrows, chevron indicators, and timeline spines invert automatically.
+   - The site menu and guide panel slide in from the left instead of the right.
+   - Directional arrows and chevrons invert automatically.
 
 3. **Multilingual Typography Integration:**
-   - Arabic text automatically renders with Google Font `Noto Sans Arabic` with optimized font smoothing.
-   - Bengali text automatically renders with Google Font `Hind Siliguri`.
-   - English renders with clean, modern sans-serif system typography.
+   - Arabic renders in `Noto Kufi Arabic`, Bengali in `Anek Bangla` and English in `Anek Latin`, all from Google Fonts.
 
 4. **Decoupled Theme & Localization Preferences:**
    - Visitors can combine any supported language with Light, Dark, or System mode without interference.
-   - All theme tokens and glassmorphism styling remain visually consistent in both RTL and LTR modes.
+   - All theme tokens remain visually consistent in both RTL and LTR modes.
 
 5. **English Fallback Guarantee:**
    - If any translation key is missing or undefined in a locale dictionary, `translationUtils.js` safely resolves to the English key, preventing blank UI elements or raw key exposures.
@@ -374,13 +367,13 @@ npm run preview
 
 ## ⚙️ Environment Configuration
 
-| Variable                   | Scope           | Required | Purpose                                                                                     |
-| :------------------------- | :-------------- | :------: | :------------------------------------------------------------------------------------------ |
-| `VITE_EMAILJS_SERVICE_ID`  | Client (`.env`) | Optional | EmailJS service identifier for secondary email form fallback.                               |
-| `VITE_EMAILJS_TEMPLATE_ID` | Client (`.env`) | Optional | EmailJS template identifier for email formatting.                                           |
-| `VITE_EMAILJS_PUBLIC_KEY`  | Client (`.env`) | Optional | EmailJS public API key.                                                                     |
+| Variable                   | Scope           | Required | Purpose                                                                                          |
+| :------------------------- | :-------------- | :------: | :----------------------------------------------------------------------------------------------- |
+| `VITE_EMAILJS_SERVICE_ID`  | Client (`.env`) | Optional | EmailJS service identifier for secondary email form fallback.                                    |
+| `VITE_EMAILJS_TEMPLATE_ID` | Client (`.env`) | Optional | EmailJS template identifier for email formatting.                                                |
+| `VITE_EMAILJS_PUBLIC_KEY`  | Client (`.env`) | Optional | EmailJS public API key.                                                                          |
 | `GH_TOKEN`                 | CLI             | Optional | GitHub personal access token for running `npm run update-stats` locally. CI uses `GITHUB_TOKEN`. |
-| `VITE_BASE_PATH`           | Build           | Optional | Custom base URL path for Vite (defaults to `/`).                                            |
+| `VITE_BASE_PATH`           | Build           | Optional | Custom base URL path for Vite (defaults to `/`).                                                 |
 
 ---
 
@@ -419,38 +412,21 @@ The portfolio is deployed to **GitHub Pages** using an automated GitHub Actions 
 
 This portfolio incorporates an interactive, client-side AI Guide and adopts modern web standards for AI coding assistants:
 
-### 1. Interactive Multilingual AI Assistant Architecture
+### 1. Portfolio Guide
 
-The portfolio features a zero-latency, local AI Assistant (`Portfolio Guide`) designed to answer questions about architecture, flagship projects, technical competencies, and contact options.
+A side panel (menu → "Ask the guide", or `Ctrl/Cmd + K`) that shows one short, prepared answer at a time. It runs in the browser and does not call an AI service.
 
 ```text
-src/lib/ai/
-├── intentMatcher.js       # Unicode-aware regex classifier detecting 20+ intents across EN, AR, BN
-├── knowledgeEngine.js     # Query resolver, topic indexer & multilingual alias lookup
-├── responseBuilder.js     # Orchestrates intent dispatching, cards, follow-ups & context memory
-└── responseTemplates.js   # Localized Markdown response templates, card badges & action labels
+src/data/guideTopics.js          # Topics, and the links each answer offers
+src/lib/ai/guideAnswer.js        # Matches a typed question to a project or topic
+src/lib/ai/intentMatcher.js      # Keyword rules in English, Arabic and Bengali
+src/lib/ai/knowledgeEngine.js    # Project lookup, including Arabic and Bengali names
+src/components/guide/            # The panel itself
 ```
 
-#### Key Capabilities
-
-- **Supported Languages:** English (`en`, default/fallback), Arabic (`ar`, RTL), Bengali (`bn`, LTR).
-- **Default Response Language:** Always matches the active portfolio language selected in the UI (`LanguageContext`).
-- **Initial Welcome Message:** Automatically displays in the visitor's selected language.
-- **Unicode-Aware Intent Classification:** `intentMatcher.js` uses Unicode property lookarounds (`(?<![\p{L}\p{N}])pattern(?![\p{L}\p{N}])`) and native language stems to accurately classify user queries typed in Arabic (`"مشاريع"`, `"لماذا نوظف صابر"`, `"تواصل"`) or Bengali (`"প্রজেক্ট"`, `"দক্ষতা"`, `"কেন নিয়োগ করবেন"`).
-- **Technical Terminology & BiDi Preservation:** English proper nouns and technical identifiers (such as `React 19`, `TypeScript`, `Node.js`, `Express 4`, `MongoDB Atlas`, `Zod`, `HTTP 409 Conflict`, `@reportbd/shared`) are strictly preserved in their original form and protected with bidirectional code wrappers.
-- **Language Switching Behavior During Chat:**
-  - Conversation history is **never lost or overwritten**. Existing turns remain in the language in which they were originally submitted and responded to.
-  - Active UI labels (input placeholder, quick prompts, section headings) update immediately upon language change.
-  - Subsequent questions and replies are generated in the newly chosen active language.
-
-#### How to Add or Modify Localized AI Response Templates
-
-All conversational text and interactive actions are centralized in `src/lib/ai/responseTemplates.js`:
-
-1. **Response Text:** Edit or add intent keys to `AI_RESPONSE_TEMPLATES[language]`. Ensure technical identifiers remain in code blocks (`` `...` ``).
-2. **Interactive Action Labels:** Update `AI_ACTION_LABELS[language]` with localized button text.
-3. **Suggested Follow-Ups:** Update `AI_FOLLOW_UPS[language]` with conversational follow-up suggestions.
-4. **Verification:** Run `npm test` to automatically validate template parity, keyword preservation, and intent resolution.
+- Answers live under `askGuide.topics` in each file in `src/i18n/locales`.
+- A question with no prepared answer can be sent to Sabbir on WhatsApp.
+- To add a topic, add it to `guideTopics.js` and write its question and answer in all three languages.
 
 ### 2. Machine-Readable Profile (`/llms.txt`)
 
