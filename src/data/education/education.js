@@ -1,20 +1,20 @@
 export const education = [
   {
-    period: '2023 – Present',
-    when: '2023 to now',
+    period: '2025 – Present',
+    when: '2025 to now',
     status: 'In Progress',
     institution: 'Faculty of Science, Islamic University of Madinah',
     degree: 'Bachelor of Science in Computer Science (BS CS)',
     i18n: {
       ar: {
-        when: '2023 حتى الآن',
+        when: '2025 حتى الآن',
         status: 'قيد الدراسة',
         institution: 'كلية العلوم، الجامعة الإسلامية بالمدينة المنورة',
         degree: 'بكالوريوس العلوم في علوم الحاسب',
         desc: 'دراسة جامعية تركّز على أسس علوم الحاسب والخوارزميات وهياكل البيانات ومعمارية تطبيقات الويب والبرمجة الآمنة، في المدينة المنورة بالمملكة العربية السعودية.',
       },
       bn: {
-        when: '২০২৩ থেকে এখন',
+        when: '২০২৫ থেকে এখন',
         status: 'চলমান',
         institution: 'বিজ্ঞান অনুষদ, ইসলামিক ইউনিভার্সিটি অব মদিনা',
         degree: 'কম্পিউটার সায়েন্সে বিএসসি (BS CS)',
@@ -30,21 +30,21 @@ export const education = [
     ],
   },
   {
-    period: 'Completed (2021 – 2023)',
-    when: '2021 to 2023',
+    period: 'Completed (2024 – 2025)',
+    when: '2024 to 2025',
     status: 'Completed',
     institution: 'Arabic Language Institute, Islamic University of Madinah',
     degree: 'Diploma in Arabic Language for Non-Native Speakers',
     i18n: {
       ar: {
-        when: '2021 إلى 2023',
+        when: '2024 إلى 2025',
         status: 'مكتمل',
         institution: 'معهد تعليم اللغة العربية، الجامعة الإسلامية بالمدينة المنورة',
         degree: 'دبلوم اللغة العربية لغير الناطقين بها',
         desc: 'أتممتُ منهجًا أكاديميًا مكثّفًا لمدة عامين في النحو العربي واللسانيات والبلاغة والقراءة الأكاديمية.',
       },
       bn: {
-        when: '২০২১ থেকে ২০২৩',
+        when: '২০২৪ থেকে ২০২৫',
         status: 'সম্পন্ন',
         institution: 'আরবি ভাষা ইনস্টিটিউট, ইসলামিক ইউনিভার্সিটি অব মদিনা',
         degree: 'অনারব শিক্ষার্থীদের জন্য আরবি ভাষা ডিপ্লোমা',
