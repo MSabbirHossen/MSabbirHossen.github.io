@@ -1,5 +1,5 @@
 {
-  "publicRepos": 65,
+  "publicRepos": 64,
   "followers": 6,
   "following": 8,
   "totalStars": 5,
@@ -7,7 +7,7 @@
   "topLanguages": [
     {
       "name": "JavaScript",
-      "count": 33
+      "count": 32
     },
     {
       "name": "HTML",
@@ -82,5 +82,5 @@
       "updated": "2026-10-31T09:14:33Z"
     }
   ],
-  "updatedAt": "2026-12-30T05:39:44.724Z"
+  "updatedAt": "2026-12-30T19:14:42.878Z"
 }
