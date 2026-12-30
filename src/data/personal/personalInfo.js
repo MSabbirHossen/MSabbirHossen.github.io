@@ -15,7 +15,7 @@ export const personalInfo = {
   mission:
     'Computer Science student at the Islamic University of Madinah who builds full-stack web apps with React, TypeScript, Node.js, Express and MongoDB.',
   tagline: 'Main projects: Report BD, ETA and Life OS.',
-  location: 'Madinah, Saudi Arabia (Open to Remote & Relocation)',
+  location: 'Madinah, Saudi Arabia (Open to Remote)',
   shortLocation: 'Madinah, Saudi Arabia',
   studyingAt: 'Islamic University of Madinah',
   email: 'mshossen724@gmail.com',

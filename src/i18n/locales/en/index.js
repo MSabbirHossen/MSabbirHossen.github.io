@@ -206,7 +206,7 @@ export const en = {
     pageTitle: 'Recruiter summary | {name} - Junior MERN Stack Developer',
     pageDescription:
       'One-page summary of Md. Sabbir Hossen for recruiters: projects, skills, education, CV and contact.',
-    remoteWorldwide: 'Open to remote work and relocation',
+    remoteWorldwide: 'Open to remote work',
     candidateSummary:
       'Computer Science student at the Islamic University of Madinah. I have built and deployed three full-stack apps, including a multi-tenant reporting platform with 148 automated tests.',
     readyToDiscussTitle: 'Hiring for a junior role?',
@@ -264,7 +264,7 @@ export const en = {
       },
       availability: {
         q: 'Are you available?',
-        a: 'Yes. I am open to remote roles, internships and freelance projects. I live in Madinah (UTC+3) and can relocate.',
+        a: 'Yes. I am open to remote roles, internships and freelance projects. I live in Madinah (UTC+3), so I am looking for remote work.',
       },
       contact: { q: 'How do I reach you?', a: 'WhatsApp is the fastest way. Email works too.' },
       architecture: {
