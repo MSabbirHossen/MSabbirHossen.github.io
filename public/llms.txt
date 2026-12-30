@@ -85,8 +85,8 @@ Built a responsive app discovery platform with search, sorting, protected routes
 
 ## Education
 
-- **Bachelor of Science in Computer Science (BS CS)**, Faculty of Science, Islamic University of Madinah (2023 – Present)
-- **Diploma in Arabic Language for Non-Native Speakers**, Arabic Language Institute, Islamic University of Madinah (Completed (2021 – 2023))
+- **Bachelor of Science in Computer Science (BS CS)**, Faculty of Science, Islamic University of Madinah (2025 – Present)
+- **Diploma in Arabic Language for Non-Native Speakers**, Arabic Language Institute, Islamic University of Madinah (Completed (2024 – 2025))
 - **Higher Secondary Certificate (Alim) – Science Track**, Ta’mirul Millat Kamil Madrasah, Tongi, Gazipur (2019 – 2021)
 - **Secondary School Certificate (Dakhil) – Science Track**, Setabgonj Kamil Madrasah, Dinajpur (2017 – 2019)
 

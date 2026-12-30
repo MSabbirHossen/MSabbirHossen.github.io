@@ -187,7 +187,7 @@ export const en = {
     pageDescription:
       'Education of Md. Sabbir Hossen: Computer Science degree, Arabic diploma and secondary certificates.',
     pageIntro:
-      'I started Arabic at the Islamic University of Madinah in 2021, then Computer Science in 2023.',
+      'I started Arabic at the Islamic University of Madinah in 2024, then Computer Science in 2025.',
   },
   certifications: {
     pageTitle: 'Certifications & Professional Training | {name}',

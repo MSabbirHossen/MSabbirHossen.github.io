@@ -69,17 +69,17 @@ export const featuredApps = [
 export const backgroundRows = [
   {
     id: 'degree',
-    when: '2023 to now',
+    when: '2025 to now',
     title: 'BSc Computer Science',
     detail: 'Islamic University of Madinah',
     i18n: {
       ar: {
-        when: '2023 حتى الآن',
+        when: '2025 حتى الآن',
         title: 'بكالوريوس علوم الحاسب',
         detail: 'الجامعة الإسلامية بالمدينة المنورة',
       },
       bn: {
-        when: '২০২৩ থেকে এখন',
+        when: '২০২৫ থেকে এখন',
         title: 'কম্পিউটার সায়েন্সে বিএসসি',
         detail: 'ইসলামিক ইউনিভার্সিটি অব মদিনা',
       },
@@ -105,17 +105,17 @@ export const backgroundRows = [
   },
   {
     id: 'arabic',
-    when: '2021 to 2023',
+    when: '2024 to 2025',
     title: 'Diploma in Arabic',
     detail: 'Islamic University of Madinah',
     i18n: {
       ar: {
-        when: '2021 إلى 2023',
+        when: '2024 إلى 2025',
         title: 'دبلوم اللغة العربية',
         detail: 'الجامعة الإسلامية بالمدينة المنورة',
       },
       bn: {
-        when: '২০২১ থেকে ২০২৩',
+        when: '২০২৪ থেকে ২০২৫',
         title: 'আরবি ভাষায় ডিপ্লোমা',
         detail: 'ইসলামিক ইউনিভার্সিটি অব মদিনা',
       },
