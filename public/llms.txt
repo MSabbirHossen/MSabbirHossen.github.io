@@ -6,7 +6,7 @@
 
 Computer Science student at the Islamic University of Madinah who builds full-stack web apps with React, TypeScript, Node.js, Express and MongoDB. Main projects: Report BD, ETA and Life OS.
 
-- Location: Madinah, Saudi Arabia (Open to Remote & Relocation)
+- Location: Madinah, Saudi Arabia (Open to Remote)
 - CV: [One-page PDF](https://msabbirhossen.github.io/resume/Md_Sabbir_Hossen_Resume.pdf)
 
 ## Skills
