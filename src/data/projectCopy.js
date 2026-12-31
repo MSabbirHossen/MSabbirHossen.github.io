@@ -27,6 +27,28 @@ const otherApps = [
     },
   },
   {
+    projectId: 'communication-system',
+    title: 'Communication System',
+    summary: 'Private chat that only the two people in it can read. Still in progress.',
+    build:
+      'TypeScript, React 19 and Matrix, a tested open standard for encrypted chat. More than 300 automated tests. There is no public version yet.',
+    alt: 'Communication System welcome screen: Private messaging, end to end',
+    i18n: {
+      ar: {
+        summary: 'محادثة خاصة لا يقرؤها إلا طرفاها. ما زال قيد التطوير.',
+        build:
+          'مبني بـ TypeScript وReact 19 وMatrix، وهو معيار مفتوح ومجرَّب للمحادثات المشفّرة. عليه أكثر من 300 اختبار آلي. لا توجد نسخة عامة بعد.',
+        alt: 'شاشة الترحيب في Communication System: مراسلة خاصة مشفّرة من طرف إلى طرف',
+      },
+      bn: {
+        summary: 'ব্যক্তিগত চ্যাট, যা শুধু দুই পাশের দুজনই পড়তে পারেন। কাজ এখনো চলছে।',
+        build:
+          'TypeScript, React 19 ও Matrix দিয়ে তৈরি। Matrix হলো এনক্রিপ্টেড চ্যাটের পরীক্ষিত উন্মুক্ত মান। ৩০০-র বেশি স্বয়ংক্রিয় টেস্ট আছে। এখনো সবার জন্য চালু হয়নি।',
+        alt: 'Communication System-এর প্রথম স্ক্রিন: এন্ড-টু-এন্ড এনক্রিপ্টেড ব্যক্তিগত মেসেজিং',
+      },
+    },
+  },
+  {
     projectId: 'digital-life-lessons',
     title: 'Digital Life Lessons',
     summary: 'A place to write and share short life lessons.',
@@ -194,6 +216,23 @@ const points = {
       'কাগজপত্র থেকে রান্নাঘরের জিনিস, ১৩৫টি আইটেমে টিক দিন আর দেখুন কী বাকি।',
       'ইংরেজি, বাংলা ও আরবিতে চলে।',
       'তালিকা প্রিন্ট করুন, লিংকে অগ্রগতি শেয়ার করুন, অথবা ব্যাকআপ রাখুন।',
+    ],
+  },
+  'communication-system': {
+    en: [
+      'Messages are locked on your device. The server cannot read them.',
+      'See your devices, verify them, and sign one out from another.',
+      'If a message cannot be encrypted, it is not sent.',
+    ],
+    ar: [
+      'تُقفل الرسائل على جهازك، ولا يستطيع الخادم قراءتها.',
+      'شاهد أجهزتك وتحقّق منها، وسجّل خروج أحدها من جهاز آخر.',
+      'إذا تعذّر تشفير الرسالة فلن تُرسل.',
+    ],
+    bn: [
+      'মেসেজ আপনার ডিভাইসেই এনক্রিপ্ট হয়। সার্ভার তা পড়তে পারে না।',
+      'নিজের ডিভাইসগুলো দেখুন, যাচাই করুন, এক ডিভাইস থেকে অন্যটি সাইন আউট করুন।',
+      'কোনো মেসেজ এনক্রিপ্ট করা না গেলে তা পাঠানোই হয় না।',
     ],
   },
   'digital-life-lessons': {

@@ -30,6 +30,7 @@ export const toolsSkillCategory = {
         'online-game-library',
         'personal-app-store',
         'madinah-prep',
+        'communication-system',
       ],
       description:
         'Feature branching, atomic conventional commits, merge conflict resolution, and history hygiene.',
@@ -49,6 +50,7 @@ export const toolsSkillCategory = {
         'online-game-library',
         'personal-app-store',
         'madinah-prep',
+        'communication-system',
       ],
       description:
         'Repository management, automated CI/CD workflows, issue tracking, and code reviews.',
@@ -67,7 +69,7 @@ export const toolsSkillCategory = {
       icon: SiDocker,
       color: '#2496ED',
       type: 'demonstrated',
-      projectSlugs: ['report-bd'],
+      projectSlugs: ['report-bd', 'communication-system'],
       description: 'Multi-stage container builds, environment parity, and Dockerfile composition.',
     },
     {
@@ -84,7 +86,12 @@ export const toolsSkillCategory = {
       icon: SiNpm,
       color: '#CB3837',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'life-os'],
+      projectSlugs: [
+        'report-bd',
+        'eta-digital-education-platform',
+        'life-os',
+        'communication-system',
+      ],
       description:
         'Multi-package workspaces, dependency resolution, lockfile synchronization, and scripts.',
     },
@@ -102,7 +109,13 @@ export const toolsSkillCategory = {
       icon: SiEslint,
       color: '#4B32C3',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'life-os', 'madinah-prep'],
+      projectSlugs: [
+        'report-bd',
+        'eta-digital-education-platform',
+        'life-os',
+        'madinah-prep',
+        'communication-system',
+      ],
       description:
         'Automated static analysis, code style enforcement, and syntax error prevention.',
     },

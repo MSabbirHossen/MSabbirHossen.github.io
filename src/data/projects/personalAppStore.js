@@ -90,5 +90,5 @@ export const personalAppStore = {
   teamSize: '1',
   client: 'Personal',
   difficulty: 'Advanced',
-  featuredOrder: 9,
+  featuredOrder: 10,
 };

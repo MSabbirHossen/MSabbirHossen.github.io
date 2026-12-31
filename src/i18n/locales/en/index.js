@@ -74,7 +74,7 @@ export const en = {
   pages: {
     contactTitle: 'Want to talk?',
     contactMessage: 'Hi Sabbir, I saw your portfolio and would like to talk.',
-    projectsIntro: '{count} web apps I built on my own. Every one is live.',
+    projectsIntro: '{count} web apps I built on my own. All but one are live.',
     filterByTool: 'Filter by tool',
     noMatch: 'No project matches that.',
     seeCode: 'See the code',
@@ -248,7 +248,7 @@ export const en = {
     topics: {
       projects: {
         q: 'What have you built?',
-        a: 'Nine web apps. All are live, and the code is public. These are the three biggest.',
+        a: 'Ten web apps. Nine are live, one is in progress, and all the code is public. These are the three biggest.',
       },
       skills: {
         q: 'What do you work with?',
@@ -256,11 +256,11 @@ export const en = {
       },
       hire: {
         q: 'Why should we hire you?',
-        a: 'I finish what I start: all nine projects are live. I test my code: BPS Report has 169 automated tests. I am a junior developer, still studying Computer Science.',
+        a: 'I finish what I start: nine of my ten projects are live, and I am still building the tenth. I test my code: BPS Report has 169 automated tests. I am a junior developer, still studying Computer Science.',
       },
       experience: {
         q: 'What experience do you have?',
-        a: 'Nine projects, plus volunteer work. I help run a scholarship community of 10,000+ members and guided about 350 applicants in 2026.',
+        a: 'Ten projects, plus volunteer work. I help run a scholarship community of 10,000+ members and guided about 350 applicants in 2026.',
       },
       availability: {
         q: 'Are you available?',
@@ -285,7 +285,7 @@ export const en = {
       },
       code: {
         q: 'Where is your code?',
-        a: 'On GitHub. The code for all nine projects is public.',
+        a: 'On GitHub. The code for all ten projects is public.',
       },
       site: {
         q: 'How does this site work?',

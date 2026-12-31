@@ -31,6 +31,7 @@ export const frontendSkillCategory = {
         'online-game-library',
         'personal-app-store',
         'madinah-prep',
+        'communication-system',
       ],
       description:
         'Component lifecycles, custom hooks, context state management, and optimized render trees.',
@@ -40,7 +41,12 @@ export const frontendSkillCategory = {
       icon: SiTypescript,
       color: '#3178C6',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'madinah-prep'],
+      projectSlugs: [
+        'report-bd',
+        'eta-digital-education-platform',
+        'madinah-prep',
+        'communication-system',
+      ],
       description:
         'Strict type safety, generic interfaces, API payload validation, and monorepo sharing.',
     },
@@ -59,6 +65,7 @@ export const frontendSkillCategory = {
         'online-game-library',
         'personal-app-store',
         'madinah-prep',
+        'communication-system',
       ],
       description:
         'Asynchronous event loops, closures, functional array methods, and modern syntax.',
@@ -105,6 +112,7 @@ export const frontendSkillCategory = {
         'online-game-library',
         'personal-app-store',
         'madinah-prep',
+        'communication-system',
       ],
       description: 'Fast HMR, Rollup chunk splitting, module resolution, and asset optimization.',
     },
@@ -120,6 +128,7 @@ export const frontendSkillCategory = {
         'online-game-library',
         'personal-app-store',
         'madinah-prep',
+        'communication-system',
       ],
       description:
         'Declarative client routing, nested layouts, scroll restoration, and navigation state.',

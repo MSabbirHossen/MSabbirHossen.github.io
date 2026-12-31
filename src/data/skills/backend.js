@@ -23,6 +23,7 @@ export const backendSkillCategory = {
         'life-os',
         'digital-life-lessons',
         'export-import-project',
+        'communication-system',
       ],
       description:
         'Event-driven server runtime, stream processing, filesystem utilities, and process lifecycle.',
@@ -38,6 +39,7 @@ export const backendSkillCategory = {
         'life-os',
         'digital-life-lessons',
         'export-import-project',
+        'communication-system',
       ],
       description:
         'Modular routing, centralized error handlers, security middleware, and rate limiting.',
@@ -72,7 +74,7 @@ export const backendSkillCategory = {
       icon: SiZod,
       color: '#3E67B1',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform'],
+      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'communication-system'],
       description:
         'Type-safe request schema validation, input sanitization, and automatic TypeScript inference.',
     },

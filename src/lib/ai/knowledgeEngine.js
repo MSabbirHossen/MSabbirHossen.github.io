@@ -85,6 +85,14 @@ const PROJECT_ALIASES = {
     'মদিনা প্রেপ',
     'مدينة بريب',
   ],
+  'communication-system': [
+    'communication system',
+    'encrypted chat',
+    'messaging app',
+    'matrix',
+    'এনক্রিপ্টেড চ্যাট',
+    'محادثة مشفرة',
+  ],
   'digital-life-lessons': [
     'digital life lessons',
     'life lessons',
