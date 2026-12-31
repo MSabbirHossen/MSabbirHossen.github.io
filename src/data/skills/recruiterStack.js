@@ -11,10 +11,10 @@ export const recruiterStack = [
   },
   {
     name: 'TypeScript',
-    note: 'Strict end-to-end type safety in Report BD & ETA',
+    note: 'Strict end-to-end type safety in BPS Report & ETA',
     i18n: {
-      ar: { note: 'أمان أنواع صارم من الطرف إلى الطرف في Report BD وETA' },
-      bn: { note: 'Report BD ও ETA-তে কঠোর এন্ড-টু-এন্ড টাইপ সেফটি' },
+      ar: { note: 'أمان أنواع صارم من الطرف إلى الطرف في BPS Report وETA' },
+      bn: { note: 'BPS Report ও ETA-তে কঠোর এন্ড-টু-এন্ড টাইপ সেফটি' },
     },
   },
   {

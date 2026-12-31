@@ -3,11 +3,11 @@ export const experience = [
     id: 'report-bd',
     period: '2026 · Active Development',
     role: 'Solo Full-Stack Developer',
-    company: 'Report BD (BPS Report) · Mentorship & Personal Reporting Platform',
-    desc: 'Built a multi-tenant personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
+    company: 'BPS Report · Mentorship & Personal Reporting Platform',
+    desc: 'Built a personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
     outcomes: [
       'Added revision counters and atomic review updates, so two people editing the same report cannot overwrite each other.',
-      'Wrote a shared calculation package with 148 automated tests, plus printable A4 reports in Bengali, English and Arabic.',
+      'Wrote a shared calculation package with 169 automated tests, plus printable A4 reports in Bengali, English and Arabic.',
     ],
     technologies: [
       'TypeScript',
@@ -23,7 +23,7 @@ export const experience = [
     ],
     category: 'Full-Stack Monorepo & Mentorship Platform',
     projectSlug: 'report-bd',
-    liveUrl: null,
+    liveUrl: 'https://personalreport-iota.vercel.app/',
     githubUrl: 'https://github.com/MSabbirHossen/personalreport',
   },
   {

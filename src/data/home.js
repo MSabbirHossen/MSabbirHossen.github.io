@@ -2,23 +2,23 @@
 export const featuredApps = [
   {
     projectId: 'report-bd',
-    title: 'Report BD',
+    title: 'BPS Report',
     summary: 'Students log their day and mentors review it, in Bengali, English and Arabic.',
     build:
-      'TypeScript, React 19, Express and MongoDB, with 148 automated tests. Two people can work on one report without overwriting each other.',
-    alt: 'Report BD home screen: a green dashboard with a monthly calendar and progress bars',
+      'TypeScript, React 19, Express and MongoDB, with 169 automated tests. Two people can work on one report without overwriting each other.',
+    alt: 'BPS Report home screen: a green dashboard with a monthly calendar and progress bars',
     i18n: {
       ar: {
         summary: 'يسجّل الطلاب يومهم ويراجعه المشرفون، بالبنغالية والإنجليزية والعربية.',
         build:
-          'مبني بـ TypeScript وReact 19 وExpress وMongoDB، مع 148 اختبارًا آليًا. يمكن لشخصين العمل على تقرير واحد دون أن يمحو أحدهما عمل الآخر.',
-        alt: 'الشاشة الرئيسية في Report BD: لوحة خضراء فيها تقويم شهري وأشرطة تقدّم',
+          'مبني بـ TypeScript وReact 19 وExpress وMongoDB، مع 169 اختبارًا آليًا. يمكن لشخصين العمل على تقرير واحد دون أن يمحو أحدهما عمل الآخر.',
+        alt: 'الشاشة الرئيسية في BPS Report: لوحة خضراء فيها تقويم شهري وأشرطة تقدّم',
       },
       bn: {
         summary: 'শিক্ষার্থীরা দিনের কাজ লেখে, মেন্টররা তা দেখেন। বাংলা, ইংরেজি ও আরবিতে।',
         build:
-          'TypeScript, React 19, Express ও MongoDB দিয়ে তৈরি, সঙ্গে ১৪৮টি স্বয়ংক্রিয় টেস্ট। দুজন একই রিপোর্টে কাজ করলেও কারও লেখা মুছে যায় না।',
-        alt: 'Report BD-এর হোম স্ক্রিন: সবুজ ড্যাশবোর্ডে মাসিক ক্যালেন্ডার ও অগ্রগতির বার',
+          'TypeScript, React 19, Express ও MongoDB দিয়ে তৈরি, সঙ্গে ১৬৯টি স্বয়ংক্রিয় টেস্ট। দুজন একই রিপোর্টে কাজ করলেও কারও লেখা মুছে যায় না।',
+        alt: 'BPS Report-এর হোম স্ক্রিন: সবুজ ড্যাশবোর্ডে মাসিক ক্যালেন্ডার ও অগ্রগতির বার',
       },
     },
   },

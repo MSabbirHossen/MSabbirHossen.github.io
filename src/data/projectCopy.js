@@ -100,23 +100,26 @@ const otherApps = [
   },
 ];
 
-// Three things each app does, in the visitor's language.
+// A few things each app does, in the visitor's language.
 const points = {
   'report-bd': {
     en: [
       'Fill in one day at a time on a phone, or the whole month in a table on a computer.',
       'Mentors review each month and leave advice in a thread.',
       'Print the month as an A4 report with signature lines.',
+      'Android and iPhone apps are built, but not released yet.',
     ],
     ar: [
       'املأ يومًا واحدًا في كل مرة من الهاتف، أو الشهر كله في جدول على الحاسوب.',
       'يراجع المشرفون كل شهر ويتركون نصائحهم في محادثة.',
       'اطبع الشهر كتقرير A4 فيه مكان للتوقيع.',
+      'تطبيقا Android وiPhone جاهزان لكن لم يُنشرا بعد.',
     ],
     bn: [
       'ফোনে একদিন করে লিখুন, অথবা কম্পিউটারে পুরো মাস এক টেবিলে।',
       'মেন্টররা প্রতি মাস রিভিউ করেন এবং থ্রেডে পরামর্শ দেন।',
       'স্বাক্ষরের জায়গাসহ পুরো মাস A4 রিপোর্ট হিসেবে প্রিন্ট করুন।',
+      'Android ও iPhone অ্যাপ তৈরি হয়েছে, তবে এখনো প্রকাশ হয়নি।',
     ],
   },
   'eta-digital-education-platform': {

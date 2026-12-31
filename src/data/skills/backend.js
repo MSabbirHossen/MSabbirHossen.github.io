@@ -83,7 +83,7 @@ export const backendSkillCategory = {
       type: 'demonstrated',
       projectSlugs: ['report-bd'],
       description:
-        'Zero-dependency native test harness powering 148 automated unit and integration tests.',
+        'Zero-dependency native test harness powering 169 automated unit and integration tests.',
     },
   ],
 };

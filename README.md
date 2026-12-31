@@ -55,10 +55,10 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 
 ### Production Previews
 
-|                                  Flagship 01: Report BD                                  |                               Flagship 02: ETA LMS                                |                                   Flagship 03: Life OS                                    |
-| :--------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: |
-| <img src="public/screenshots/reportbd-daily-flow.png" alt="Report BD Flow" width="300"/> | <img src="public/screenshots/eta-dashboard.png" alt="ETA Dashboard" width="300"/> | <img src="public/screenshots/life-os-dashboard.png" alt="Life OS Dashboard" width="300"/> |
-|                                 **Monorepo & Reporting**                                 |                                **EdTech Platform**                                |                                      **Personal OS**                                      |
+|                                  Flagship 01: BPS Report                                  |                               Flagship 02: ETA LMS                                |                                   Flagship 03: Life OS                                    |
+| :---------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: |
+| <img src="public/screenshots/reportbd-daily-flow.png" alt="BPS Report Flow" width="300"/> | <img src="public/screenshots/eta-dashboard.png" alt="ETA Dashboard" width="300"/> | <img src="public/screenshots/life-os-dashboard.png" alt="Life OS Dashboard" width="300"/> |
+|                                 **Monorepo & Reporting**                                  |                                **EdTech Platform**                                |                                      **Personal OS**                                      |
 
 ---
 
@@ -194,7 +194,7 @@ Portfolio/
 │   │   ├── education/                   # Islamic University of Madinah record
 │   │   ├── experience/                  # Timeline entries and community leadership
 │   │   ├── personal/                    # Personal info, vision, and contact channels
-│   │   ├── projects/                    # Project registry (Report BD, ETA, Life OS, etc.)
+│   │   ├── projects/                    # Project registry (BPS Report, ETA, Life OS, etc.)
 │   │   ├── skills/                      # Technology categorization & evidence mapping
 │   │   ├── guideData.js                 # 8-step interactive tour data
 │   │   ├── index.js                     # Unified portfolioData export
@@ -273,10 +273,10 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 
 ## 🏆 Featured Projects
 
-### 1. Report BD (BPS Report) — Full-Stack Monorepo Mentorship Platform
+### 1. BPS Report — Full-Stack Monorepo Mentorship Platform
 
 - **Role:** Full-Stack Lead Developer · **Order:** `featuredOrder: 1`
-- **Overview:** A multi-tenant, mobile-first personal reporting and institutional mentorship platform built as an npm workspace monorepo. Features deterministic monthly calculation derivations, optimistic revision locking (HTTP 409 Conflict), supervisor review queues with atomic transitions, two-way threaded mentorship advice, idempotent notification dispatching, immutable administrative audit logs with recursive metadata sanitization, and complete trilingual internationalization (Bengali, English, Arabic RTL).
+- **Overview:** A mobile-first personal reporting and institutional mentorship platform built as an npm workspace monorepo. Features deterministic monthly calculation derivations, optimistic revision locking (HTTP 409 Conflict), supervisor review queues with atomic transitions, two-way threaded mentorship advice, idempotent notification dispatching, immutable administrative audit logs with recursive metadata sanitization, and complete trilingual internationalization (Bengali, English, Arabic RTL).
 - **Tech Stack:** TypeScript, React 19, Express 4 API, Node.js, MongoDB Atlas, Firebase Auth, Tailwind CSS, Zod Validation, Vite.
 - 🔗 **Case Study:** [/projects/report-bd](https://msabbirhossen.github.io/projects/report-bd) | 🌐 **Live Demo:** [personalreport-iota.vercel.app](https://personalreport-iota.vercel.app/) | 💻 **Repository:** [github.com/MSabbirHossen/personalreport](https://github.com/MSabbirHossen/personalreport)
 

@@ -1,5 +1,6 @@
 import {
   SiAxios,
+  SiCapacitor,
   SiDaisyui,
   SiDocker,
   SiEslint,
@@ -72,6 +73,7 @@ export {
   FaTachometerAlt,
   FaTerminal,
   SiAxios,
+  SiCapacitor,
   SiDaisyui,
   SiDocker,
   SiEslint,

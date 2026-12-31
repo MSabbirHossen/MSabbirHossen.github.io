@@ -208,14 +208,14 @@ export const en = {
       'One-page summary of Md. Sabbir Hossen for recruiters: projects, skills, education, CV and contact.',
     remoteWorldwide: 'Open to remote work',
     candidateSummary:
-      'Computer Science student at the Islamic University of Madinah. I have built and deployed three full-stack apps, including a multi-tenant reporting platform with 148 automated tests.',
+      'Computer Science student at the Islamic University of Madinah. I have built and deployed three full-stack apps, including a reporting platform with 169 automated tests.',
     readyToDiscussTitle: 'Hiring for a junior role?',
     sendEmailBtn: 'Send Email',
   },
   developer: {
     pageTitle: 'Contact and links | {name}',
     pageDescription:
-      'Contact details, profiles and projects of Md. Sabbir Hossen, who built Report BD, ETA and Life OS.',
+      'Contact details, profiles and projects of Md. Sabbir Hossen, who built BPS Report, ETA and Life OS.',
     sendFeedbackTitle: 'Send a message',
     messagePlaceholder: 'Write your message...',
   },
@@ -256,7 +256,7 @@ export const en = {
       },
       hire: {
         q: 'Why should we hire you?',
-        a: 'I finish what I start: all eight projects are live. I test my code: Report BD has 148 automated tests. I am a junior developer, still studying Computer Science.',
+        a: 'I finish what I start: all eight projects are live. I test my code: BPS Report has 169 automated tests. I am a junior developer, still studying Computer Science.',
       },
       experience: {
         q: 'What experience do you have?',
@@ -269,7 +269,7 @@ export const en = {
       contact: { q: 'How do I reach you?', a: 'WhatsApp is the fastest way. Email works too.' },
       architecture: {
         q: 'How do you build an app?',
-        a: 'In Report BD, the browser and the server check data with the same rules. If two people edit one report, the app stops the older copy from replacing the newer one.',
+        a: 'In BPS Report, the browser and the server check data with the same rules. If two people edit one report, the app stops the older copy from replacing the newer one.',
       },
       education: {
         q: 'What are you studying?',
