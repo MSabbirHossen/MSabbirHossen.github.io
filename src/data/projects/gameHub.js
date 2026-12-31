@@ -50,7 +50,7 @@ export const gameHub = {
   teamSize: '1',
   client: 'Personal',
   difficulty: 'Advanced',
-  featuredOrder: 7,
+  featuredOrder: 8,
   keyFeatures: [
     'Search, filter and sort games, with an address you can share for every search',
     'App Store rating, download size and requirements for each game',

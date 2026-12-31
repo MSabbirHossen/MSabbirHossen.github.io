@@ -304,6 +304,7 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 
 | Project                  | Domain                     | Stack                                                         | Links                                                                                                                     |
 | :----------------------- | :------------------------- | :------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------ |
+| **Madinah Prep**         | Student Checklist          | TypeScript, React 19, Vite, Tailwind CSS v4                   | [Demo](https://msabbirhossen.github.io/Madinah-Prep/) · [GitHub](https://github.com/MSabbirHossen/Madinah-Prep)           |
 | **Digital Life Lessons** | Growth & Insights Platform | React 19, Node.js, Express, MongoDB, Firebase, Stripe API     | [Demo](https://digital-life-lessons-client.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/Digital-Life-Lessons) |
 | **ImportHub**            | B2B Marketplace            | React 19, Node.js, Express, MongoDB Atlas, Firebase Admin SDK | [Demo](https://import-export-hub-client.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/export-import-project)   |
 | **MovieExplorer**        | Entertainment Discovery    | React 19, Vite, Tailwind v4, Context API, TVMaze REST API     | [Demo](https://movieexplorer-pink.vercel.app) · [GitHub](https://github.com/MSabbirHossen/movieExplorer)                  |

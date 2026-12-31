@@ -78,6 +78,13 @@ const PROJECT_ALIASES = {
     'لايف او اس',
     'لايف أوس',
   ],
+  'madinah-prep': [
+    'madinah prep',
+    'madinah-prep',
+    'packing checklist',
+    'মদিনা প্রেপ',
+    'مدينة بريب',
+  ],
   'digital-life-lessons': [
     'digital life lessons',
     'life lessons',

@@ -1,0 +1,67 @@
+import {
+  FaGlobe,
+  FaDatabase,
+  FaIcons,
+  SiReact,
+  SiReactrouter,
+  SiTailwindcss,
+  SiTypescript,
+  SiVite,
+} from '../icons';
+
+export const madinahPrep = {
+  id: 'madinah-prep',
+  title: 'Madinah Prep',
+  category: 'React + TypeScript',
+  overview:
+    'Madinah Prep is a packing and paperwork checklist for new students of the Islamic University of Madinah. It has 135 items in 9 categories, works in English, Bengali and Arabic, and keeps everything in the browser, so it needs no account and no server.',
+  technologies: [
+    { name: 'TypeScript', icon: SiTypescript },
+    { name: 'React 19', icon: SiReact },
+    { name: 'Vite', icon: SiVite },
+    { name: 'Tailwind CSS v4', icon: SiTailwindcss },
+    { name: 'React Router 7', icon: SiReactrouter },
+    { name: 'i18next', icon: FaGlobe },
+    { name: 'localStorage', icon: FaDatabase },
+    { name: 'Lucide Icons', icon: FaIcons },
+  ],
+  architecture: [
+    'The catalogue is a JSON file with each item in three languages: 101 required items, 31 that depend on the student and 3 optional ones.',
+    'Progress, custom items and settings are saved in localStorage. Saved data is checked field by field when it is loaded, so a damaged entry cannot break the app.',
+    'A share link carries only the name and the progress numbers. It never includes the items or personal notes.',
+    'GitHub Actions builds the site and publishes it on GitHub Pages.',
+  ],
+  features: [
+    'Search and filter by requirement, status, category or where to buy the item.',
+    'Mark which items can be bought in Saudi Arabia.',
+    'Leave out things you do not need, such as cooking items, and progress is worked out without them.',
+    'Add, edit and delete your own items.',
+    'Export the dashboard as an image, or print an A4 checklist.',
+    'Back up everything to a JSON file and restore it later.',
+    'Light, dark and system themes, with right-to-left layout for Arabic.',
+  ],
+  challenges: [
+    'A single percentage had to be fair to everyone, so optional items, and conditional items the student has not chosen, do not count.',
+    'The items came from a printed list with unclear marks, so each one was checked and its source is kept with it.',
+    'The same page had to print cleanly in three languages, including Arabic from right to left.',
+  ],
+  lessonsLearned: [
+    'An app like this does not need a server. Keeping data on the device is simpler and more private.',
+    'Local data can be lost, so backup and restore are needed from the start.',
+  ],
+  githubUrl: 'https://github.com/MSabbirHossen/Madinah-Prep',
+  liveUrl: 'https://msabbirhossen.github.io/Madinah-Prep/',
+  screenshots: ['/screenshots/themed/madinah-prep-share.jpg'],
+  images: {
+    light: 'screenshots/themed/madinah-prep-light',
+    dark: 'screenshots/themed/madinah-prep-dark',
+  },
+  deployment: 'GitHub Pages',
+  featured: true,
+  status: 'Completed',
+  year: '2026',
+  role: 'Solo Developer',
+  teamSize: '1',
+  client: 'Personal',
+  featuredOrder: 4,
+};

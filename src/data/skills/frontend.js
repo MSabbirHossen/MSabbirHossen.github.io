@@ -30,6 +30,7 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Component lifecycles, custom hooks, context state management, and optimized render trees.',
@@ -39,7 +40,7 @@ export const frontendSkillCategory = {
       icon: SiTypescript,
       color: '#3178C6',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform'],
+      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'madinah-prep'],
       description:
         'Strict type safety, generic interfaces, API payload validation, and monorepo sharing.',
     },
@@ -57,6 +58,7 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Asynchronous event loops, closures, functional array methods, and modern syntax.',
@@ -84,6 +86,7 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Utility-first styling, CSS theme tokens, responsive layouts, and custom variant design.',
@@ -101,6 +104,7 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description: 'Fast HMR, Rollup chunk splitting, module resolution, and asset optimization.',
     },
@@ -115,6 +119,7 @@ export const frontendSkillCategory = {
         'export-import-project',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Declarative client routing, nested layouts, scroll restoration, and navigation state.',

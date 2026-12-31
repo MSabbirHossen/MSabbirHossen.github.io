@@ -5,6 +5,28 @@ import { localize } from '../lib/localize';
 // The full technical notes stay in the matching file under data/projects.
 const otherApps = [
   {
+    projectId: 'madinah-prep',
+    title: 'Madinah Prep',
+    summary: 'A packing checklist for new students going to Madinah.',
+    build:
+      'TypeScript, React 19 and Tailwind CSS. Everything is saved in your browser, so there is no account and no server.',
+    alt: 'Madinah Prep dashboard: overall progress and a progress bar for each category',
+    i18n: {
+      ar: {
+        summary: 'قائمة تجهيز للطلاب الجدد المسافرين إلى المدينة المنورة.',
+        build:
+          'مبني بـ TypeScript وReact 19 وTailwind CSS. يُحفظ كل شيء في متصفحك، فلا حساب ولا خادم.',
+        alt: 'لوحة Madinah Prep: التقدّم العام وشريط تقدّم لكل فئة',
+      },
+      bn: {
+        summary: 'মদিনায় আসা নতুন শিক্ষার্থীদের জন্য প্রস্তুতির চেকলিস্ট।',
+        build:
+          'TypeScript, React 19 ও Tailwind CSS। সবকিছু ব্রাউজারেই সংরক্ষিত থাকে, তাই অ্যাকাউন্ট বা সার্ভার লাগে না।',
+        alt: 'Madinah Prep ড্যাশবোর্ড: মোট অগ্রগতি ও প্রতিটি বিভাগের অগ্রগতির বার',
+      },
+    },
+  },
+  {
     projectId: 'digital-life-lessons',
     title: 'Digital Life Lessons',
     summary: 'A place to write and share short life lessons.',
@@ -155,6 +177,23 @@ const points = {
       'নামাজ, অভ্যাস, টাকা, পড়াশোনাসহ দশটি ট্র্যাকার মিলে একটি দৈনিক স্ক্রিন।',
       'প্রতি সপ্তাহের ব্যায়াম ও খাবারের পরিকল্পনা করে, ছবি দেখে খাবারের পুষ্টি অনুমান করে।',
       'এক ক্লিকে আপনার সব তথ্য JSON ফাইলে নামান।',
+    ],
+  },
+  'madinah-prep': {
+    en: [
+      'Tick off 135 items, from documents to kitchen things, and see what is left.',
+      'Works in English, Bengali and Arabic.',
+      'Print the list, share your progress as a link, or save a backup.',
+    ],
+    ar: [
+      'أشّر على 135 غرضًا، من الوثائق إلى أدوات المطبخ، وشاهد ما تبقّى.',
+      'يعمل بالإنجليزية والبنغالية والعربية.',
+      'اطبع القائمة، أو شارك تقدّمك برابط، أو احفظ نسخة احتياطية.',
+    ],
+    bn: [
+      'কাগজপত্র থেকে রান্নাঘরের জিনিস, ১৩৫টি আইটেমে টিক দিন আর দেখুন কী বাকি।',
+      'ইংরেজি, বাংলা ও আরবিতে চলে।',
+      'তালিকা প্রিন্ট করুন, লিংকে অগ্রগতি শেয়ার করুন, অথবা ব্যাকআপ রাখুন।',
     ],
   },
   'digital-life-lessons': {

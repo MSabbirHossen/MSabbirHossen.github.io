@@ -3,10 +3,10 @@
 export const recruiterStack = [
   {
     name: 'React 19',
-    note: 'Primary frontend library across all 8 apps',
+    note: 'Primary frontend library across all 9 apps',
     i18n: {
-      ar: { note: 'مكتبة الواجهة الأساسية في جميع التطبيقات الثمانية' },
-      bn: { note: 'সব ৮টি অ্যাপে প্রধান ফ্রন্টএন্ড লাইব্রেরি' },
+      ar: { note: 'مكتبة الواجهة الأساسية في جميع التطبيقات التسعة' },
+      bn: { note: 'সব ৯টি অ্যাপে প্রধান ফ্রন্টএন্ড লাইব্রেরি' },
     },
   },
   {

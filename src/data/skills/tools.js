@@ -29,6 +29,7 @@ export const toolsSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Feature branching, atomic conventional commits, merge conflict resolution, and history hygiene.',
@@ -47,6 +48,7 @@ export const toolsSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Repository management, automated CI/CD workflows, issue tracking, and code reviews.',
@@ -100,7 +102,7 @@ export const toolsSkillCategory = {
       icon: SiEslint,
       color: '#4B32C3',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'life-os'],
+      projectSlugs: ['report-bd', 'eta-digital-education-platform', 'life-os', 'madinah-prep'],
       description:
         'Automated static analysis, code style enforcement, and syntax error prevention.',
     },

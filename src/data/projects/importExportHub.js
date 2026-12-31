@@ -122,5 +122,5 @@ export const importExportHub = {
   teamSize: '1',
   client: 'Personal',
   difficulty: 'Advanced',
-  featuredOrder: 5,
+  featuredOrder: 6,
 };
