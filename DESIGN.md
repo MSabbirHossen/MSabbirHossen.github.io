@@ -122,9 +122,21 @@ Use the `Typography` variants, largest to smallest: `headline` (homepage hero), 
 - **SiteMenu, GuidePanel:** native dialogs that slide in from the end edge.
 - **HeroPortrait:** black and white cutout inside a thin ring.
 
+## Logo
+
+An angular S between two brackets, `<S>`. Every angle is 90 or 45 degrees, like the star in the profile banners. The masters and their source are in `brand/logo/`; run `build.mjs` to redraw them and `export.mjs` to write the icons and share image into `public/`.
+
+- **On navy or dark:** white S, light indigo brackets. **On white:** navy S, indigo brackets. Never yellow, gradients or an outline.
+- **Under 48px wide:** the heavier small drawing (`Logo` component, `mark-small.svg`).
+- **Browser tab:** the S alone on indigo. The brackets blur at 16px.
+- It reads left to right in every language, so never flip it for Arabic.
+- **Header:** the mark shows from 390px. Below that the name and the button need the room.
+
 ## Motion
 
 Motion is short and happens once, using `src/lib/motion.js`. Every animation respects `prefers-reduced-motion`. Nothing loops or floats.
+
+**The loader** is the logo: the brackets open once, then the S fills from left to right as the page loads. It waits near 90% until the page is ready, and never shows for loads under 0.2 seconds. It lives in `index.html` and is driven by `src/lib/pageLoader.js`. Wrap every lazy page in `loadPage`.
 
 ## Words
 

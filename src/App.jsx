@@ -6,20 +6,20 @@ import 'react-toastify/dist/ReactToastify.css';
 
 import { ThemeProvider } from './contexts/ThemeContext';
 import { PortfolioGuideProvider } from './contexts/PortfolioGuideContext';
-import { LanguageProvider, useLanguage } from './i18n';
+import { LanguageProvider, useLanguage, useTranslation } from './i18n';
 import MainLayout from './layouts/MainLayout';
 import Home from './pages/Home';
-import LogoLoader from './components/common/LogoLoader';
+import { loadPage, revealPage, setLoaderLabel } from './lib/pageLoader';
 
-const Projects = lazy(() => import('./pages/Projects'));
-const Experience = lazy(() => import('./pages/Experience'));
-const Education = lazy(() => import('./pages/Education'));
-const Certifications = lazy(() => import('./pages/Certifications'));
-const Developer = lazy(() => import('./pages/Developer'));
-const Guide = lazy(() => import('./pages/Guide'));
-const ProjectDetails = lazy(() => import('./pages/ProjectDetails'));
-const Recruiter = lazy(() => import('./pages/Recruiter'));
-const NotFound = lazy(() => import('./pages/NotFound'));
+const Projects = lazy(() => loadPage(() => import('./pages/Projects')));
+const Experience = lazy(() => loadPage(() => import('./pages/Experience')));
+const Education = lazy(() => loadPage(() => import('./pages/Education')));
+const Certifications = lazy(() => loadPage(() => import('./pages/Certifications')));
+const Developer = lazy(() => loadPage(() => import('./pages/Developer')));
+const Guide = lazy(() => loadPage(() => import('./pages/Guide')));
+const ProjectDetails = lazy(() => loadPage(() => import('./pages/ProjectDetails')));
+const Recruiter = lazy(() => loadPage(() => import('./pages/Recruiter')));
+const NotFound = lazy(() => loadPage(() => import('./pages/NotFound')));
 
 function ScrollToTop() {
   const location = useLocation();
@@ -33,6 +33,17 @@ function ScrollToTop() {
       window.scrollTo(0, 0);
     }
   }, [location.pathname, location.state, location.hash]);
+
+  return null;
+}
+
+/** Sits beside the routes inside Suspense, so it only runs once the page itself is on screen. */
+function PageReady() {
+  const { t } = useTranslation();
+  const { pathname } = useLocation();
+
+  useEffect(() => setLoaderLabel(t('common.loading')), [t]);
+  useEffect(() => revealPage(), [pathname]);
 
   return null;
 }
@@ -64,7 +75,8 @@ export default function App() {
           <BrowserRouter basename={import.meta.env.BASE_URL}>
             <PortfolioGuideProvider>
               <ScrollToTop />
-              <Suspense fallback={<LogoLoader fullScreen message="Loading..." />}>
+              <Suspense fallback={null}>
+                <PageReady />
                 <Routes>
                   <Route path="/" element={<MainLayout />}>
                     <Route index element={<Home />} />

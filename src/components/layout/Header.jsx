@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { HiMenu } from 'react-icons/hi';
 
 import Button from '../common/Button';
+import Logo from '../common/Logo';
 import LanguageToggle from './LanguageToggle';
 import SiteMenu from './SiteMenu';
 import ThemeToggle from './ThemeToggle';
@@ -48,8 +49,10 @@ export default function Header({ onOpenGuide }) {
         <Link
           to="/"
           onClick={() => window.scrollTo({ top: 0 })}
-          className="inline-flex min-h-11 items-center whitespace-nowrap text-xl font-bold"
+          className="inline-flex min-h-11 items-center gap-2 whitespace-nowrap text-lg font-bold min-[22.5rem]:text-xl sm:gap-2.5"
         >
+          {/* Below 390px the name and the button need all the room. */}
+          <Logo className="hidden h-5 w-auto shrink-0 min-[24.375rem]:block sm:h-6" />
           {t('site.name')}
         </Link>
 
@@ -84,7 +87,7 @@ export default function Header({ onOpenGuide }) {
           href="/#contact"
           variant="cta"
           onClick={goTo('contact')}
-          className="min-h-11 px-4 text-lg! sm:px-5"
+          className="min-h-11 px-3 text-lg! sm:px-5"
         >
           {t('site.messageMe')}
         </Button>
