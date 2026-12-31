@@ -27,19 +27,19 @@ export const featuredApps = [
     title: 'ETA',
     summary: 'Courses, exams and grades for a training academy.',
     build:
-      'Next.js 15, Express and MongoDB in one Turborepo. Exam results are decided on the server, not in the browser.',
+      'Next.js 16, Express and MongoDB in one Turborepo. Exam results are decided on the server, not in the browser.',
     alt: 'ETA landing page: a blue banner reading Learn a skill you can use',
     i18n: {
       ar: {
         summary: 'دورات واختبارات ودرجات لأكاديمية تدريب.',
         build:
-          'مبني بـ Next.js 15 وExpress وMongoDB في مستودع Turborepo واحد. تُحسب نتائج الاختبارات على الخادم، لا في المتصفح.',
+          'مبني بـ Next.js 16 وExpress وMongoDB في مستودع Turborepo واحد. تُحسب نتائج الاختبارات على الخادم، لا في المتصفح.',
         alt: 'الصفحة الرئيسية لمنصة ETA: لافتة زرقاء عن تعلّم مهارة مفيدة',
       },
       bn: {
         summary: 'একটি ট্রেনিং একাডেমির কোর্স, পরীক্ষা ও গ্রেড।',
         build:
-          'একটি Turborepo-তে Next.js 15, Express ও MongoDB। পরীক্ষার ফল ব্রাউজারে নয়, সার্ভারে ঠিক হয়।',
+          'একটি Turborepo-তে Next.js 16, Express ও MongoDB। পরীক্ষার ফল ব্রাউজারে নয়, সার্ভারে ঠিক হয়।',
         alt: 'ETA-এর প্রথম পাতা: কাজে লাগার মতো দক্ষতা শেখার নীল ব্যানার',
       },
     },

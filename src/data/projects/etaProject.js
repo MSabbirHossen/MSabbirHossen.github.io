@@ -17,10 +17,10 @@ export const etaProject = {
   title: 'Exploratory Training Academy (ETA)',
   category: 'Full-Stack EdTech Monorepo',
   overview:
-    'A multi-tenant academic and training platform covering curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, bilingual (EN/AR RTL) localization, offline-first PWA, and an educational AI assistant ("Ask ETA") in one Turborepo monorepo.',
+    'An academic and training platform covering curriculum planning, interactive examinations with server-authoritative integrity, live attendance tracking, GPA gradebook publishing, guardian monitoring, tuition billing, public, student and guardian pages in English, Bengali and Arabic (RTL), offline-first PWA, and an educational AI assistant ("Ask ETA") in one Turborepo monorepo.',
   // One-sentence summary for the recruiter dossier (condensed from overview).
   summary:
-    'A multi-tenant academic platform in a Turborepo monorepo: curriculum planning, server-authoritative exams, GPA publishing, guardian monitoring and bilingual English/Arabic (RTL) UI.',
+    'An academic platform in a Turborepo monorepo: curriculum planning, server-authoritative exams, GPA publishing, guardian monitoring and pages in English, Bengali and Arabic (RTL).',
   recruiterHighlights: [
     'Server-authoritative anti-cheating examination platform',
     'Weighted GPA gradebook with cryptographic publishing locks',
@@ -31,7 +31,7 @@ export const etaProject = {
       category: 'منصة تعليمية متكاملة (Monorepo)',
       status: 'مكتمل',
       summary:
-        'منصة أكاديمية متعددة المستأجرين ضمن مستودع Turborepo موحّد: تخطيط المناهج، واختبارات تُدار من الخادم، ونشر المعدلات التراكمية، ومتابعة أولياء الأمور، وواجهة ثنائية اللغة (الإنجليزية والعربية من اليمين إلى اليسار).',
+        'منصة أكاديمية ضمن مستودع Turborepo موحّد: تخطيط المناهج، واختبارات تُدار من الخادم، ونشر المعدلات التراكمية، ومتابعة أولياء الأمور، وصفحات بالإنجليزية والبنغالية والعربية (من اليمين إلى اليسار).',
       recruiterHighlights: [
         'منصة اختبارات مضادة للغش تُدار بالكامل من الخادم',
         'دفتر درجات بمعدل تراكمي موزون مع أقفال نشر مشفّرة',
@@ -41,7 +41,7 @@ export const etaProject = {
       category: 'ফুল-স্ট্যাক এডটেক মনোরেপো',
       status: 'সম্পন্ন',
       summary:
-        'Turborepo মনোরেপোতে একটি মাল্টি-টেন্যান্ট একাডেমিক প্ল্যাটফর্ম: কারিকুলাম পরিকল্পনা, সার্ভার-নিয়ন্ত্রিত পরীক্ষা, GPA প্রকাশ, অভিভাবক মনিটরিং এবং দ্বিভাষিক ইংরেজি/আরবি (RTL) ইন্টারফেস।',
+        'Turborepo মনোরেপোতে একটি একাডেমিক প্ল্যাটফর্ম: কারিকুলাম পরিকল্পনা, সার্ভার-নিয়ন্ত্রিত পরীক্ষা, GPA প্রকাশ, অভিভাবক মনিটরিং এবং ইংরেজি, বাংলা ও আরবি (RTL) পাতা।',
       recruiterHighlights: [
         'সার্ভার-নিয়ন্ত্রিত অ্যান্টি-চিটিং পরীক্ষা প্ল্যাটফর্ম',
         'ক্রিপ্টোগ্রাফিক প্রকাশনা লকসহ ওয়েটেড GPA গ্রেডবুক',
@@ -54,7 +54,7 @@ export const etaProject = {
       icon: SiTypescript,
     },
     {
-      name: 'Next.js 15',
+      name: 'Next.js 16',
       icon: SiNextdotjs,
     },
     {
@@ -96,9 +96,9 @@ export const etaProject = {
   ],
   architecture: [
     'Turborepo + pnpm monorepo segregating applications (apps/web, apps/api) and shared packages (@eta/types, @eta/config, @eta/validation, @eta/utils)',
-    'Next.js 15+ App Router with React 19, server-side rendering, streaming hydration, and bidirectional (LTR/RTL) design token system',
-    'Modular Express 4.21 REST API architecture with centralized error envelopes, Helmet security headers, Winston logging, and sliding-window rate limiting',
-    'MongoDB Atlas document store utilizing Mongoose 8 compound indexing, cascade protection, and soft-delete retention',
+    'Next.js 16 App Router with React 19, server-side rendering, streaming hydration, and bidirectional (LTR/RTL) design token system',
+    'Modular Express 4 REST API architecture with centralized error envelopes, Helmet security headers, Winston logging, and sliding-window rate limiting',
+    'MongoDB Atlas document store utilizing Mongoose 9 compound indexing, cascade protection, and soft-delete retention',
     'Firebase Authentication layer with zero-trust token verification via Firebase Admin SDK and automated role-based user onboarding',
     'Server-authoritative assessment engine with anti-cheat question serialization, tamper-proof countdown timers, and randomized option stability',
     'Context-bounded Educational AI assistant ("Ask ETA") using cosine vector retrieval, strict curriculum chunk bounds, and prompt safety guardrails',
@@ -114,7 +114,7 @@ export const etaProject = {
     'Public CMS & Course Catalog: Dynamic marketing pages, course syllabus discovery, public application forms, and technical blog',
     'Digital Certificate Verification: Cryptographically verifiable graduation credentials accessible at /certificate/verify/[code]',
     'Tuition & Fee Billing: Multi-term invoice tracking, installment schedules, and payment receipt generation',
-    'Bilingual Engine (i18n): Full Arabic (RTL) and English (LTR) layout switching with localized dates, cookie persistence, and logical CSS properties',
+    'Three languages (i18n): Public, student and guardian pages in English, Bengali and Arabic, with right-to-left layout for Arabic; teacher and office pages in English with localized dates, cookie persistence, and logical CSS properties',
     '"Ask ETA" Educational AI: Grounded RAG study assistant, automated teacher quiz generator, and advisory rubric feedback assistant',
     'Write-Only Immutable Audit Log: Tamper-evident logging of all grade changes, role escalations, and administrative decisions',
   ],
@@ -125,7 +125,7 @@ export const etaProject = {
     'Real-time student attendance tracking with alert triggers',
     'Multi-student guardian monitoring and messaging portal',
     'Public certificate verification with tamper-evident hashes',
-    'Bilingual Arabic (RTL) & English (LTR) design system',
+    'Public, student and guardian pages in English, Bengali and Arabic (RTL)',
     'Offline-first PWA with Service Worker background caching',
     'Context-bounded curriculum AI study assistant ("Ask ETA")',
     'Immutable compliance audit logging for sensitive operations',

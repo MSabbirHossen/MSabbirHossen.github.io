@@ -31,14 +31,14 @@ export const experience = [
     period: '2026 · Completed',
     role: 'Solo Full-Stack Developer',
     company: 'Exploratory Training Academy (ETA) · EdTech Monorepo Architecture',
-    desc: 'Built and deployed a multi-tenant academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.',
+    desc: 'Built and deployed an academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.',
     outcomes: [
-      'Shared types across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
-      'Ran exam timing and scoring on the server, added English and Arabic (RTL) interfaces, and built a RAG study assistant ("Ask ETA").',
+      'Shared types across Next.js 16 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
+      'Ran exam timing and scoring on the server, added pages in English, Bengali and Arabic (RTL), and built a RAG study assistant ("Ask ETA").',
     ],
     technologies: [
       'TypeScript',
-      'Next.js 15',
+      'Next.js 16',
       'React 19',
       'Node.js',
       'Express',

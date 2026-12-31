@@ -15,7 +15,7 @@ export const AI_RESPONSE_TEMPLATES = {
       '• **Data Integrity & Concurrency:** Optimistic revision locking prevents stale overwrites (`HTTP 409 Conflict`) and deterministic formula engines handle variable month calculations.\n' +
       '• **Security:** Firebase Admin token verification, role-based access control (4 system roles, 7 tiers), and recursive server-side audit log sanitization.\n' +
       '• **Other features:** Trilingual i18n (Bengali, English, Arabic RTL) and dedicated A4 printable report layouts with dual signatures.',
-    eta: '**Exploratory Training Academy (ETA)** is a multi-tenant academic platform in a Turborepo monorepo.\n\n• **Teaching:** Curriculum planning, attendance and a weighted GPA gradebook.\n• **Exams:** Timing and scoring run on the server, not in the browser.\n• **Ask ETA:** A study assistant that answers from the course material (RAG with OpenAI).\n• **Stack:** TypeScript, Next.js 15, React 19, Express, MongoDB Atlas and Firebase Auth. English and Arabic (RTL).',
+    eta: '**Exploratory Training Academy (ETA)** is an academic platform in a Turborepo monorepo.\n\n• **Teaching:** Curriculum planning, attendance and a weighted GPA gradebook.\n• **Exams:** Timing and scoring run on the server, not in the browser.\n• **Ask ETA:** A study assistant that answers from the course material (RAG with OpenAI).\n• **Stack:** TypeScript, Next.js 16, React 19, Express, MongoDB Atlas and Firebase Auth. English, Bengali and Arabic (RTL).',
     whyHire:
       '**Why consider Md. Sabbir Hossen for your engineering team?**\n\n1. **He finishes projects.** All 8 projects on this site have a live demo and public source code.\n2. **He has worked on hard problems.** BPS Report uses revision counters so two people cannot overwrite each other’s edits (`HTTP 409 Conflict`).\n3. **He tests his code.** BPS Report has 169 automated tests.\n4. **He works in three languages.** BPS Report runs in Bengali, English and Arabic.\n5. **He helps others.** He guided about 350 scholarship applicants in 2026 as a volunteer.\n\nHe is a junior developer and is still studying for his Computer Science degree.',
     architecture:
@@ -38,7 +38,7 @@ export const AI_RESPONSE_TEMPLATES = {
       'He is actively available for Junior MERN Stack Developer, Full-Stack, Backend, or Frontend roles, internships, and freelance projects.\n' +
       'Feel free to connect directly via WhatsApp or email!',
     experience:
-      '**Experience:**\n\n• **BPS Report:** Reporting and mentorship platform, built solo with TypeScript, React 19, Express 4, MongoDB Atlas and Zod.\n• **ETA:** Multi-tenant academic platform, built solo with Next.js 15, Express and MongoDB Atlas.\n• **Volunteer mentor:** Helps run a scholarship community of 10,000+ members.',
+      '**Experience:**\n\n• **BPS Report:** Reporting and mentorship platform, built solo with TypeScript, React 19, Express 4, MongoDB Atlas and Zod.\n• **ETA:** Academic platform, built solo with Next.js 16, Express and MongoDB Atlas.\n• **Volunteer mentor:** Helps run a scholarship community of 10,000+ members.',
     currentFocus: '**What Sabbir is Actively Building & Learning Right Now:**',
     education: (latest) =>
       latest
@@ -85,7 +85,7 @@ export const AI_RESPONSE_TEMPLATES = {
       '• **تكامل البيانات والتزامن:** قفل المراجعة التفاؤلي (Optimistic Revision Locking) لمنع الكتابة المتضاربة المتزامنة (`HTTP 409 Conflict`) ومحركات حسابية دقيقة لمعالجة الأيام التلقائية للأشهر المتغيرة.\n' +
       '• **أمان انعدام الثقة (Zero-Trust):** التحقق من رموز Firebase Admin Token، ونظام صلاحيات RBAC (4 أدوار و 7 مستويات)، وتطهير متكرر لسجلات التدقيق قبل الحفظ.\n' +
       '• **ميزات إنتاجية متقدمة:** دعم ثلاثي اللغات (العربية RTL، الإنجليزية، البنغالية) وتصميمات طباعة A4 مخصصة للتقارير مع تواقيع مزدوجة.',
-    eta: '**Exploratory Training Academy (ETA)** منصة أكاديمية متعددة المستأجرين ضمن مستودع Turborepo واحد.\n\n• **التدريس:** تخطيط المناهج والحضور ودفتر درجات بمعدل موزون.\n• **الاختبارات:** التوقيت والتصحيح يتمان على الخادم لا في المتصفح.\n• **Ask ETA:** مساعد دراسي يجيب من مواد الدورة (RAG مع OpenAI).\n• **التقنيات:** TypeScript وNext.js 15 وReact 19 وExpress وMongoDB Atlas وFirebase Auth، بالإنجليزية والعربية.',
+    eta: '**Exploratory Training Academy (ETA)** منصة أكاديمية ضمن مستودع Turborepo واحد.\n\n• **التدريس:** تخطيط المناهج والحضور ودفتر درجات بمعدل موزون.\n• **الاختبارات:** التوقيت والتصحيح يتمان على الخادم لا في المتصفح.\n• **Ask ETA:** مساعد دراسي يجيب من مواد الدورة (RAG مع OpenAI).\n• **التقنيات:** TypeScript وNext.js 16 وReact 19 وExpress وMongoDB Atlas وFirebase Auth، بالإنجليزية والبنغالية والعربية.',
     whyHire:
       '**لماذا يجدر بك اختيار محمد صابر حسين لفريقك الهندسي؟**\n\n1. **ينجز مشاريعه.** للمشاريع الثمانية في هذا الموقع معاينات حية وشيفرة مصدرية عامة.\n2. **عمل على مشكلات صعبة.** يستخدم BPS Report عدّادات مراجعة تمنع شخصين من الكتابة فوق تعديلات بعضهما (`HTTP 409 Conflict`).\n3. **يختبر شيفرته.** في BPS Report 169 اختبارًا آليًا.\n4. **يبني بثلاث لغات.** يعمل BPS Report بالبنغالية والإنجليزية والعربية.\n5. **يساعد الآخرين.** أرشد تطوعًا نحو 350 متقدمًا للمنح في 2026.\n\nهو مطور مبتدئ وما زال يدرس بكالوريوس علوم الحاسب.',
     architecture:
@@ -108,7 +108,7 @@ export const AI_RESPONSE_TEMPLATES = {
       'صابر متاح حالياً للانضمام إلى فرص عمل بدوام كامل أو عن بُعد كمطور MERN Stack مبتدئ (Junior Full-Stack / Backend / Frontend)، أو تدريب عملي، أو مشاريع حرة.\n' +
       'يسعده تواصلك المباشر عبر WhatsApp أو البريد الإلكتروني!',
     experience:
-      '**الخبرة:**\n\n• **BPS Report:** منصة تقارير وإرشاد، بناها بمفرده باستخدام TypeScript وReact 19 وExpress 4 وMongoDB Atlas وZod.\n• **ETA:** منصة أكاديمية متعددة المستأجرين، بناها بمفرده باستخدام Next.js 15 وExpress وMongoDB Atlas.\n• **مرشد متطوع:** يشارك في إدارة مجتمع للمنح الدراسية يضم أكثر من 10,000 عضو.',
+      '**الخبرة:**\n\n• **BPS Report:** منصة تقارير وإرشاد، بناها بمفرده باستخدام TypeScript وReact 19 وExpress 4 وMongoDB Atlas وZod.\n• **ETA:** منصة أكاديمية، بناها بمفرده باستخدام Next.js 16 وExpress وMongoDB Atlas.\n• **مرشد متطوع:** يشارك في إدارة مجتمع للمنح الدراسية يضم أكثر من 10,000 عضو.',
     currentFocus: '**ما يقوم صابر ببنائه وتعلمه بنشاط في الوقت الحالي:**',
     education: (latest) =>
       latest
@@ -155,7 +155,7 @@ export const AI_RESPONSE_TEMPLATES = {
       '• **ডাটা ইন্টিগ্রিটি ও কনকারেন্সি:** অপটিমিস্টিক রিভিশন লকিংয়ের (Optimistic Revision Locking) মাধ্যমে কনকারেন্ট ডেটা ওভাররাইট রোধ (`HTTP 409 Conflict`) এবং পরিবর্তনশীল মাসের জন্য ডিটারমিনিস্টিক ফর্মুলা ইঞ্জিন।\n' +
       '• **জিরো-ট্রাস্ট সিকিউরিটি:** Firebase Admin টোকেন ভ্যালিডেশন, RBAC (৪টি রোল ও ৭টি টায়ার) এবং সার্ভার-সাইড অডিট লগ স্যানিটাইজেশন।\n' +
       '• **প্রোডাকশন ফিচার:** ত্রিভাষিক i18n সাপোর্ট (বাংলা, ইংরেজি, আরবি RTL) এবং অফিসিয়াল ডুয়েল-স্বাক্ষর সম্বলিত A4 প্রিন্ট লেআউট।',
-    eta: '**Exploratory Training Academy (ETA)** একটি Turborepo মনোরিপোতে তৈরি মাল্টি-টেন্যান্ট একাডেমিক প্ল্যাটফর্ম।\n\n• **পাঠদান:** কারিকুলাম পরিকল্পনা, উপস্থিতি ও ওয়েটেড GPA গ্রেডবুক।\n• **পরীক্ষা:** সময় ও নম্বর গণনা ব্রাউজারে নয়, সার্ভারে হয়।\n• **Ask ETA:** কোর্সের বিষয়বস্তু থেকে উত্তর দেয় এমন স্টাডি অ্যাসিস্ট্যান্ট (OpenAI দিয়ে RAG)।\n• **স্ট্যাক:** TypeScript, Next.js 15, React 19, Express, MongoDB Atlas ও Firebase Auth। ইংরেজি ও আরবি (RTL)।',
+    eta: '**Exploratory Training Academy (ETA)** একটি Turborepo মনোরিপোতে তৈরি একাডেমিক প্ল্যাটফর্ম।\n\n• **পাঠদান:** কারিকুলাম পরিকল্পনা, উপস্থিতি ও ওয়েটেড GPA গ্রেডবুক।\n• **পরীক্ষা:** সময় ও নম্বর গণনা ব্রাউজারে নয়, সার্ভারে হয়।\n• **Ask ETA:** কোর্সের বিষয়বস্তু থেকে উত্তর দেয় এমন স্টাডি অ্যাসিস্ট্যান্ট (OpenAI দিয়ে RAG)।\n• **স্ট্যাক:** TypeScript, Next.js 16, React 19, Express, MongoDB Atlas ও Firebase Auth। ইংরেজি, বাংলা ও আরবি (RTL)।',
     whyHire:
       '**কেন আপনার ইঞ্জিনিয়ারিং টিমে মোঃ সাব্বির হোসেনকে বিবেচনা করবেন?**\n\n১. **তিনি প্রজেক্ট শেষ করেন।** এই সাইটের ৮টি প্রজেক্টেরই লাইভ ডেমো ও পাবলিক সোর্স কোড আছে।\n২. **কঠিন সমস্যা নিয়ে কাজ করেছেন।** BPS Report-তে রিভিশন কাউন্টার আছে, তাই দুজন একে অন্যের পরিবর্তন মুছে ফেলতে পারে না (`HTTP 409 Conflict`)।\n৩. **কোড টেস্ট করেন।** BPS Report-তে ১৬৯টি অটোমেটেড টেস্ট আছে।\n৪. **তিন ভাষায় কাজ করেন।** BPS Report বাংলা, ইংরেজি ও আরবিতে চলে।\n৫. **অন্যদের সাহায্য করেন।** ২০২৬ সালে স্বেচ্ছায় প্রায় ৩৫০ জন স্কলারশিপ আবেদনকারীকে গাইড করেছেন।\n\nতিনি একজন জুনিয়র ডেভেলপার এবং এখনও কম্পিউটার সায়েন্সে স্নাতক পড়ছেন।',
     architecture:
@@ -178,7 +178,7 @@ export const AI_RESPONSE_TEMPLATES = {
       'তিনি বর্তমানে জুনিয়র MERN স্ট্যাক ডেভেলপার, ফুল-স্ট্যাক, ব্যাকএন্ড বা ফ্রন্টএন্ড রোল, ইন্টার্নশিপ এবং ফ্রিল্যান্স প্রজেক্টের জন্য উন্মুক্ত।\n' +
       'সরাসরি হোয়াটসঅ্যাপ বা ইমেইলের মাধ্যমে যোগাযোগ করতে পারেন!',
     experience:
-      '**অভিজ্ঞতা:**\n\n• **BPS Report:** TypeScript, React 19, Express 4, MongoDB Atlas ও Zod দিয়ে একা তৈরি রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম।\n• **ETA:** Next.js 15, Express ও MongoDB Atlas দিয়ে একা তৈরি মাল্টি-টেন্যান্ট একাডেমিক প্ল্যাটফর্ম।\n• **স্বেচ্ছাসেবী মেন্টর:** ১০,০০০+ সদস্যের একটি স্কলারশিপ কমিউনিটি পরিচালনায় সাহায্য করেন।',
+      '**অভিজ্ঞতা:**\n\n• **BPS Report:** TypeScript, React 19, Express 4, MongoDB Atlas ও Zod দিয়ে একা তৈরি রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম।\n• **ETA:** Next.js 16, Express ও MongoDB Atlas দিয়ে একা তৈরি একাডেমিক প্ল্যাটফর্ম।\n• **স্বেচ্ছাসেবী মেন্টর:** ১০,০০০+ সদস্যের একটি স্কলারশিপ কমিউনিটি পরিচালনায় সাহায্য করেন।',
     currentFocus: '**সাব্বির বর্তমানে যা সক্রিয়ভাবে তৈরি ও শিখছেন:**',
     education: (latest) =>
       latest

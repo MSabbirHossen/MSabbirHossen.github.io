@@ -126,17 +126,17 @@ const points = {
     en: [
       'Exams are timed and marked on the server, and the answers never reach the browser.',
       'Teachers publish grades, and guardians can follow their students.',
-      'Works in English and Arabic, with an AI study assistant.',
+      'Students and guardians can use it in English, Bengali or Arabic.',
     ],
     ar: [
       'يُضبط وقت الاختبارات وتصحيحها على الخادم، ولا تصل الإجابات إلى المتصفح.',
       'ينشر المعلمون الدرجات، ويتابع أولياء الأمور طلابهم.',
-      'يعمل بالإنجليزية والعربية، مع مساعد دراسي بالذكاء الاصطناعي.',
+      'يستخدمه الطلاب وأولياء الأمور بالإنجليزية أو البنغالية أو العربية.',
     ],
     bn: [
       'পরীক্ষার সময় ও নম্বর সার্ভারে ঠিক হয়, উত্তর কখনো ব্রাউজারে যায় না।',
       'শিক্ষকরা গ্রেড প্রকাশ করেন, অভিভাবকরা শিক্ষার্থীর খোঁজ রাখতে পারেন।',
-      'ইংরেজি ও আরবিতে চলে, সঙ্গে আছে এআই স্টাডি অ্যাসিস্ট্যান্ট।',
+      'শিক্ষার্থী ও অভিভাবকরা ইংরেজি, বাংলা বা আরবিতে ব্যবহার করতে পারেন।',
     ],
   },
   'life-os': {

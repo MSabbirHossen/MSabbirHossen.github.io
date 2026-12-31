@@ -62,13 +62,13 @@ export const frontendSkillCategory = {
         'Asynchronous event loops, closures, functional array methods, and modern syntax.',
     },
     {
-      name: 'Next.js 15',
+      name: 'Next.js 16',
       icon: SiNextdotjs,
       color: '#0070F3',
       type: 'demonstrated',
       projectSlugs: ['eta-digital-education-platform'],
       description:
-        'App Router architecture, React Server Components, streaming hydration, and bilingual routing.',
+        'App Router architecture, React Server Components, streaming hydration, and multilingual routing.',
     },
     {
       name: 'Tailwind CSS v4',
