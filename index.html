@@ -97,114 +97,148 @@
         }
       })();
     </script>
+    <!-- Logo loader, driven by src/lib/pageLoader.js. Inline so it paints before the app's CSS. -->
     <style>
-      @keyframes logoSpin {
-        to {
-          transform: rotate(360deg);
+      #page-loader {
+        --loader-bg: #1b1c57;
+        --loader-bracket: #a9acf0;
+        --loader-track: #5a5dc9;
+        --loader-fill: #ffffff;
+        --loader-text: #d5d6f0;
+        --loader-wait: 0.2s;
+        position: fixed;
+        inset: 0;
+        z-index: 200;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1.25rem;
+        background: var(--loader-bg);
+        color: var(--loader-text);
+        font:
+          400 1.125rem / 1.55 'Anek Latin',
+          'Anek Bangla',
+          'Noto Kufi Arabic',
+          system-ui,
+          sans-serif;
+      }
+      #page-loader[hidden] {
+        display: none;
+      }
+      #page-loader.is-between-pages {
+        --loader-bg: #0d0e24;
+        --loader-text: #d3d5e6;
+        --loader-wait: 0s;
+      }
+      .light #page-loader.is-between-pages {
+        --loader-bg: #ffffff;
+        --loader-bracket: #5a5dc9;
+        --loader-track: #a9acf0;
+        --loader-fill: #1b1c57;
+        --loader-text: #35385a;
+      }
+      #page-loader svg {
+        width: 7.75rem;
+      }
+      #page-loader svg,
+      #page-loader .loader-label {
+        margin: 0;
+        animation: loader-appear 0.15s var(--loader-wait) both;
+      }
+      #page-loader .loader-left,
+      #page-loader .loader-right,
+      #page-loader .loader-track {
+        animation: 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--loader-wait) both;
+      }
+      #page-loader .loader-left {
+        fill: var(--loader-bracket);
+        animation-name: loader-open-left;
+      }
+      #page-loader .loader-right {
+        fill: var(--loader-bracket);
+        animation-name: loader-open-right;
+      }
+      #page-loader .loader-track {
+        fill: var(--loader-track);
+        animation-name: loader-open-s;
+      }
+      #page-loader .loader-fill {
+        fill: var(--loader-fill);
+        animation: loader-creep 6s linear calc(var(--loader-wait) + 0.3s) both;
+      }
+      @keyframes loader-appear {
+        from {
+          opacity: 0;
         }
       }
-      @keyframes logoPulse {
-        0%,
-        100% {
-          transform: scale(1);
+      @keyframes loader-open-left {
+        from {
+          transform: translateX(14.5px);
         }
-        50% {
-          transform: scale(1.05);
+      }
+      @keyframes loader-open-right {
+        from {
+          transform: translateX(-14.5px);
+        }
+      }
+      @keyframes loader-open-s {
+        from {
+          clip-path: inset(0 50%);
+        }
+        to {
+          clip-path: inset(0 0%);
+        }
+      }
+      @keyframes loader-creep {
+        0% {
+          clip-path: inset(0 100% 0 0);
+        }
+        15% {
+          clip-path: inset(0 60% 0 0);
+        }
+        40% {
+          clip-path: inset(0 30% 0 0);
+        }
+        70% {
+          clip-path: inset(0 15% 0 0);
+        }
+        100% {
+          clip-path: inset(0 10% 0 0);
+        }
+      }
+      /* Still a progress bar, but in a few plain steps. Overrides the site-wide rule in index.css. */
+      @media (prefers-reduced-motion: reduce) {
+        #page-loader .loader-left,
+        #page-loader .loader-right,
+        #page-loader .loader-track {
+          animation: none;
+        }
+        #page-loader .loader-fill {
+          animation-duration: 6s !important;
+          animation-timing-function: step-end;
         }
       }
     </style>
   </head>
 
   <body>
-    <div id="root">
-      <div
-        style="
-          min-height: 100vh;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          background-color: #1b1c57;
-          color: #f8fafc;
-          font-family: 'Anek Latin', system-ui, sans-serif;
-        "
-      >
-        <div
-          style="
-            position: relative;
-            width: 68px;
-            height: 68px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-          "
-        >
-          <div
-            style="
-              position: absolute;
-              inset: -8px;
-              border-radius: 20px;
-              border: 1.5px dashed rgba(169, 172, 240, 0.45);
-              animation: logoSpin 4s linear infinite;
-            "
-          ></div>
-          <div
-            style="
-              width: 58px;
-              height: 58px;
-              border-radius: 16px;
-              border: 1.5px solid rgba(169, 172, 240, 0.4);
-              background: #14153a;
-
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              animation: logoPulse 2s ease-in-out infinite;
-            "
-          >
-            <svg
-              viewBox="0 0 36 36"
-              style="width: 36px; height: 36px"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M11 11L5 18L11 25"
-                stroke="#a9acf0"
-                stroke-width="2.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M25 11L31 18L25 25"
-                stroke="#a9acf0"
-                stroke-width="2.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M21.5 13.5C21.5 13.5 20.8 12 18 12C15.2 12 14 13.6 14 15.2C14 18.2 22 17.8 22 21C22 23 20.2 24 18 24C15 24 14.2 22.2 14.2 22.2"
-                stroke="#ffffff"
-                stroke-width="2.75"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <circle cx="18" cy="18" r="1.2" fill="#ffc629" />
-            </svg>
-          </div>
-        </div>
-        <p
-          style="
-            margin-top: 22px;
-            font-size: 16px;
-
-            color: #d5d6f0;
-          "
-        >
-          Loading...
-        </p>
-      </div>
+    <div id="page-loader" role="status">
+      <svg viewBox="2.5 15 59 34" aria-hidden="true">
+        <path class="loader-left" d="M2.5 32L16.5 18V25L9.5 32L16.5 39V46Z" />
+        <path class="loader-right" d="M61.5 32L47.5 18V25L54.5 32L47.5 39V46Z" />
+        <path
+          class="loader-track"
+          d="M44 15H26.5L20 21.5V29L26.5 35.5H34.5L37 38V39.5L34.5 42H20V49H37.5L44 42.5V35L37.5 28.5H29.5L27 26V24.5L29.5 22H44Z"
+        />
+        <path
+          class="loader-fill"
+          d="M44 15H26.5L20 21.5V29L26.5 35.5H34.5L37 38V39.5L34.5 42H20V49H37.5L44 42.5V35L37.5 28.5H29.5L27 26V24.5L29.5 22H44Z"
+        />
+      </svg>
+      <p class="loader-label">Loading...</p>
     </div>
+    <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
