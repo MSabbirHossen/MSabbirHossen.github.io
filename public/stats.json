@@ -1,6 +1,6 @@
 {
   "publicRepos": 65,
-  "followers": 6,
+  "followers": 7,
   "following": 8,
   "totalStars": 5,
   "totalForks": 0,
@@ -11,7 +11,7 @@
     },
     {
       "name": "HTML",
-      "count": 13
+      "count": 12
     },
     {
       "name": "TypeScript",
@@ -30,11 +30,11 @@
     {
       "name": "sami-albouq-website",
       "description": "Design proposal: a course website for Dr. Sami Albouq (not the official site)",
-      "language": "HTML",
+      "language": "Unknown",
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/MSabbirHossen/sami-albouq-website",
-      "updated": "2026-12-31T05:30:19Z"
+      "updated": "2026-12-31T15:13:07Z"
     },
     {
       "name": "EduClip-AI",
@@ -82,5 +82,5 @@
       "updated": "2026-11-01T20:33:45Z"
     }
   ],
-  "updatedAt": "2026-12-31T05:41:09.969Z"
+  "updatedAt": "2026-12-31T19:40:25.212Z"
 }
