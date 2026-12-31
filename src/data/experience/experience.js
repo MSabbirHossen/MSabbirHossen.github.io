@@ -59,7 +59,7 @@ export const experience = [
     period: '2026 · Completed',
     role: 'Full Stack MERN Developer',
     company: 'Life OS · Personal Productivity System',
-    desc: 'Built and deployed a personal dashboard with 10 tracking modules, health and finance charts, and JWT login.',
+    desc: 'Built and deployed a personal dashboard with 10 tracking modules, a weekly workout and meal planner, and an Android test app built with Capacitor.',
     outcomes: [
       'Wrote MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.',
       'Added bcrypt password hashing, Helmet headers, rate limiting and a one-click JSON export.',
@@ -75,7 +75,7 @@ export const experience = [
     ],
     category: 'Full-Stack Personal Productivity System',
     projectSlug: 'life-os',
-    liveUrl: 'https://lifeosclient.vercel.app',
+    liveUrl: 'https://life-os-lime-pi.vercel.app',
     githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
   },
   {

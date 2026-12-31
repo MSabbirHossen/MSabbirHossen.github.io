@@ -1,10 +1,11 @@
 import {
+  FaBrain,
   FaChartArea,
   FaDatabase,
   FaIcons,
   FaLock,
+  SiCapacitor,
   SiExpress,
-  SiFirebase,
   SiJsonwebtokens,
   SiMongodb,
   SiNodedotjs,
@@ -19,10 +20,10 @@ export const lifeOsProject = {
   title: 'Life OS',
   category: 'Full-Stack Personal Productivity System',
   overview:
-    'Life OS is a single-user dashboard for journaling, finance, habits, fitness, goals, Islamic tracking, study and reports.',
+    'Life OS is a personal dashboard for journaling, finance, habits, fitness, goals, Islamic tracking, study and reports. It plans each week of workouts and meals, estimates the nutrition of a meal from a photo, and runs on the web and as an Android test app.',
   recruiterHighlights: [
     'MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs',
-    'One-click JSON export for complete user data ownership and backup',
+    'Web app and Android test app built from the same React code with Capacitor',
   ],
   // Arabic and Bengali copies of the fields the recruiter dossier shows.
   i18n: {
@@ -30,25 +31,25 @@ export const lifeOsProject = {
       category: 'نظام إنتاجية شخصي متكامل',
       status: 'مكتمل',
       overview:
-        'Life OS لوحة شخصية لمستخدم واحد، تجمع اليوميات والمالية والعادات واللياقة والأهداف والمتابعة الإسلامية وإدارة الدراسة والتقارير في مكان واحد.',
+        'Life OS لوحة شخصية لمستخدم واحد، تجمع اليوميات والمالية والعادات واللياقة والأهداف والمتابعة الإسلامية وإدارة الدراسة والتقارير في مكان واحد. تخطّط تمارين الأسبوع ووجباته، وتعمل على الويب وكتطبيق Android تجريبي.',
       recruiterHighlights: [
         'خطوط تجميع MongoDB لخرائط العادات الحرارية وتصنيف المصروفات وسجلات الدراسة',
-        'تصدير JSON بنقرة واحدة لملكية كاملة للبيانات ونسخها احتياطيًا',
+        'تطبيق ويب وتطبيق Android تجريبي من شيفرة React نفسها باستخدام Capacitor',
       ],
     },
     bn: {
       category: 'ফুল-স্ট্যাক পার্সোনাল প্রোডাক্টিভিটি সিস্টেম',
       status: 'সম্পন্ন',
       overview:
-        'Life OS একক-ব্যবহারকারীর একটি পার্সোনাল ড্যাশবোর্ড, যা জার্নাল, অর্থ, অভ্যাস, ফিটনেস, লক্ষ্য, ইসলামিক ট্র্যাকিং, পড়াশোনা ব্যবস্থাপনা ও রিপোর্টিং একটি ড্যাশবোর্ডে একত্র করে।',
+        'Life OS একক-ব্যবহারকারীর একটি পার্সোনাল ড্যাশবোর্ড, যা জার্নাল, অর্থ, অভ্যাস, ফিটনেস, লক্ষ্য, ইসলামিক ট্র্যাকিং, পড়াশোনা ব্যবস্থাপনা ও রিপোর্টিং একটি ড্যাশবোর্ডে একত্র করে। প্রতি সপ্তাহের ব্যায়াম ও খাবারের পরিকল্পনা করে, আর ওয়েবে ও পরীক্ষামূলক Android অ্যাপে চলে।',
       recruiterHighlights: [
         'হ্যাবিট হিটম্যাপ, খরচ বিভাজন ও স্টাডি লগের জন্য MongoDB অ্যাগ্রিগেশন পাইপলাইন',
-        'সম্পূর্ণ ডেটা মালিকানা ও ব্যাকআপের জন্য এক ক্লিকে JSON এক্সপোর্ট',
+        'Capacitor দিয়ে একই React কোড থেকে ওয়েব অ্যাপ ও পরীক্ষামূলক Android অ্যাপ',
       ],
     },
   },
   technologies: [
-    { name: 'React', icon: SiReact },
+    { name: 'React 19', icon: SiReact },
     { name: 'Vite', icon: SiVite },
     { name: 'Tailwind CSS', icon: SiTailwindcss },
     { name: 'Node.js', icon: SiNodedotjs },
@@ -59,10 +60,14 @@ export const lifeOsProject = {
     { name: 'bcrypt', icon: FaLock },
     { name: 'Recharts', icon: FaChartArea },
     { name: 'Lucide React', icon: FaIcons },
-    { name: 'Firebase', icon: SiFirebase },
+    { name: 'Capacitor', icon: SiCapacitor },
+    { name: 'Gemini API', icon: FaBrain },
     { name: 'Vercel', icon: SiVercel },
   ],
   architecture: [
+    'Capacitor wraps the same React code as an Android app and an iOS project. The Android app is published as a test version on GitHub Releases; on iPhone the web app is added to the home screen.',
+    'The weekly planner is plain functions with no AI: it builds a week of workouts and meals from the answers, then works out the next week from what was really done.',
+    'The food scanner sends a photo to the Gemini API on the server and returns an estimate. Nothing is logged until the user confirms it.',
     'React + Vite powers the responsive frontend, with reusable UI components, theme switching, dashboard cards, and chart-based analytics for personal insights.',
     'Node.js and Express deliver a secure API layer for authentication, CRUD operations, aggregation endpoints, and JSON export workflows.',
     'MongoDB with Mongoose stores user-scoped records for daily logs, habits, finances, study sessions, health entries, and dashboard summaries, using date-indexed collections for performance.',
@@ -79,12 +84,11 @@ export const lifeOsProject = {
     'For a personal operating system, security, backups, data export, and mobile usability matter just as much as feature richness.',
   ],
   futureImprovements: [
-    'Add native mobile support and offline-first synchronization for daily logging on the go.',
-    'Integrate third-party calendar providers and optional AI-powered suggestions or insights.',
+    'Publish a signed Android release and an iPhone app.',
     'Expand into a more robust multi-user or collaborative personal productivity platform without losing the single-user focus.',
   ],
   githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
-  liveUrl: 'https://lifeosclient.vercel.app',
+  liveUrl: 'https://life-os-lime-pi.vercel.app',
   screenshots: ['/screenshots/themed/life-os-share.jpg'],
   images: {
     light: 'screenshots/themed/life-os-light',
@@ -100,6 +104,9 @@ export const lifeOsProject = {
   difficulty: 'Advanced',
   featuredOrder: 3,
   features: [
+    'Weekly planner that joins workouts and meals in one plan and adjusts it to what was really done.',
+    'Food scanner that estimates calories, protein, carbs and fat from a photo.',
+    'Android test app and web app, with light and dark themes in English, Bengali and Arabic.',
     'Unified daily dashboard aggregating mood, tasks, habits, health, finance, and study progress.',
     'Journal and reflection system with guided prompts and daily logging workflows.',
     'Time tracking, finance tracking, habit heatmaps, fitness and nutrition tracking, and goal management.',

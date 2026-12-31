@@ -142,17 +142,17 @@ const points = {
   'life-os': {
     en: [
       'Ten trackers feed one daily screen, from prayer and habits to money and study.',
-      'Charts show your spending, habits and health.',
+      'Plans your workouts and meals each week, and estimates a meal from a photo.',
       'Download everything you saved as a JSON file in one click.',
     ],
     ar: [
       'عشر أدوات متابعة تصب في شاشة يومية واحدة، من الصلاة والعادات إلى المال والدراسة.',
-      'رسوم بيانية تعرض مصروفك وعاداتك وصحتك.',
+      'يخطّط تمارينك ووجباتك كل أسبوع، ويقدّر قيمة الوجبة الغذائية من صورة.',
       'نزّل كل ما حفظته في ملف JSON بنقرة واحدة.',
     ],
     bn: [
       'নামাজ, অভ্যাস, টাকা, পড়াশোনাসহ দশটি ট্র্যাকার মিলে একটি দৈনিক স্ক্রিন।',
-      'চার্টে দেখুন আপনার খরচ, অভ্যাস ও স্বাস্থ্য।',
+      'প্রতি সপ্তাহের ব্যায়াম ও খাবারের পরিকল্পনা করে, ছবি দেখে খাবারের পুষ্টি অনুমান করে।',
       'এক ক্লিকে আপনার সব তথ্য JSON ফাইলে নামান।',
     ],
   },

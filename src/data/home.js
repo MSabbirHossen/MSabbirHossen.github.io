@@ -48,18 +48,20 @@ export const featuredApps = [
     projectId: 'life-os',
     title: 'Life OS',
     summary: 'Prayer, money, habits and study on one daily screen.',
-    build: 'React, Node.js, Express and MongoDB. One click exports everything you have saved.',
+    build:
+      'React, Node.js, Express and MongoDB. The Android test app is built from the same code as the website.',
     alt: 'Life OS today screen with prayer times, spending and habit cards',
     i18n: {
       ar: {
         summary: 'الصلاة والمال والعادات والدراسة في شاشة يومية واحدة.',
-        build: 'مبني بـ React وNode.js وExpress وMongoDB. بنقرة واحدة تصدّر كل ما حفظته.',
+        build:
+          'مبني بـ React وNode.js وExpress وMongoDB. تطبيق Android التجريبي مبني من شيفرة الموقع نفسها.',
         alt: 'شاشة اليوم في Life OS وفيها مواقيت الصلاة وبطاقات المصروف والعادات',
       },
       bn: {
         summary: 'নামাজ, টাকা, অভ্যাস ও পড়াশোনা, সব এক দৈনিক স্ক্রিনে।',
         build:
-          'React, Node.js, Express ও MongoDB। এক ক্লিকেই আপনার সংরক্ষিত সব তথ্য এক্সপোর্ট হয়।',
+          'React, Node.js, Express ও MongoDB। পরীক্ষামূলক Android অ্যাপটি ওয়েবসাইটের একই কোড থেকে তৈরি।',
         alt: 'Life OS-এর আজকের স্ক্রিন: নামাজের সময়, খরচ ও অভ্যাসের কার্ড',
       },
     },
