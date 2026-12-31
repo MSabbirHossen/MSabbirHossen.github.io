@@ -180,7 +180,7 @@ export const experience = [
     id: 'export-import-project',
     period: '2026 · 2-week build',
     role: 'Full Stack Developer',
-    company: 'Import Export Hub · Self-initiated product work',
+    company: 'ImportHub · Self-initiated product work',
     desc: 'Delivered a deployed import/export workflow marketplace, translating a multi-stakeholder business process into a secured full-stack product.',
     outcomes: [
       'Constructed Express REST APIs with MVC architecture and Firebase JWT authentication middleware.',
@@ -190,7 +190,7 @@ export const experience = [
     i18n: {
       ar: {
         role: 'مطوّر متكامل (Full Stack)',
-        company: 'Import Export Hub · عمل ذاتي على منتج',
+        company: 'ImportHub · عمل ذاتي على منتج',
         period: '2026 · بناء خلال أسبوعين',
         desc: 'سلّمتُ سوقًا منشورًا لسير عمل الاستيراد والتصدير، محوّلًا عملية تجارية متعددة الأطراف إلى منتج متكامل وآمن.',
         outcomes: [
@@ -200,7 +200,7 @@ export const experience = [
       },
       bn: {
         role: 'ফুল-স্ট্যাক ডেভেলপার',
-        company: 'Import Export Hub · স্ব-উদ্যোগী প্রোডাক্ট কাজ',
+        company: 'ImportHub · স্ব-উদ্যোগী প্রোডাক্ট কাজ',
         period: '২০২৬ · ২ সপ্তাহে নির্মিত',
         desc: 'একটি ডেপ্লয় করা ইমপোর্ট/এক্সপোর্ট ওয়ার্কফ্লো মার্কেটপ্লেস তৈরি করেছি, যেখানে বহু-পক্ষের একটি ব্যবসায়িক প্রক্রিয়াকে নিরাপদ ফুল-স্ট্যাক প্রোডাক্টে রূপ দিয়েছি।',
         outcomes: [

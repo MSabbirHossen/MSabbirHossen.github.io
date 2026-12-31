@@ -15,10 +15,10 @@ import {
 
 export const importExportHub = {
   id: 'export-import-project',
-  title: 'Import Export Hub',
+  title: 'ImportHub',
   category: 'MERN Stack',
   overview:
-    'Built a full-stack marketplace for connecting exporters and importers, covering product management, import workflows, and authenticated access. Implemented with React, Node.js/Express, MongoDB Atlas, Firebase, and security middleware to demonstrate MVC architecture, secure API design, and production-focused deployment.',
+    'Built a full-stack marketplace for connecting exporters and importers, covering product listings, import requests and order tracking. A request holds its stock at once, then moves from pending to confirmed, shipped and delivered. Implemented with React, Node.js/Express, MongoDB Atlas, Firebase, and security middleware to demonstrate MVC architecture, secure API design, and production-focused deployment.',
   technologies: [
     {
       name: 'MongoDB Atlas',
@@ -29,7 +29,7 @@ export const importExportHub = {
       icon: SiExpress,
     },
     {
-      name: 'React 18',
+      name: 'React 19',
       icon: SiReact,
     },
     {
@@ -71,13 +71,23 @@ export const importExportHub = {
   ],
   architecture: [
     'Frontend uses a modular React + Vite structure in import-export-hub-client/ with reusable components and custom hooks for data flow.',
-    'State management uses useProducts, useImports, and useAuth to separate fetching logic from presentation.',
+    'React Context holds the signed-in user and the theme, and a shared useFetch hook loads data for each page.',
     'Backend uses an Express REST API with MVC boundaries across routes, controllers, and Mongoose models.',
     'Firebase JWT verification middleware protects authenticated requests and keeps client and server authorization aligned.',
-    'Deployment uses MongoDB Atlas for data, Firebase for authentication, Vercel for the frontend, and Render or Railway for backend hosting.',
+    'Deployment uses MongoDB Atlas for data, Firebase for authentication, and Vercel for both the website and the API.',
     'Security hardening includes Helmet headers, CORS whitelisting, rate limiting, and MongoDB IP restrictions.',
   ],
+  features: [
+    'Exporters list products and see who ordered them; importers request stock and follow each order.',
+    'Orders move through pending, confirmed, shipped and delivered.',
+    'Importers can change or cancel a request until the exporter confirms it.',
+    'One account can be an importer, an exporter or both.',
+    'In-app notifications for orders.',
+    'Search, filters and pagination for products.',
+    'Site-wide analytics for admins.',
+  ],
   challenges: [
+    'Two people must not buy the last item: a request takes stock with a single conditional database update, and cancelling returns it once.',
     'Integrating Firebase authentication tokens with the Express backend was challenging because secure requests had to be verified before any marketplace action could proceed.',
     'Configuring Mongoose schemas for product and import relationships required careful data modeling to keep the workflow consistent.',
     'Coordinating MongoDB and Firebase initialization timing was important so authentication and data access stayed reliable.',
@@ -92,10 +102,9 @@ export const importExportHub = {
   ],
   futureImprovements: [
     'Add bulk import operations for large datasets',
-    'Implement real-time notifications using WebSockets',
-    'Add advanced search and filtering with pagination',
-    'Create an admin dashboard for system analytics',
-    'Add payment integration for premium features',
+    'Send notifications in real time',
+    'Take payments on the site: today the exporter and importer arrange payment directly',
+    'Share the request limits between server instances',
     'Implement AI-powered product recommendations',
   ],
   githubUrl: 'https://github.com/MSabbirHossen/export-import-project',

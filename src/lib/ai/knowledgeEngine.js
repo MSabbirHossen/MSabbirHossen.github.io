@@ -85,6 +85,8 @@ const PROJECT_ALIASES = {
     'دروس الحياة الرقمية',
   ],
   'export-import-project': [
+    'importhub',
+    'import hub',
     'import export',
     'export import',
     'import export hub',

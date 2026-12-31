@@ -25,20 +25,20 @@ const otherApps = [
   },
   {
     projectId: 'export-import-project',
-    title: 'Import Export Hub',
+    title: 'ImportHub',
     summary: 'A marketplace that connects exporters with importers.',
     build:
-      'React, Express and MongoDB. The server checks a Firebase login before any protected action.',
+      'React, Express and MongoDB. Two people cannot order the same last item, because the server takes stock in one step.',
     i18n: {
       ar: {
         summary: 'سوق يربط المصدّرين بالمستوردين.',
         build:
-          'مبني بـ React وExpress وMongoDB. يتحقق الخادم من تسجيل دخول Firebase قبل أي إجراء محمي.',
+          'مبني بـ React وExpress وMongoDB. لا يمكن لشخصين طلب آخر قطعة نفسها، لأن الخادم يحجز المخزون في خطوة واحدة.',
       },
       bn: {
         summary: 'রপ্তানিকারক ও আমদানিকারকদের যুক্ত করার মার্কেটপ্লেস।',
         build:
-          'React, Express ও MongoDB। সুরক্ষিত যেকোনো কাজের আগে সার্ভার Firebase লগইন যাচাই করে।',
+          'React, Express ও MongoDB। সার্ভার এক ধাপেই স্টক ধরে রাখে, তাই দুজন একই শেষ পণ্যটি অর্ডার করতে পারে না।',
       },
     },
   },
@@ -175,19 +175,19 @@ const points = {
   },
   'export-import-project': {
     en: [
-      'Exporters manage their products, and importers record what they import.',
-      'Log in to see and manage your own products and imports.',
-      'The server limits how often it can be called and accepts only known sites.',
+      'Exporters list products, and importers request them.',
+      'Each order moves from pending to confirmed, shipped and delivered.',
+      'One account can be an importer, an exporter or both.',
     ],
     ar: [
-      'يدير المصدّرون منتجاتهم، ويسجّل المستوردون ما يستوردونه.',
-      'سجّل الدخول لترى منتجاتك ووارداتك وتديرها.',
-      'يحدّ الخادم من عدد الطلبات ولا يقبل إلا المواقع المعروفة.',
+      'يعرض المصدّرون منتجاتهم، ويطلبها المستوردون.',
+      'ينتقل كل طلب من الانتظار إلى التأكيد ثم الشحن ثم التسليم.',
+      'يمكن للحساب الواحد أن يكون مستوردًا أو مصدّرًا أو كليهما.',
     ],
     bn: [
-      'রপ্তানিকারকরা পণ্য সামলান, আমদানিকারকরা আমদানির হিসাব রাখেন।',
-      'লগইন করে নিজের পণ্য ও আমদানি দেখুন এবং সামলান।',
-      'সার্ভার রিকোয়েস্টের সংখ্যা সীমিত রাখে এবং শুধু পরিচিত সাইট গ্রহণ করে।',
+      'রপ্তানিকারকরা পণ্য তালিকায় দেন, আমদানিকারকরা তা অর্ডার করেন।',
+      'প্রতিটি অর্ডার অপেক্ষমাণ থেকে নিশ্চিত, পাঠানো ও পৌঁছানো পর্যন্ত এগোয়।',
+      'একই অ্যাকাউন্টে আমদানিকারক, রপ্তানিকারক বা দুটোই হওয়া যায়।',
     ],
   },
   'movie-explorer': {
