@@ -78,6 +78,21 @@ const PROJECT_ALIASES = {
     'لايف او اس',
     'لايف أوس',
   ],
+  'madinah-prep': [
+    'madinah prep',
+    'madinah-prep',
+    'packing checklist',
+    'মদিনা প্রেপ',
+    'مدينة بريب',
+  ],
+  'communication-system': [
+    'communication system',
+    'encrypted chat',
+    'messaging app',
+    'matrix',
+    'এনক্রিপ্টেড চ্যাট',
+    'محادثة مشفرة',
+  ],
   'digital-life-lessons': [
     'digital life lessons',
     'life lessons',
@@ -85,6 +100,8 @@ const PROJECT_ALIASES = {
     'دروس الحياة الرقمية',
   ],
   'export-import-project': [
+    'importhub',
+    'import hub',
     'import export',
     'export import',
     'import export hub',

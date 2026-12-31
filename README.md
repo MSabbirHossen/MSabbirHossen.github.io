@@ -55,10 +55,10 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 
 ### Production Previews
 
-|                                  Flagship 01: Report BD                                  |                               Flagship 02: ETA LMS                                |                                   Flagship 03: Life OS                                    |
-| :--------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: |
-| <img src="public/screenshots/reportbd-daily-flow.png" alt="Report BD Flow" width="300"/> | <img src="public/screenshots/eta-dashboard.png" alt="ETA Dashboard" width="300"/> | <img src="public/screenshots/life-os-dashboard.png" alt="Life OS Dashboard" width="300"/> |
-|                                 **Monorepo & Reporting**                                 |                                **EdTech Platform**                                |                                      **Personal OS**                                      |
+|                                  Flagship 01: BPS Report                                  |                               Flagship 02: ETA LMS                                |                                   Flagship 03: Life OS                                    |
+| :---------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: |
+| <img src="public/screenshots/reportbd-daily-flow.png" alt="BPS Report Flow" width="300"/> | <img src="public/screenshots/eta-dashboard.png" alt="ETA Dashboard" width="300"/> | <img src="public/screenshots/life-os-dashboard.png" alt="Life OS Dashboard" width="300"/> |
+|                                 **Monorepo & Reporting**                                  |                                **EdTech Platform**                                |                                      **Personal OS**                                      |
 
 ---
 
@@ -194,7 +194,7 @@ Portfolio/
 │   │   ├── education/                   # Islamic University of Madinah record
 │   │   ├── experience/                  # Timeline entries and community leadership
 │   │   ├── personal/                    # Personal info, vision, and contact channels
-│   │   ├── projects/                    # Project registry (Report BD, ETA, Life OS, etc.)
+│   │   ├── projects/                    # Project registry (BPS Report, ETA, Life OS, etc.)
 │   │   ├── skills/                      # Technology categorization & evidence mapping
 │   │   ├── guideData.js                 # 8-step interactive tour data
 │   │   ├── index.js                     # Unified portfolioData export
@@ -273,10 +273,10 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 
 ## 🏆 Featured Projects
 
-### 1. Report BD (BPS Report) — Full-Stack Monorepo Mentorship Platform
+### 1. BPS Report — Full-Stack Monorepo Mentorship Platform
 
 - **Role:** Full-Stack Lead Developer · **Order:** `featuredOrder: 1`
-- **Overview:** A multi-tenant, mobile-first personal reporting and institutional mentorship platform built as an npm workspace monorepo. Features deterministic monthly calculation derivations, optimistic revision locking (HTTP 409 Conflict), supervisor review queues with atomic transitions, two-way threaded mentorship advice, idempotent notification dispatching, immutable administrative audit logs with recursive metadata sanitization, and complete trilingual internationalization (Bengali, English, Arabic RTL).
+- **Overview:** A mobile-first personal reporting and institutional mentorship platform built as an npm workspace monorepo. Features deterministic monthly calculation derivations, optimistic revision locking (HTTP 409 Conflict), supervisor review queues with atomic transitions, two-way threaded mentorship advice, idempotent notification dispatching, immutable administrative audit logs with recursive metadata sanitization, and complete trilingual internationalization (Bengali, English, Arabic RTL).
 - **Tech Stack:** TypeScript, React 19, Express 4 API, Node.js, MongoDB Atlas, Firebase Auth, Tailwind CSS, Zod Validation, Vite.
 - 🔗 **Case Study:** [/projects/report-bd](https://msabbirhossen.github.io/projects/report-bd) | 🌐 **Live Demo:** [personalreport-iota.vercel.app](https://personalreport-iota.vercel.app/) | 💻 **Repository:** [github.com/MSabbirHossen/personalreport](https://github.com/MSabbirHossen/personalreport)
 
@@ -285,8 +285,8 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 ### 2. Exploratory Training Academy (ETA) — Full-Stack EdTech LMS
 
 - **Role:** Full-Stack Lead Developer · **Order:** `featuredOrder: 2`
-- **Overview:** An enterprise-grade, multi-tenant academic and training operating system consolidating curriculum authoring, interactive examinations with server-authoritative timer expiry, live attendance recording, GPA gradebook publishing with cryptographic publishing locks, guardian monitoring, and bilingual (English / Arabic RTL) layout systems.
-- **Tech Stack:** React 19, Redux Toolkit, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Framer Motion.
+- **Overview:** An academic and training operating system consolidating curriculum authoring, interactive examinations with server-authoritative timer expiry, live attendance recording, GPA gradebook publishing with cryptographic publishing locks, guardian monitoring, and pages in English, Bengali and Arabic (RTL).
+- **Tech Stack:** TypeScript, Next.js 16, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo.
 - 🔗 **Case Study:** [/projects/eta-digital-education-platform](https://msabbirhossen.github.io/projects/eta-digital-education-platform) | 🌐 **Live Demo:** [eta-web-omega.vercel.app](https://eta-web-omega.vercel.app/) | 💻 **Repository:** [github.com/MSabbirHossen/ETA](https://github.com/MSabbirHossen/ETA)
 
 ---
@@ -294,21 +294,23 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 ### 3. Life OS — Personal Productivity & Habit Operating System
 
 - **Role:** Solo Developer · **Order:** `featuredOrder: 3`
-- **Overview:** A production-ready, single-user personal operating system bringing journaling, finance, habit heatmaps, fitness, goals, Islamic tracking (Salah, Quran), study management, and visual analytics into one unified dashboard. Includes date-indexed MongoDB collections for ultra-fast queries and one-click encrypted JSON export for 100% personal data ownership.
-- **Tech Stack:** React, Vite, Node.js, Express, MongoDB, Mongoose, JWT Auth, Recharts, Tailwind CSS.
-- 🔗 **Case Study:** [/projects/life-os](https://msabbirhossen.github.io/projects/life-os) | 🌐 **Live Demo:** [lifeosclient.vercel.app](https://lifeosclient.vercel.app) | 💻 **Repository:** [github.com/MSabbirHossen/Life-OS](https://github.com/MSabbirHossen/Life-OS)
+- **Overview:** A production-ready, single-user personal operating system bringing journaling, finance, habit heatmaps, fitness, goals, Islamic tracking (Salah, Quran), study management, and visual analytics into one unified dashboard. Includes date-indexed MongoDB collections for ultra-fast queries and a weekly workout and meal planner, an Android test app, and one-click JSON export for 100% personal data ownership.
+- **Tech Stack:** React 19, Vite, Node.js, Express, MongoDB, Mongoose, JWT Auth, Recharts, Tailwind CSS, Capacitor.
+- 🔗 **Case Study:** [/projects/life-os](https://msabbirhossen.github.io/projects/life-os) | 🌐 **Live Demo:** [life-os-lime-pi.vercel.app](https://life-os-lime-pi.vercel.app) | 💻 **Repository:** [github.com/MSabbirHossen/Life-OS](https://github.com/MSabbirHossen/Life-OS)
 
 ---
 
 ### Additional Notable Projects
 
-| Project                  | Domain                       | Stack                                                             | Links                                                                                                                     |
-| :----------------------- | :--------------------------- | :---------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------ |
-| **Digital Life Lessons** | Growth & Insights Platform   | React 18, Node.js, Express, MongoDB, Firebase, Stripe API         | [Demo](https://digital-life-lessons-client.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/Digital-Life-Lessons) |
-| **Import Export Hub**    | B2B Marketplace              | React 18, Node.js, Express, MongoDB Atlas, Firebase Admin SDK     | [Demo](https://import-export-hub-client.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/export-import-project)   |
-| **MovieExplorer**        | Entertainment Discovery      | React 19, Vite, Tailwind v4, Context API, TVMaze REST API         | [Demo](https://movieexplorer-pink.vercel.app) · [GitHub](https://github.com/MSabbirHossen/movieExplorer)                  |
-| **GameHub**              | Indie & AAA Gaming Directory | React 19, Vite, Firebase, Tailwind CSS v4, DaisyUI, Framer Motion | [Demo](https://online-game-library.web.app/) · [GitHub](https://github.com/MSabbirHossen/Online-Game-Library)             |
-| **Personal App Store**   | Software Showcase Portal     | React 19, Vite, Tailwind CSS v4                                   | [Demo](https://app-store-ten-virid.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/app-store)                    |
+| Project                  | Domain                       | Stack                                                         | Links                                                                                                                     |
+| :----------------------- | :--------------------------- | :------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------ |
+| **Madinah Prep**         | Student Checklist            | TypeScript, React 19, Vite, Tailwind CSS v4                   | [Demo](https://msabbirhossen.github.io/Madinah-Prep/) · [GitHub](https://github.com/MSabbirHossen/Madinah-Prep)           |
+| **Communication System** | Encrypted Chat (in progress) | TypeScript, React 19, Matrix, Express, MongoDB, Capacitor     | [GitHub](https://github.com/MSabbirHossen/communication-system)                                                           |
+| **Digital Life Lessons** | Growth & Insights Platform   | React 19, Node.js, Express, MongoDB, Firebase, Stripe API     | [Demo](https://digital-life-lessons-client.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/Digital-Life-Lessons) |
+| **ImportHub**            | B2B Marketplace              | React 19, Node.js, Express, MongoDB Atlas, Firebase Admin SDK | [Demo](https://import-export-hub-client.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/export-import-project)   |
+| **MovieExplorer**        | Entertainment Discovery      | React 19, Vite, Tailwind v4, Context API, TVMaze REST API     | [Demo](https://movieexplorer-pink.vercel.app) · [GitHub](https://github.com/MSabbirHossen/movieExplorer)                  |
+| **GameHub**              | Mobile Game Catalogue        | React 19, Vite, Firebase Auth, Tailwind CSS v4                | [Demo](https://online-game-library.web.app/) · [GitHub](https://github.com/MSabbirHossen/Online-Game-Library)             |
+| **Personal App Store**   | Software Showcase Portal     | React 19, Vite, Tailwind CSS v4                               | [Demo](https://app-store-ten-virid.vercel.app/) · [GitHub](https://github.com/MSabbirHossen/app-store)                    |
 
 ---
 

@@ -72,7 +72,7 @@ export const movieExplorer = {
   teamSize: '1',
   client: 'Personal',
   difficulty: 'Intermediate',
-  featuredOrder: 6,
+  featuredOrder: 8,
   features: [
     'Browse a paginated catalog of TV shows and movies with rich poster imagery and ratings.',
     'Search titles dynamically with debounced TVMaze API requests for a responsive experience.',

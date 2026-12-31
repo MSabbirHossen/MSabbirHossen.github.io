@@ -3,11 +3,11 @@ export const experience = [
     id: 'report-bd',
     period: '2026 · Active Development',
     role: 'Solo Full-Stack Developer',
-    company: 'Report BD (BPS Report) · Mentorship & Personal Reporting Platform',
-    desc: 'Built a multi-tenant personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
+    company: 'BPS Report · Mentorship & Personal Reporting Platform',
+    desc: 'Built a personal reporting and mentorship platform with TypeScript, React 19, Express 4 REST API, MongoDB Atlas, and Firebase Auth.',
     outcomes: [
       'Added revision counters and atomic review updates, so two people editing the same report cannot overwrite each other.',
-      'Wrote a shared calculation package with 148 automated tests, plus printable A4 reports in Bengali, English and Arabic.',
+      'Wrote a shared calculation package with 169 automated tests, plus printable A4 reports in Bengali, English and Arabic.',
     ],
     technologies: [
       'TypeScript',
@@ -23,7 +23,7 @@ export const experience = [
     ],
     category: 'Full-Stack Monorepo & Mentorship Platform',
     projectSlug: 'report-bd',
-    liveUrl: null,
+    liveUrl: 'https://personalreport-iota.vercel.app/',
     githubUrl: 'https://github.com/MSabbirHossen/personalreport',
   },
   {
@@ -31,14 +31,14 @@ export const experience = [
     period: '2026 · Completed',
     role: 'Solo Full-Stack Developer',
     company: 'Exploratory Training Academy (ETA) · EdTech Monorepo Architecture',
-    desc: 'Built and deployed a multi-tenant academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.',
+    desc: 'Built and deployed an academic platform covering curriculum planning, exams, GPA publishing, guardian monitoring and an AI study assistant, in a Turborepo monorepo.',
     outcomes: [
-      'Shared types across Next.js 15 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
-      'Ran exam timing and scoring on the server, added English and Arabic (RTL) interfaces, and built a RAG study assistant ("Ask ETA").',
+      'Shared types across Next.js 16 App Router, React 19, and modular Express REST APIs with shared Turborepo packages.',
+      'Ran exam timing and scoring on the server, added pages in English, Bengali and Arabic (RTL), and built a RAG study assistant ("Ask ETA").',
     ],
     technologies: [
       'TypeScript',
-      'Next.js 15',
+      'Next.js 16',
       'React 19',
       'Node.js',
       'Express',
@@ -59,7 +59,7 @@ export const experience = [
     period: '2026 · Completed',
     role: 'Full Stack MERN Developer',
     company: 'Life OS · Personal Productivity System',
-    desc: 'Built and deployed a personal dashboard with 10 tracking modules, health and finance charts, and JWT login.',
+    desc: 'Built and deployed a personal dashboard with 10 tracking modules, a weekly workout and meal planner, and an Android test app built with Capacitor.',
     outcomes: [
       'Wrote MongoDB aggregation pipelines for habit heatmaps, expense bucketing, and study logs.',
       'Added bcrypt password hashing, Helmet headers, rate limiting and a one-click JSON export.',
@@ -75,7 +75,7 @@ export const experience = [
     ],
     category: 'Full-Stack Personal Productivity System',
     projectSlug: 'life-os',
-    liveUrl: 'https://lifeosclient.vercel.app',
+    liveUrl: 'https://life-os-lime-pi.vercel.app',
     githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
   },
   {
@@ -137,7 +137,7 @@ export const experience = [
     company: 'Digital Life Lessons · Content & Monetization Platform',
     desc: 'Built and deployed an interactive community platform for sharing practical life lessons, featuring role-based admin moderation, Stripe payment checkout, and Firebase authentication.',
     outcomes: [
-      'Integrated Stripe checkout sessions and webhooks to unlock premium tiered educational content securely.',
+      'Integrated Stripe checkout sessions and webhooks so a one-time payment unlocks Premium only after the server confirms it.',
       'Implemented Firebase client/server authentication and structured MongoDB models for interactive community engagement.',
     ],
     technologies: [
@@ -152,11 +152,11 @@ export const experience = [
     i18n: {
       ar: {
         role: 'مطوّر MERN متكامل',
-        company: 'Digital Life Lessons · منصة محتوى واشتراكات',
+        company: 'Digital Life Lessons · منصة محتوى بعضوية مدفوعة',
         period: '2026 · بناء خلال أسبوعين',
         desc: 'بنيتُ ونشرتُ منصة مجتمعية تفاعلية لمشاركة دروس الحياة العملية، مع إشراف إداري قائم على الأدوار، ودفع عبر Stripe، ومصادقة Firebase.',
         outcomes: [
-          'دمجتُ جلسات الدفع وخطافات الويب (webhooks) في Stripe لفتح المحتوى التعليمي المميز بأمان.',
+          'دمجتُ جلسات الدفع وخطافات الويب (webhooks) في Stripe، فلا تُفعَّل عضوية Premium المدفوعة مرة واحدة إلا بعد أن يؤكد الخادم الدفع.',
           'نفّذتُ مصادقة Firebase على العميل والخادم، وصمّمتُ نماذج MongoDB منظّمة لتفاعل المجتمع.',
         ],
       },
@@ -166,7 +166,7 @@ export const experience = [
         period: '২০২৬ · ২ সপ্তাহে নির্মিত',
         desc: 'বাস্তব জীবনের শিক্ষা শেয়ার করার একটি ইন্টারঅ্যাকটিভ কমিউনিটি প্ল্যাটফর্ম তৈরি ও ডেপ্লয় করেছি, যাতে আছে রোল-ভিত্তিক অ্যাডমিন মডারেশন, Stripe পেমেন্ট চেকআউট এবং Firebase অথেন্টিকেশন।',
         outcomes: [
-          'প্রিমিয়াম শিক্ষামূলক কনটেন্ট নিরাপদে আনলক করতে Stripe চেকআউট সেশন ও ওয়েবহুক যুক্ত করেছি।',
+          'Stripe চেকআউট সেশন ও ওয়েবহুক যুক্ত করেছি, তাই সার্ভার পেমেন্ট নিশ্চিত করার পরেই এককালীন পেমেন্টের Premium চালু হয়।',
           'Firebase ক্লায়েন্ট/সার্ভার অথেন্টিকেশন এবং কমিউনিটি এনগেজমেন্টের জন্য কাঠামোবদ্ধ MongoDB মডেল তৈরি করেছি।',
         ],
       },
@@ -180,7 +180,7 @@ export const experience = [
     id: 'export-import-project',
     period: '2026 · 2-week build',
     role: 'Full Stack Developer',
-    company: 'Import Export Hub · Self-initiated product work',
+    company: 'ImportHub · Self-initiated product work',
     desc: 'Delivered a deployed import/export workflow marketplace, translating a multi-stakeholder business process into a secured full-stack product.',
     outcomes: [
       'Constructed Express REST APIs with MVC architecture and Firebase JWT authentication middleware.',
@@ -190,7 +190,7 @@ export const experience = [
     i18n: {
       ar: {
         role: 'مطوّر متكامل (Full Stack)',
-        company: 'Import Export Hub · عمل ذاتي على منتج',
+        company: 'ImportHub · عمل ذاتي على منتج',
         period: '2026 · بناء خلال أسبوعين',
         desc: 'سلّمتُ سوقًا منشورًا لسير عمل الاستيراد والتصدير، محوّلًا عملية تجارية متعددة الأطراف إلى منتج متكامل وآمن.',
         outcomes: [
@@ -200,7 +200,7 @@ export const experience = [
       },
       bn: {
         role: 'ফুল-স্ট্যাক ডেভেলপার',
-        company: 'Import Export Hub · স্ব-উদ্যোগী প্রোডাক্ট কাজ',
+        company: 'ImportHub · স্ব-উদ্যোগী প্রোডাক্ট কাজ',
         period: '২০২৬ · ২ সপ্তাহে নির্মিত',
         desc: 'একটি ডেপ্লয় করা ইমপোর্ট/এক্সপোর্ট ওয়ার্কফ্লো মার্কেটপ্লেস তৈরি করেছি, যেখানে বহু-পক্ষের একটি ব্যবসায়িক প্রক্রিয়াকে নিরাপদ ফুল-স্ট্যাক প্রোডাক্টে রূপ দিয়েছি।',
         outcomes: [
@@ -242,12 +242,12 @@ export const experience = [
     period: '2026 · 2-week build',
     role: 'Full Stack Developer',
     company: 'GameHub · Online Game Library',
-    desc: 'Built a game library app with login, a Firestore database and Framer Motion animations.',
+    desc: 'Built a catalogue of mobile games with search, comparison, a shelf saved on the device and Firebase accounts.',
     outcomes: [
-      'Integrated Firebase OAuth multi-provider authentication with protected routes for user collections.',
-      'Achieved WCAG 2.1 Level A compliance with responsive glassmorphism and high-contrast dark theme.',
+      'Added email and Google accounts with email confirmation, password reset and account deletion.',
+      'Kept search and filters in the page address, so any search can be shared.',
     ],
-    technologies: ['React 19', 'Firebase', 'Tailwind CSS v4', 'DaisyUI', 'Framer Motion'],
+    technologies: ['React 19', 'Vite', 'Tailwind CSS v4', 'Firebase Auth'],
     category: 'React + Firebase',
     projectSlug: 'online-game-library',
     liveUrl: 'https://online-game-library.web.app/',

@@ -30,6 +30,8 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
+        'communication-system',
       ],
       description:
         'Component lifecycles, custom hooks, context state management, and optimized render trees.',
@@ -39,7 +41,12 @@ export const frontendSkillCategory = {
       icon: SiTypescript,
       color: '#3178C6',
       type: 'demonstrated',
-      projectSlugs: ['report-bd', 'eta-digital-education-platform'],
+      projectSlugs: [
+        'report-bd',
+        'eta-digital-education-platform',
+        'madinah-prep',
+        'communication-system',
+      ],
       description:
         'Strict type safety, generic interfaces, API payload validation, and monorepo sharing.',
     },
@@ -57,18 +64,20 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
+        'communication-system',
       ],
       description:
         'Asynchronous event loops, closures, functional array methods, and modern syntax.',
     },
     {
-      name: 'Next.js 15',
+      name: 'Next.js 16',
       icon: SiNextdotjs,
       color: '#0070F3',
       type: 'demonstrated',
       projectSlugs: ['eta-digital-education-platform'],
       description:
-        'App Router architecture, React Server Components, streaming hydration, and bilingual routing.',
+        'App Router architecture, React Server Components, streaming hydration, and multilingual routing.',
     },
     {
       name: 'Tailwind CSS v4',
@@ -84,6 +93,7 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
       ],
       description:
         'Utility-first styling, CSS theme tokens, responsive layouts, and custom variant design.',
@@ -101,6 +111,8 @@ export const frontendSkillCategory = {
         'movie-explorer',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
+        'communication-system',
       ],
       description: 'Fast HMR, Rollup chunk splitting, module resolution, and asset optimization.',
     },
@@ -115,6 +127,8 @@ export const frontendSkillCategory = {
         'export-import-project',
         'online-game-library',
         'personal-app-store',
+        'madinah-prep',
+        'communication-system',
       ],
       description:
         'Declarative client routing, nested layouts, scroll restoration, and navigation state.',
@@ -124,7 +138,7 @@ export const frontendSkillCategory = {
       icon: SiFramer,
       color: '#0055FF',
       type: 'demonstrated',
-      projectSlugs: ['online-game-library'],
+      projectSlugs: [],
       description:
         'Declarative animation, layout transitions, spring physics, and reduced-motion handling.',
     },
@@ -142,7 +156,7 @@ export const frontendSkillCategory = {
       icon: SiDaisyui,
       color: '#1AD1A5',
       type: 'demonstrated',
-      projectSlugs: ['online-game-library', 'personal-app-store'],
+      projectSlugs: ['personal-app-store'],
       description:
         'Tailwind component primitives, accessible modal dialogs, and customizable themes.',
     },

@@ -74,7 +74,7 @@ export const en = {
   pages: {
     contactTitle: 'Want to talk?',
     contactMessage: 'Hi Sabbir, I saw your portfolio and would like to talk.',
-    projectsIntro: '{count} web apps I built on my own. Every one is live.',
+    projectsIntro: '{count} web apps I built on my own. All but one are live.',
     filterByTool: 'Filter by tool',
     noMatch: 'No project matches that.',
     seeCode: 'See the code',
@@ -208,14 +208,14 @@ export const en = {
       'One-page summary of Md. Sabbir Hossen for recruiters: projects, skills, education, CV and contact.',
     remoteWorldwide: 'Open to remote work',
     candidateSummary:
-      'Computer Science student at the Islamic University of Madinah. I have built and deployed three full-stack apps, including a multi-tenant reporting platform with 148 automated tests.',
+      'Computer Science student at the Islamic University of Madinah. I have built and deployed three full-stack apps, including a reporting platform with 169 automated tests.',
     readyToDiscussTitle: 'Hiring for a junior role?',
     sendEmailBtn: 'Send Email',
   },
   developer: {
     pageTitle: 'Contact and links | {name}',
     pageDescription:
-      'Contact details, profiles and projects of Md. Sabbir Hossen, who built Report BD, ETA and Life OS.',
+      'Contact details, profiles and projects of Md. Sabbir Hossen, who built BPS Report, ETA and Life OS.',
     sendFeedbackTitle: 'Send a message',
     messagePlaceholder: 'Write your message...',
   },
@@ -248,7 +248,7 @@ export const en = {
     topics: {
       projects: {
         q: 'What have you built?',
-        a: 'Eight web apps. All are live, and the code is public. These are the three biggest.',
+        a: 'Ten web apps. Nine are live, one is in progress, and all the code is public. These are the three biggest.',
       },
       skills: {
         q: 'What do you work with?',
@@ -256,11 +256,11 @@ export const en = {
       },
       hire: {
         q: 'Why should we hire you?',
-        a: 'I finish what I start: all eight projects are live. I test my code: Report BD has 148 automated tests. I am a junior developer, still studying Computer Science.',
+        a: 'I finish what I start: nine of my ten projects are live, and I am still building the tenth. I test my code: BPS Report has 169 automated tests. I am a junior developer, still studying Computer Science.',
       },
       experience: {
         q: 'What experience do you have?',
-        a: 'Eight projects, plus volunteer work. I help run a scholarship community of 10,000+ members and guided about 350 applicants in 2026.',
+        a: 'Ten projects, plus volunteer work. I help run a scholarship community of 10,000+ members and guided about 350 applicants in 2026.',
       },
       availability: {
         q: 'Are you available?',
@@ -269,7 +269,7 @@ export const en = {
       contact: { q: 'How do I reach you?', a: 'WhatsApp is the fastest way. Email works too.' },
       architecture: {
         q: 'How do you build an app?',
-        a: 'In Report BD, the browser and the server check data with the same rules. If two people edit one report, the app stops the older copy from replacing the newer one.',
+        a: 'In BPS Report, the browser and the server check data with the same rules. If two people edit one report, the app stops the older copy from replacing the newer one.',
       },
       education: {
         q: 'What are you studying?',
@@ -285,7 +285,7 @@ export const en = {
       },
       code: {
         q: 'Where is your code?',
-        a: 'On GitHub. The code for all eight projects is public.',
+        a: 'On GitHub. The code for all ten projects is public.',
       },
       site: {
         q: 'How does this site work?',

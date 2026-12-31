@@ -5,40 +5,84 @@ import { localize } from '../lib/localize';
 // The full technical notes stay in the matching file under data/projects.
 const otherApps = [
   {
-    projectId: 'digital-life-lessons',
-    title: 'Digital Life Lessons',
-    summary: 'A place to write, share and sell short life lessons.',
+    projectId: 'madinah-prep',
+    title: 'Madinah Prep',
+    summary: 'A packing checklist for new students going to Madinah.',
     build:
-      'React, Express, MongoDB, Firebase login and Stripe. Paid lessons unlock only after the server confirms the payment.',
+      'TypeScript, React 19 and Tailwind CSS. Everything is saved in your browser, so there is no account and no server.',
+    alt: 'Madinah Prep dashboard: overall progress and a progress bar for each category',
     i18n: {
       ar: {
-        summary: 'مكان لكتابة دروس قصيرة من الحياة ومشاركتها وبيعها.',
+        summary: 'قائمة تجهيز للطلاب الجدد المسافرين إلى المدينة المنورة.',
         build:
-          'مبني بـ React وExpress وMongoDB، مع تسجيل دخول Firebase ودفع Stripe. لا تُفتح الدروس المدفوعة إلا بعد أن يؤكد الخادم الدفع.',
+          'مبني بـ TypeScript وReact 19 وTailwind CSS. يُحفظ كل شيء في متصفحك، فلا حساب ولا خادم.',
+        alt: 'لوحة Madinah Prep: التقدّم العام وشريط تقدّم لكل فئة',
       },
       bn: {
-        summary: 'জীবনের ছোট ছোট শিক্ষা লেখা, শেয়ার করা ও বিক্রির জায়গা।',
+        summary: 'মদিনায় পড়তে যাওয়া নতুন শিক্ষার্থীদের জন্য গোছগাছের চেকলিস্ট।',
         build:
-          'React, Express, MongoDB, Firebase লগইন ও Stripe। সার্ভার পেমেন্ট নিশ্চিত করলে তবেই পেইড লেসন খোলে।',
+          'TypeScript, React 19 ও Tailwind CSS। সবকিছু ব্রাউজারেই সংরক্ষিত থাকে, তাই অ্যাকাউন্ট বা সার্ভার লাগে না।',
+        alt: 'Madinah Prep ড্যাশবোর্ড: মোট অগ্রগতি ও প্রতিটি বিভাগের অগ্রগতির বার',
+      },
+    },
+  },
+  {
+    projectId: 'communication-system',
+    title: 'Communication System',
+    summary: 'Private chat that only the two people in it can read. Still in progress.',
+    build:
+      'TypeScript, React 19 and Matrix, a tested open standard for encrypted chat. More than 300 automated tests. There is no public version yet.',
+    alt: 'Communication System welcome screen: Private messaging, end to end',
+    i18n: {
+      ar: {
+        summary: 'تطبيق محادثة خاصة لا يقرؤها إلا طرفاها. ما زال قيد التطوير.',
+        build:
+          'مبني بـ TypeScript وReact 19 وMatrix، وهو معيار مفتوح ومجرَّب للمحادثات المشفّرة. عليه أكثر من 300 اختبار آلي. لا توجد نسخة عامة بعد.',
+        alt: 'شاشة الترحيب في Communication System: مراسلة خاصة مشفّرة من طرف إلى طرف',
+      },
+      bn: {
+        summary: 'ব্যক্তিগত চ্যাট, যা কথোপকথনের দুজন ছাড়া আর কেউ পড়তে পারে না। কাজ এখনো চলছে।',
+        build:
+          'TypeScript, React 19 ও Matrix দিয়ে তৈরি। Matrix হলো এনক্রিপ্টেড চ্যাটের পরীক্ষিত উন্মুক্ত মান। ৩০০টির বেশি স্বয়ংক্রিয় টেস্ট আছে। এখনো সবার জন্য চালু হয়নি।',
+        alt: 'Communication System-এর প্রথম স্ক্রিন: এন্ড-টু-এন্ড এনক্রিপ্টেড ব্যক্তিগত মেসেজিং',
+      },
+    },
+  },
+  {
+    projectId: 'digital-life-lessons',
+    title: 'Digital Life Lessons',
+    summary: 'A place to write and share short life lessons.',
+    build:
+      'React, Express, MongoDB, Firebase login and Stripe. Premium opens only after the server confirms the payment.',
+    i18n: {
+      ar: {
+        summary: 'مكان لكتابة دروس قصيرة من الحياة ومشاركتها.',
+        build:
+          'مبني بـ React وExpress وMongoDB، مع تسجيل دخول Firebase ودفع Stripe. لا تُفعَّل عضوية Premium إلا بعد أن يؤكد الخادم الدفع.',
+      },
+      bn: {
+        summary: 'জীবনের ছোট ছোট শিক্ষা লেখা ও শেয়ার করার জায়গা।',
+        build:
+          'React, Express, MongoDB, Firebase লগইন ও Stripe। সার্ভার পেমেন্ট নিশ্চিত করলে তবেই Premium চালু হয়।',
       },
     },
   },
   {
     projectId: 'export-import-project',
-    title: 'Import Export Hub',
+    title: 'ImportHub',
     summary: 'A marketplace that connects exporters with importers.',
     build:
-      'React, Express and MongoDB. The server checks a Firebase login before any protected action.',
+      'React, Express and MongoDB. Two people cannot order the same last item, because the server takes stock in one step.',
     i18n: {
       ar: {
         summary: 'سوق يربط المصدّرين بالمستوردين.',
         build:
-          'مبني بـ React وExpress وMongoDB. يتحقق الخادم من تسجيل دخول Firebase قبل أي إجراء محمي.',
+          'مبني بـ React وExpress وMongoDB. لا يمكن لشخصين طلب آخر قطعة نفسها، لأن الخادم يحجز المخزون في خطوة واحدة.',
       },
       bn: {
         summary: 'রপ্তানিকারক ও আমদানিকারকদের যুক্ত করার মার্কেটপ্লেস।',
         build:
-          'React, Express ও MongoDB। সুরক্ষিত যেকোনো কাজের আগে সার্ভার Firebase লগইন যাচাই করে।',
+          'React, Express ও MongoDB। সার্ভার এক ধাপেই স্টক ধরে রাখে, তাই দুজন একই শেষ পণ্যটি অর্ডার করতে পারে না।',
       },
     },
   },
@@ -64,18 +108,19 @@ const otherApps = [
   {
     projectId: 'online-game-library',
     title: 'GameHub',
-    summary: 'A game library you can browse, search and filter.',
+    summary: 'Find a mobile game, compare it and open it in the store.',
     build:
-      'React 19, Firebase and Framer Motion. Game pages and profiles open only after you log in.',
+      'React 19, Tailwind CSS and Firebase login. The games are part of the site itself, so it needs no database.',
     i18n: {
       ar: {
-        summary: 'مكتبة ألعاب يمكنك تصفحها والبحث فيها وتصفيتها.',
+        summary: 'ابحث عن لعبة للهاتف وقارنها وافتحها في المتجر.',
         build:
-          'مبني بـ React 19 وFirebase وFramer Motion. لا تُفتح صفحات الألعاب والملفات الشخصية إلا بعد تسجيل الدخول.',
+          'مبني بـ React 19 وTailwind CSS وتسجيل دخول Firebase. الألعاب جزء من الموقع نفسه، فلا يحتاج إلى قاعدة بيانات.',
       },
       bn: {
-        summary: 'গেমের লাইব্রেরি, যেখানে দেখা, খোঁজা ও ফিল্টার করা যায়।',
-        build: 'React 19, Firebase ও Framer Motion। লগইন করলে তবেই গেমের পাতা ও প্রোফাইল খোলে।',
+        summary: 'মোবাইল গেম খুঁজুন, তুলনা করুন ও স্টোরে খুলুন।',
+        build:
+          'React 19, Tailwind CSS ও Firebase লগইন। গেমগুলো সাইটের ভেতরেই থাকে, তাই ডাটাবেস লাগে না।',
       },
     },
   },
@@ -100,91 +145,128 @@ const otherApps = [
   },
 ];
 
-// Three things each app does, in the visitor's language.
+// A few things each app does, in the visitor's language.
 const points = {
   'report-bd': {
     en: [
       'Fill in one day at a time on a phone, or the whole month in a table on a computer.',
       'Mentors review each month and leave advice in a thread.',
       'Print the month as an A4 report with signature lines.',
+      'Android and iPhone apps are built, but not released yet.',
     ],
     ar: [
       'املأ يومًا واحدًا في كل مرة من الهاتف، أو الشهر كله في جدول على الحاسوب.',
       'يراجع المشرفون كل شهر ويتركون نصائحهم في محادثة.',
       'اطبع الشهر كتقرير A4 فيه مكان للتوقيع.',
+      'تطبيقا Android وiPhone جاهزان لكن لم يُنشرا بعد.',
     ],
     bn: [
       'ফোনে একদিন করে লিখুন, অথবা কম্পিউটারে পুরো মাস এক টেবিলে।',
       'মেন্টররা প্রতি মাস রিভিউ করেন এবং থ্রেডে পরামর্শ দেন।',
       'স্বাক্ষরের জায়গাসহ পুরো মাস A4 রিপোর্ট হিসেবে প্রিন্ট করুন।',
+      'Android ও iPhone অ্যাপ তৈরি হয়েছে, তবে এখনো প্রকাশ হয়নি।',
     ],
   },
   'eta-digital-education-platform': {
     en: [
       'Exams are timed and marked on the server, and the answers never reach the browser.',
       'Teachers publish grades, and guardians can follow their students.',
-      'Works in English and Arabic, with an AI study assistant.',
+      'Students and guardians can use it in English, Bengali or Arabic.',
     ],
     ar: [
       'يُضبط وقت الاختبارات وتصحيحها على الخادم، ولا تصل الإجابات إلى المتصفح.',
       'ينشر المعلمون الدرجات، ويتابع أولياء الأمور طلابهم.',
-      'يعمل بالإنجليزية والعربية، مع مساعد دراسي بالذكاء الاصطناعي.',
+      'يستخدمه الطلاب وأولياء الأمور بالإنجليزية أو البنغالية أو العربية.',
     ],
     bn: [
       'পরীক্ষার সময় ও নম্বর সার্ভারে ঠিক হয়, উত্তর কখনো ব্রাউজারে যায় না।',
       'শিক্ষকরা গ্রেড প্রকাশ করেন, অভিভাবকরা শিক্ষার্থীর খোঁজ রাখতে পারেন।',
-      'ইংরেজি ও আরবিতে চলে, সঙ্গে আছে এআই স্টাডি অ্যাসিস্ট্যান্ট।',
+      'শিক্ষার্থী ও অভিভাবকরা ইংরেজি, বাংলা বা আরবিতে ব্যবহার করতে পারেন।',
     ],
   },
   'life-os': {
     en: [
       'Ten trackers feed one daily screen, from prayer and habits to money and study.',
-      'Charts show your spending, habits and health.',
+      'Plans your workouts and meals each week, and estimates a meal from a photo.',
       'Download everything you saved as a JSON file in one click.',
     ],
     ar: [
       'عشر أدوات متابعة تصب في شاشة يومية واحدة، من الصلاة والعادات إلى المال والدراسة.',
-      'رسوم بيانية تعرض مصروفك وعاداتك وصحتك.',
+      'يخطّط تمارينك ووجباتك كل أسبوع، ويقدّر قيمة الوجبة الغذائية من صورة.',
       'نزّل كل ما حفظته في ملف JSON بنقرة واحدة.',
     ],
     bn: [
       'নামাজ, অভ্যাস, টাকা, পড়াশোনাসহ দশটি ট্র্যাকার মিলে একটি দৈনিক স্ক্রিন।',
-      'চার্টে দেখুন আপনার খরচ, অভ্যাস ও স্বাস্থ্য।',
+      'প্রতি সপ্তাহের ব্যায়াম ও খাবারের পরিকল্পনা করে, ছবি দেখে খাবারের পুষ্টি অনুমান করে।',
       'এক ক্লিকে আপনার সব তথ্য JSON ফাইলে নামান।',
+    ],
+  },
+  'madinah-prep': {
+    en: [
+      'Tick off 135 items, from documents to kitchen things, and see what is left.',
+      'Works in English, Bengali and Arabic.',
+      'Print the list, share your progress as a link, or save a backup.',
+    ],
+    ar: [
+      'أشّر على 135 غرضًا، من الوثائق إلى أدوات المطبخ، وشاهد ما تبقّى.',
+      'يعمل بالإنجليزية والبنغالية والعربية.',
+      'اطبع القائمة، أو شارك تقدّمك برابط، أو احفظ نسخة احتياطية.',
+    ],
+    bn: [
+      'কাগজপত্র থেকে রান্নাঘরের জিনিস, ১৩৫টি আইটেমে টিক দিন আর দেখুন কী বাকি।',
+      'ইংরেজি, বাংলা ও আরবিতে চলে।',
+      'তালিকা প্রিন্ট করুন, লিংকে অগ্রগতি শেয়ার করুন, অথবা ব্যাকআপ রাখুন।',
+    ],
+  },
+  'communication-system': {
+    en: [
+      'Messages are locked on your device. The server cannot read them.',
+      'See your devices, verify them, and sign one out from another.',
+      'If a message cannot be encrypted, it is not sent.',
+    ],
+    ar: [
+      'تُقفل الرسائل على جهازك، ولا يستطيع الخادم قراءتها.',
+      'شاهد أجهزتك وتحقّق منها، وسجّل خروج أحدها من جهاز آخر.',
+      'إذا تعذّر تشفير الرسالة فلن تُرسل.',
+    ],
+    bn: [
+      'মেসেজ আপনার ডিভাইসেই এনক্রিপ্ট হয়। সার্ভার তা পড়তে পারে না।',
+      'নিজের ডিভাইসগুলো দেখুন, যাচাই করুন, এক ডিভাইস থেকে অন্যটি সাইন আউট করুন।',
+      'কোনো মেসেজ এনক্রিপ্ট করা না গেলে তা পাঠানোই হয় না।',
     ],
   },
   'digital-life-lessons': {
     en: [
       'Write lessons and keep each one public or private.',
-      'Some lessons are free. Others open after a Stripe payment.',
-      'Readers can report a lesson, and admins review it.',
+      'Pay once for Premium to read and publish premium lessons.',
+      'Readers can report a lesson, and moderators review it.',
     ],
     ar: [
       'اكتب دروسًا واجعل كلًّا منها عامًا أو خاصًا.',
-      'بعض الدروس مجاني، وبعضها يُفتح بعد الدفع عبر Stripe.',
+      'ادفع مرة واحدة لعضوية Premium لقراءة الدروس المميزة ونشرها.',
       'يمكن للقراء الإبلاغ عن درس، فيراجعه المشرفون.',
     ],
     bn: [
       'লেসন লিখুন, প্রতিটি সবার জন্য বা শুধু নিজের জন্য রাখুন।',
-      'কিছু লেসন ফ্রি, বাকিগুলো Stripe পেমেন্টের পর খোলে।',
-      'পাঠক কোনো লেসন রিপোর্ট করলে অ্যাডমিনরা তা দেখেন।',
+      'একবার পেমেন্ট করে Premium নিলে প্রিমিয়াম লেসন পড়া ও প্রকাশ করা যায়।',
+      'পাঠক কোনো লেসন রিপোর্ট করলে মডারেটররা তা দেখেন।',
     ],
   },
   'export-import-project': {
     en: [
-      'Exporters manage their products, and importers record what they import.',
-      'Log in to see and manage your own products and imports.',
-      'The server limits how often it can be called and accepts only known sites.',
+      'Exporters list products, and importers request them.',
+      'Each order moves from pending to confirmed, shipped and delivered.',
+      'One account can be an importer, an exporter or both.',
     ],
     ar: [
-      'يدير المصدّرون منتجاتهم، ويسجّل المستوردون ما يستوردونه.',
-      'سجّل الدخول لترى منتجاتك ووارداتك وتديرها.',
-      'يحدّ الخادم من عدد الطلبات ولا يقبل إلا المواقع المعروفة.',
+      'يعرض المصدّرون منتجاتهم، ويطلبها المستوردون.',
+      'ينتقل كل طلب من الانتظار إلى التأكيد ثم الشحن ثم التسليم.',
+      'يمكن للحساب الواحد أن يكون مستوردًا أو مصدّرًا أو كليهما.',
     ],
     bn: [
-      'রপ্তানিকারকরা পণ্য সামলান, আমদানিকারকরা আমদানির হিসাব রাখেন।',
-      'লগইন করে নিজের পণ্য ও আমদানি দেখুন এবং সামলান।',
-      'সার্ভার রিকোয়েস্টের সংখ্যা সীমিত রাখে এবং শুধু পরিচিত সাইট গ্রহণ করে।',
+      'রপ্তানিকারকরা পণ্য তালিকায় দেন, আমদানিকারকরা তা অর্ডার করেন।',
+      'প্রতিটি অর্ডার অপেক্ষমাণ থেকে নিশ্চিত, পাঠানো ও পৌঁছানো পর্যন্ত এগোয়।',
+      'একই অ্যাকাউন্টে আমদানিকারক, রপ্তানিকারক বা দুটোই হওয়া যায়।',
     ],
   },
   'movie-explorer': {
@@ -206,19 +288,19 @@ const points = {
   },
   'online-game-library': {
     en: [
-      'Browse games, search them and filter by category.',
-      'Log in with email or Google to open a game or your profile.',
-      'Edit your profile and upload a photo.',
+      'Search, filter and sort games, then share the result as a link.',
+      'Compare App Store rating, download size and requirements.',
+      'Save games to a shelf on your device, with no account.',
     ],
     ar: [
-      'تصفّح الألعاب وابحث فيها وصفِّها حسب الفئة.',
-      'سجّل الدخول بالبريد أو Google لفتح لعبة أو ملفك الشخصي.',
-      'عدّل ملفك الشخصي وارفع صورة.',
+      'ابحث عن الألعاب وصفِّها ورتّبها، ثم شارك النتيجة برابط.',
+      'قارن تقييم App Store وحجم التنزيل والمتطلبات.',
+      'احفظ الألعاب في رف على جهازك دون حساب.',
     ],
     bn: [
-      'গেম দেখুন, খুঁজুন ও ক্যাটাগরি দিয়ে ফিল্টার করুন।',
-      'গেম বা প্রোফাইল খুলতে ইমেইল বা Google দিয়ে লগইন করুন।',
-      'প্রোফাইল সম্পাদনা করুন ও ছবি আপলোড করুন।',
+      'গেম খুঁজুন, ফিল্টার করুন ও সাজান, তারপর ফলটি লিংক দিয়ে শেয়ার করুন।',
+      'App Store রেটিং, ডাউনলোড সাইজ ও কী লাগবে তা তুলনা করুন।',
+      'অ্যাকাউন্ট ছাড়াই নিজের ডিভাইসের শেলফে গেম জমিয়ে রাখুন।',
     ],
   },
   'personal-app-store': {

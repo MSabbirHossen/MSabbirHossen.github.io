@@ -47,7 +47,7 @@ const guideSteps = [
     badge: 'Projects',
     title: 'Projects',
     description:
-      'Report BD, ETA and Life OS are the main ones. You can open each app, read its code and see how it was built.',
+      'BPS Report, ETA and Life OS are the main ones. You can open each app, read its code and see how it was built.',
     to: '/projects',
     linkLabel: 'See all projects',
     i18n: {
@@ -55,14 +55,14 @@ const guideSteps = [
         badge: 'المشاريع',
         title: 'المشاريع',
         description:
-          'أهمها Report BD وETA وLife OS. يمكنك فتح كل تطبيق وقراءة الكود ومعرفة كيف بُني.',
+          'أهمها BPS Report وETA وLife OS. يمكنك فتح كل تطبيق وقراءة الكود ومعرفة كيف بُني.',
         linkLabel: 'شاهد جميع المشاريع',
       },
       bn: {
         badge: 'প্রজেক্ট',
         title: 'প্রজেক্ট',
         description:
-          'প্রধান তিনটি Report BD, ETA ও Life OS। প্রতিটি অ্যাপ খুলে দেখা, কোড পড়া ও কীভাবে তৈরি তা জানা যায়।',
+          'প্রধান তিনটি BPS Report, ETA ও Life OS। প্রতিটি অ্যাপ খুলে দেখা, কোড পড়া ও কীভাবে তৈরি তা জানা যায়।',
         linkLabel: 'সব প্রজেক্ট দেখুন',
       },
     },

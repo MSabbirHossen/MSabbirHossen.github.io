@@ -14,7 +14,7 @@ export const personalInfo = {
   brandTagline: 'Junior MERN stack developer in Madinah.',
   mission:
     'Computer Science student at the Islamic University of Madinah who builds full-stack web apps with React, TypeScript, Node.js, Express and MongoDB.',
-  tagline: 'Main projects: Report BD, ETA and Life OS.',
+  tagline: 'Main projects: BPS Report, ETA and Life OS.',
   location: 'Madinah, Saudi Arabia (Open to Remote)',
   shortLocation: 'Madinah, Saudi Arabia',
   studyingAt: 'Islamic University of Madinah',

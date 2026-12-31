@@ -28,7 +28,6 @@ export const databaseSkillCategory = {
       projectSlugs: [
         'report-bd',
         'eta-digital-education-platform',
-        'life-os',
         'digital-life-lessons',
         'export-import-project',
         'online-game-library',

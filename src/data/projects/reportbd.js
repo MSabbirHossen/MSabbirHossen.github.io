@@ -1,4 +1,5 @@
 import {
+  SiCapacitor,
   SiDocker,
   SiExpress,
   SiFirebase,
@@ -19,16 +20,16 @@ import {
 
 export const reportbdProject = {
   id: 'report-bd',
-  title: 'Report BD (BPS Report)',
+  title: 'BPS Report',
   category: 'Full-Stack Monorepo & Mentorship Platform',
   overview:
-    'A multi-tenant, mobile-first personal reporting and mentorship platform built as an npm workspace monorepo with TypeScript, Node.js/Express, MongoDB Atlas, React 19, and Firebase Authentication. Engineered for structured self-discipline and institutional mentorship, Report BD enables students to record daily spiritual, academic, and personal metrics, define monthly plans with dedicated A4 printable layouts, and submit immutable monthly outcome snapshots. The platform features strict role-based access control (RBAC), atomic supervisor review concurrency with optimistic revision locking, two-way threaded advice conversations, idempotent notification dispatching, an administrative audit log explorer with recursive metadata sanitization, dynamic user typography scaling, and complete trilingual internationalization (Bengali, English, Arabic RTL).',
+    'A mobile-first personal reporting and mentorship platform built as an npm workspace monorepo with TypeScript, Node.js/Express, MongoDB Atlas, React 19, and Firebase Authentication. Engineered for structured self-discipline and institutional mentorship, BPS Report enables students to record daily spiritual, academic, and personal metrics, define monthly plans with dedicated A4 printable layouts, and submit immutable monthly outcome snapshots. The platform features strict role-based access control (RBAC), atomic supervisor review concurrency with optimistic revision locking, two-way threaded advice conversations, idempotent notification dispatching, an administrative audit log explorer with recursive metadata sanitization, dynamic user typography scaling, and complete trilingual internationalization (Bengali, English, Arabic RTL).',
   // One-sentence summary for the recruiter dossier (condensed from overview).
   summary:
-    'A multi-tenant, mobile-first reporting and mentorship platform built as a TypeScript monorepo, with supervisor review workflows and full trilingual i18n (Bengali, English, Arabic RTL).',
+    'A mobile-first reporting and mentorship platform built as a TypeScript monorepo, with supervisor review workflows and full trilingual i18n (Bengali, English, Arabic RTL).',
   recruiterHighlights: [
     'Atomic supervisor review concurrency with optimistic revision locking',
-    'Native Node.js test harness with 148 automated unit and integration tests',
+    'Native Node.js test harness with 169 automated unit and integration tests',
   ],
   // Arabic and Bengali copies of the fields the recruiter dossier shows.
   i18n: {
@@ -36,20 +37,20 @@ export const reportbdProject = {
       category: 'منصة متابعة وإرشاد متكاملة (Monorepo)',
       status: 'قيد التطوير',
       summary:
-        'منصة تقارير وإرشاد متعددة المستأجرين مصمَّمة للجوال أولًا، مبنية كمستودع TypeScript موحّد (monorepo)، مع مسارات مراجعة للمشرفين ودعم كامل لثلاث لغات (البنغالية والإنجليزية والعربية من اليمين إلى اليسار).',
+        'منصة تقارير وإرشاد مصمَّمة للجوال أولًا، مبنية كمستودع TypeScript موحّد (monorepo)، مع مسارات مراجعة للمشرفين ودعم كامل لثلاث لغات (البنغالية والإنجليزية والعربية من اليمين إلى اليسار).',
       recruiterHighlights: [
         'تزامن ذرّي لمراجعات المشرفين مع قفل تفاؤلي للمراجعات (optimistic locking)',
-        'بيئة اختبار أصلية في Node.js تضم 148 اختبار وحدة وتكامل آليًا',
+        'بيئة اختبار أصلية في Node.js تضم 169 اختبار وحدة وتكامل آليًا',
       ],
     },
     bn: {
       category: 'ফুল-স্ট্যাক মনোরেপো ও মেন্টরশিপ প্ল্যাটফর্ম',
       status: 'চলমান',
       summary:
-        'TypeScript মনোরেপো হিসেবে তৈরি একটি মাল্টি-টেন্যান্ট, মোবাইল-ফার্স্ট রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম, যাতে আছে সুপারভাইজার রিভিউ ওয়ার্কফ্লো এবং পূর্ণ তিন-ভাষার i18n (বাংলা, ইংরেজি, আরবি RTL)।',
+        'TypeScript মনোরেপো হিসেবে তৈরি একটি মোবাইল-ফার্স্ট রিপোর্টিং ও মেন্টরশিপ প্ল্যাটফর্ম, যাতে আছে সুপারভাইজার রিভিউ ওয়ার্কফ্লো এবং পূর্ণ তিন-ভাষার i18n (বাংলা, ইংরেজি, আরবি RTL)।',
       recruiterHighlights: [
         'অপটিমিস্টিক রিভিশন লকিংসহ অ্যাটমিক সুপারভাইজার রিভিউ কনকারেন্সি',
-        '১৪৮টি স্বয়ংক্রিয় ইউনিট ও ইন্টিগ্রেশন টেস্টসহ নেটিভ Node.js টেস্ট হারনেস',
+        '১৬৯টি স্বয়ংক্রিয় ইউনিট ও ইন্টিগ্রেশন টেস্টসহ নেটিভ Node.js টেস্ট হারনেস',
       ],
     },
   },
@@ -91,6 +92,10 @@ export const reportbdProject = {
       icon: SiReactrouter,
     },
     {
+      name: 'Capacitor',
+      icon: SiCapacitor,
+    },
+    {
       name: 'Docker',
       icon: SiDocker,
     },
@@ -124,7 +129,7 @@ export const reportbdProject = {
     'Shared calculation engine with deterministic formulas for variable calendar months, leap years, and explicit discrimination between missing inputs and legitimate numeric zeros',
     'Optimistic concurrency control across daily entries, monthly plans, and supervisor reviews using incremental revision counters to prevent stale write collisions (HTTP 409)',
     'Zero-trust authentication pipeline with Firebase Admin SDK token verification, strict rejection of mock/unverified fallbacks in production, and active organization membership gating',
-    'Multi-tenant Role-Based Access Control (RBAC) supporting 4 system roles and 7 membership tiers with server-evaluated permissions array and synchronized client-side gates',
+    'Role-Based Access Control (RBAC) supporting 4 system roles and 7 membership tiers with server-evaluated permissions array and synchronized client-side gates',
     "Atomic conditional review state transitions ({ _id, orgId, status: { $in: ['submitted', 'in_review'] }, revision }) eliminating supervisor review race conditions",
     'Idempotent in-app notification engine with compound unique partial indexing on (orgId, recipientId, idempotencyKey) preventing duplicate alert dispatches',
     'Immutable administrative audit logging with server-side recursive metadata sanitization (depth <= 6) scrubbing passwords, tokens, API keys, and authorization headers',
@@ -132,6 +137,7 @@ export const reportbdProject = {
     'Accessible design system with CSS custom variable typography scaling (1.0x, 1.15x, 1.30x), Bangladesh and Saudi heritage color palette, and dedicated A4 print formatting',
   ],
   features: [
+    'Android and iPhone apps: The same screens inside a native app built with Capacitor, with native Google sign-in, printing and sharing. Not released yet',
     'Dual-View Daily Reporting: Responsive single-day input form optimized for touch screens and desktop monthly table grid with hours-plus-minutes duration helpers',
     'Optimistic Revision Locking: Rejects stale daily updates with HTTP 409 Conflict and records prior entry states in an immutable dailyReportRevisions collection',
     'Date-Restricted Confirmation: Routine confirmation (রিপোর্ট সংরক্ষণ) is strictly restricted to editing on the current date in Asia/Dhaka timezone to safeguard reporting integrity',
@@ -142,7 +148,7 @@ export const reportbdProject = {
     'Immutable Submission Snapshots: Freezes daily metrics, summary totals, and report counts upon submission, flagging subsequent daily alterations as stale while preserving the frozen record',
     'Supervisor Review & KPI Dashboard: Assigned student scoping, review queue filtering, and atomic acknowledgment or return-for-correction decisions',
     'Two-Way Threaded Mentorship Advice: Scoped message threads between assigned supervisors and students with chronological replies and unread tracking',
-    'Multi-Tenant RBAC: 4 system roles (student, supervisor, org_admin, platform_admin) and 7 membership tiers with server-calculated permissions and client permission gates',
+    'Role-Based Access Control: 4 system roles (student, supervisor, org_admin, platform_admin) and 7 membership tiers with server-calculated permissions and client permission gates',
     'Cryptographic Organization Invitations: Time-limited, expiring invitation tokens with public inspection, role auto-provisioning, and rate-limited acceptance',
     'Administrative Audit Log Explorer (ADMIN-07): Organization-isolated audit query UI with date, actor, action, and entity filters, modal inspections, and recursive metadata sanitization',
     'Idempotent Notification Engine: Automated submission and review alerts with compound unique index deduplication and real-time unread badge counts',
@@ -156,12 +162,12 @@ export const reportbdProject = {
     'Dedicated A4 printable report layout with dual signature blocks',
     'Supervisor mentorship dashboard with atomic review concurrency',
     'Two-way threaded mentorship advice conversations',
-    'Multi-tenant RBAC with 4 system roles and 7 membership tiers',
+    'Role-based access control with 4 system roles and 7 membership tiers',
     'Immutable administrative audit log with recursive sanitization',
     'Idempotent in-app notification engine with live unread badge',
     'Full trilingual i18n (Bengali, English, Arabic RTL) with numeral translation',
     'Dynamic typography scaling and Bangladesh/Saudi heritage design',
-    'Native Node.js test harness with 148 automated unit and integration tests',
+    'Native Node.js test harness with 169 automated unit and integration tests',
   ],
   apiEndpoints: [
     'GET /api/v1/me - Fetch authenticated user profile, active memberships, and server-evaluated permissions',
@@ -194,7 +200,7 @@ export const reportbdProject = {
     "Preventing race conditions and concurrent write collisions when supervisors review reports or students modify daily entries simultaneously, resolved by implementing optimistic concurrency control using revision counters on daily reports and atomic conditional MongoDB queries ({ _id, orgId, status: { $in: ['submitted', 'in_review'] }, revision }) on reviews, returning HTTP 409 Conflict with server-state reload cues",
     'Ensuring monthly calculations remain mathematically sound across variable calendar lengths (28, 29, 30, 31 days), leap years, and preserving the critical semantic distinction between unrecorded (null) and explicit zero (0) values, solved by engineering a standalone calculation engine in @reportbd/shared with deterministic formulas for sum, active days count, answered-day averages, and full calendar month averages',
     'Freezing report snapshots upon submission while allowing students to continue logging or correcting subsequent daily data without corrupting historical reviews, designed via a snapshot architecture where submission captures frozen aggregates into the outcome document while subsequent daily modifications mark isStale: true with timestamps and reasons without overwriting the frozen snapshot',
-    'Securing multi-tenant administrative audit trails against accidental credential leaks in logged payloads, accomplished by implementing an automated recursive sanitization algorithm in the audit service bounded to depth 6, truncating strings exceeding 256 characters and stripping passwords, bearer tokens, API keys, and authorization headers before persistence',
+    'Securing administrative audit trails against accidental credential leaks in logged payloads, accomplished by implementing an automated recursive sanitization algorithm in the audit service bounded to depth 6, truncating strings exceeding 256 characters and stripping passwords, bearer tokens, API keys, and authorization headers before persistence',
     'Delivering a culturally respectful, accessible interface supporting English, Bengali, and Arabic without layout shifts or text overflow regressions, resolved through a zero-dependency i18n and bidirectional layout system switching document direction (dir="rtl" for Arabic) and converting numerals, coupled with user-selectable typography scaling (1.0x to 1.30x) mapped to CSS custom variables',
   ],
   lessonsLearned: [
@@ -204,6 +210,8 @@ export const reportbdProject = {
     'Relying on zero-dependency native tooling (such as the Node.js Test Runner) yields dramatically faster CI pipelines and test execution without version drift or framework lock-in',
   ],
   futureImprovements: [
+    'Release the Android and iPhone apps, which are built with Capacitor and have run in a simulator and an emulator so far',
+    'Support more than one organisation: the data model allows it, but everyone belongs to one today',
     'Transition sliding-window rate limiters from in-memory Node.js process storage to a distributed external cache (Redis) or edge rate limiting for horizontal multi-replica scalability',
     'Implement a mandatory first-login step-by-step onboarding wizard to guide newly invited users through profile completion and initial template selection',
     'Execute manual physical paper printout testing and cross-device browser exploratory testing as outlined in docs/BETA_UAT_CHECKLIST.md',
@@ -222,7 +230,7 @@ export const reportbdProject = {
       'Verified headless production build (0 errors, 1723 modules transformed)',
     lighthouseAccessibility: 'Centralized typography scaling (1.0x–1.30x) & 44px min touch targets',
     lighthouseBestPractices: 'Strict security headers (Helmet 8) & zero-trust token verification',
-    lighthouseSEO: 'Automated CI quality gates (148 tests passing across 3 workspaces)',
+    lighthouseSEO: 'Automated CI quality gates (169 tests passing across 3 workspaces)',
   },
   featured: true,
   status: 'In Progress',

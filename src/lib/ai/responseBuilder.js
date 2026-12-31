@@ -115,7 +115,7 @@ export function getErrorFallbackResponse(language = 'en') {
     actions: [
       action(labels.topProjectsPrompt, {
         kind: 'prompt',
-        prompt: followUps[0] || 'Report BD',
+        prompt: followUps[0] || 'BPS Report',
       }),
       action(labels.contactPrompt, {
         kind: 'prompt',

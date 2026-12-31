@@ -3,18 +3,18 @@
 export const recruiterStack = [
   {
     name: 'React 19',
-    note: 'Primary frontend library across all 8 apps',
+    note: 'Primary frontend library across all 10 apps',
     i18n: {
-      ar: { note: 'مكتبة الواجهة الأساسية في جميع التطبيقات الثمانية' },
-      bn: { note: 'সব ৮টি অ্যাপে প্রধান ফ্রন্টএন্ড লাইব্রেরি' },
+      ar: { note: 'مكتبة الواجهة الأساسية في جميع التطبيقات العشرة' },
+      bn: { note: 'সব ১০টি অ্যাপে প্রধান ফ্রন্টএন্ড লাইব্রেরি' },
     },
   },
   {
     name: 'TypeScript',
-    note: 'Strict end-to-end type safety in Report BD & ETA',
+    note: 'Strict end-to-end type safety in BPS Report & ETA',
     i18n: {
-      ar: { note: 'أمان أنواع صارم من الطرف إلى الطرف في Report BD وETA' },
-      bn: { note: 'Report BD ও ETA-তে কঠোর এন্ড-টু-এন্ড টাইপ সেফটি' },
+      ar: { note: 'أمان أنواع صارم من الطرف إلى الطرف في BPS Report وETA' },
+      bn: { note: 'BPS Report ও ETA-তে কঠোর এন্ড-টু-এন্ড টাইপ সেফটি' },
     },
   },
   {
