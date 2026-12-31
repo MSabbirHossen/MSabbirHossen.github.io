@@ -7,19 +7,19 @@ const otherApps = [
   {
     projectId: 'digital-life-lessons',
     title: 'Digital Life Lessons',
-    summary: 'A place to write, share and sell short life lessons.',
+    summary: 'A place to write and share short life lessons.',
     build:
-      'React, Express, MongoDB, Firebase login and Stripe. Paid lessons unlock only after the server confirms the payment.',
+      'React, Express, MongoDB, Firebase login and Stripe. Premium opens only after the server confirms the payment.',
     i18n: {
       ar: {
-        summary: 'مكان لكتابة دروس قصيرة من الحياة ومشاركتها وبيعها.',
+        summary: 'مكان لكتابة دروس قصيرة من الحياة ومشاركتها.',
         build:
-          'مبني بـ React وExpress وMongoDB، مع تسجيل دخول Firebase ودفع Stripe. لا تُفتح الدروس المدفوعة إلا بعد أن يؤكد الخادم الدفع.',
+          'مبني بـ React وExpress وMongoDB، مع تسجيل دخول Firebase ودفع Stripe. لا تُفعَّل عضوية Premium إلا بعد أن يؤكد الخادم الدفع.',
       },
       bn: {
-        summary: 'জীবনের ছোট ছোট শিক্ষা লেখা, শেয়ার করা ও বিক্রির জায়গা।',
+        summary: 'জীবনের ছোট ছোট শিক্ষা লেখা ও শেয়ার করার জায়গা।',
         build:
-          'React, Express, MongoDB, Firebase লগইন ও Stripe। সার্ভার পেমেন্ট নিশ্চিত করলে তবেই পেইড লেসন খোলে।',
+          'React, Express, MongoDB, Firebase লগইন ও Stripe। সার্ভার পেমেন্ট নিশ্চিত করলে তবেই Premium চালু হয়।',
       },
     },
   },
@@ -159,18 +159,18 @@ const points = {
   'digital-life-lessons': {
     en: [
       'Write lessons and keep each one public or private.',
-      'Some lessons are free. Others open after a Stripe payment.',
-      'Readers can report a lesson, and admins review it.',
+      'Pay once for Premium to read and publish premium lessons.',
+      'Readers can report a lesson, and moderators review it.',
     ],
     ar: [
       'اكتب دروسًا واجعل كلًّا منها عامًا أو خاصًا.',
-      'بعض الدروس مجاني، وبعضها يُفتح بعد الدفع عبر Stripe.',
+      'ادفع مرة واحدة لعضوية Premium لقراءة الدروس المميزة ونشرها.',
       'يمكن للقراء الإبلاغ عن درس، فيراجعه المشرفون.',
     ],
     bn: [
       'লেসন লিখুন, প্রতিটি সবার জন্য বা শুধু নিজের জন্য রাখুন।',
-      'কিছু লেসন ফ্রি, বাকিগুলো Stripe পেমেন্টের পর খোলে।',
-      'পাঠক কোনো লেসন রিপোর্ট করলে অ্যাডমিনরা তা দেখেন।',
+      'একবার পেমেন্ট করে Premium নিলে প্রিমিয়াম লেসন পড়া ও প্রকাশ করা যায়।',
+      'পাঠক কোনো লেসন রিপোর্ট করলে মডারেটররা তা দেখেন।',
     ],
   },
   'export-import-project': {

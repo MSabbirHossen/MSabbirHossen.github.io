@@ -1,9 +1,7 @@
 import {
   FaBell,
   FaDatabase,
-  FaExclamationTriangle,
   FaLock,
-  FaPlayCircle,
   SiAxios,
   SiExpress,
   SiFirebase,
@@ -28,11 +26,11 @@ export const digitalLifeLessons = {
       icon: SiMongodb,
     },
     {
-      name: 'Express.js',
+      name: 'Express 5',
       icon: SiExpress,
     },
     {
-      name: 'React 18',
+      name: 'React 19',
       icon: SiReact,
     },
     {
@@ -64,7 +62,7 @@ export const digitalLifeLessons = {
       icon: SiStripe,
     },
     {
-      name: 'React Router v6',
+      name: 'React Router 7',
       icon: SiReactrouter,
     },
     {
@@ -75,19 +73,11 @@ export const digitalLifeLessons = {
       name: 'React Toastify',
       icon: FaBell,
     },
-    {
-      name: 'SweetAlert2',
-      icon: FaExclamationTriangle,
-    },
-    {
-      name: 'Lottie React',
-      icon: FaPlayCircle,
-    },
   ],
   architecture: [
     'Frontend architecture uses a modular React structure with pages, reusable components, custom hooks, context, services, and shared config.',
     'Backend architecture uses Express REST APIs with controllers, routes, models, middleware, and environment-driven configuration.',
-    'State management combines React Context API (AuthContext) with custom hooks such as useLessons, useFavorites, and useInteractions.',
+    'State management combines React Context API (AuthContext) with custom hooks such as useApi and useLessonActions.',
     'Authentication is split between Firebase Auth on the client and Firebase Admin SDK on the server for token verification.',
     'Data modeling uses MongoDB and Mongoose schemas for users, lessons, comments, favorites, and reports.',
     'Security controls include Helmet headers, CORS configuration, rate limiting, and input validation.',
@@ -108,7 +98,6 @@ export const digitalLifeLessons = {
     'Real-time lesson notifications',
     'AI-assisted lesson recommendations',
     'Comment threading and nested discussions',
-    'Lesson statistics dashboard',
     'Social sharing analytics',
     'Mobile app development',
   ],
@@ -131,12 +120,12 @@ export const digitalLifeLessons = {
   features: [
     'Implemented lesson CRUD workflows with public and private visibility so users can control who sees their content.',
     'Built a lesson reporting system to support moderation and content review.',
-    'Added free and premium access levels with Stripe integration to separate public and paid experiences.',
+    'Added a Premium membership, paid once through Stripe, that lets members read and publish premium lessons.',
     'Supported likes, comments, and favorites to make the platform interactive for returning users.',
     'Implemented Firebase Authentication with email/password and Google OAuth to protect user sessions.',
     'Added search, filter, and sort controls to help users navigate lessons efficiently.',
-    'Built an admin dashboard for user management and content moderation.',
-    'Applied role-based access control for free users, premium users, and admins.',
+    'Built a moderator and admin area for reports, lessons, members and site statistics.',
+    'Applied role-based access control for visitors, members, premium members, moderators and admins.',
     'Kept the interface responsive across mobile, tablet, and desktop breakpoints.',
     'Used toast notifications and explicit error handling to keep async actions understandable.',
   ],
@@ -147,8 +136,10 @@ export const digitalLifeLessons = {
     'POST /api/lessons - Create a new lesson for authenticated users',
     'GET /api/lessons/:id - Fetch a single lesson by id',
     'POST /api/lessons/:id/like - Toggle like state for a lesson',
-    'POST /api/lessons/:id/comment - Add a comment to a lesson',
+    'GET /api/lessons/:id/comments - Read the comments on a lesson',
     'POST /api/stripe/create-checkout-session - Start the premium checkout flow',
+    'GET /api/stripe/payment-status - Check whether the Premium payment went through',
+    'DELETE /api/auth/me - Delete your own account',
     'GET /api/auth/admin/users - List users for admin review',
   ],
 };

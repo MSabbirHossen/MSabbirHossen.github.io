@@ -137,7 +137,7 @@ export const experience = [
     company: 'Digital Life Lessons · Content & Monetization Platform',
     desc: 'Built and deployed an interactive community platform for sharing practical life lessons, featuring role-based admin moderation, Stripe payment checkout, and Firebase authentication.',
     outcomes: [
-      'Integrated Stripe checkout sessions and webhooks to unlock premium tiered educational content securely.',
+      'Integrated Stripe checkout sessions and webhooks so a one-time payment unlocks Premium only after the server confirms it.',
       'Implemented Firebase client/server authentication and structured MongoDB models for interactive community engagement.',
     ],
     technologies: [
