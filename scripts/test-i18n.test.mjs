@@ -403,7 +403,7 @@ test('multilingual AI: intent responses generated in active language', () => {
   );
 
   assert.equal(resAr.intent, 'why_hire');
-  assert.ok(resAr.text.includes('لماذا يجدر بك اختيار محمد صابر حسين'));
+  assert.ok(resAr.text.includes('لماذا يجدر بك اختيار محمد صبير حسين'));
   assert.ok(resAr.actions.some((a) => a.label.includes('BPS Report') || a.label.includes('عرض')));
 
   assert.equal(resBn.intent, 'why_hire');
