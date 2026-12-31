@@ -124,7 +124,7 @@ export const frontendSkillCategory = {
       icon: SiFramer,
       color: '#0055FF',
       type: 'demonstrated',
-      projectSlugs: ['online-game-library'],
+      projectSlugs: [],
       description:
         'Declarative animation, layout transitions, spring physics, and reduced-motion handling.',
     },
@@ -142,7 +142,7 @@ export const frontendSkillCategory = {
       icon: SiDaisyui,
       color: '#1AD1A5',
       type: 'demonstrated',
-      projectSlugs: ['online-game-library', 'personal-app-store'],
+      projectSlugs: ['personal-app-store'],
       description:
         'Tailwind component primitives, accessible modal dialogs, and customizable themes.',
     },

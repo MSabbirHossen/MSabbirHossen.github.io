@@ -64,18 +64,19 @@ const otherApps = [
   {
     projectId: 'online-game-library',
     title: 'GameHub',
-    summary: 'A game library you can browse, search and filter.',
+    summary: 'Find a mobile game, compare it and open it in the store.',
     build:
-      'React 19, Firebase and Framer Motion. Game pages and profiles open only after you log in.',
+      'React 19, Tailwind CSS and Firebase login. The games are part of the site itself, so it needs no database.',
     i18n: {
       ar: {
-        summary: 'مكتبة ألعاب يمكنك تصفحها والبحث فيها وتصفيتها.',
+        summary: 'ابحث عن لعبة للهاتف وقارنها وافتحها في المتجر.',
         build:
-          'مبني بـ React 19 وFirebase وFramer Motion. لا تُفتح صفحات الألعاب والملفات الشخصية إلا بعد تسجيل الدخول.',
+          'مبني بـ React 19 وTailwind CSS وتسجيل دخول Firebase. الألعاب جزء من الموقع نفسه، فلا يحتاج إلى قاعدة بيانات.',
       },
       bn: {
-        summary: 'গেমের লাইব্রেরি, যেখানে দেখা, খোঁজা ও ফিল্টার করা যায়।',
-        build: 'React 19, Firebase ও Framer Motion। লগইন করলে তবেই গেমের পাতা ও প্রোফাইল খোলে।',
+        summary: 'মোবাইল গেম খুঁজুন, তুলনা করুন ও স্টোরে খুলুন।',
+        build:
+          'React 19, Tailwind CSS ও Firebase লগইন। গেমগুলো সাইটের ভেতরেই থাকে, তাই ডাটাবেস লাগে না।',
       },
     },
   },
@@ -209,19 +210,19 @@ const points = {
   },
   'online-game-library': {
     en: [
-      'Browse games, search them and filter by category.',
-      'Log in with email or Google to open a game or your profile.',
-      'Edit your profile and upload a photo.',
+      'Search, filter and sort games, then share the result as a link.',
+      'Compare App Store rating, download size and requirements.',
+      'Save games to a shelf on your device, with no account.',
     ],
     ar: [
-      'تصفّح الألعاب وابحث فيها وصفِّها حسب الفئة.',
-      'سجّل الدخول بالبريد أو Google لفتح لعبة أو ملفك الشخصي.',
-      'عدّل ملفك الشخصي وارفع صورة.',
+      'ابحث عن الألعاب وصفِّها ورتّبها، ثم شارك النتيجة برابط.',
+      'قارن تقييم App Store وحجم التنزيل والمتطلبات.',
+      'احفظ الألعاب في رف على جهازك دون حساب.',
     ],
     bn: [
-      'গেম দেখুন, খুঁজুন ও ক্যাটাগরি দিয়ে ফিল্টার করুন।',
-      'গেম বা প্রোফাইল খুলতে ইমেইল বা Google দিয়ে লগইন করুন।',
-      'প্রোফাইল সম্পাদনা করুন ও ছবি আপলোড করুন।',
+      'গেম খুঁজুন, ফিল্টার করুন ও সাজান, তারপর ফলটি লিংক দিয়ে শেয়ার করুন।',
+      'App Store রেটিং, ডাউনলোড সাইজ ও কী লাগবে তা তুলনা করুন।',
+      'অ্যাকাউন্ট ছাড়াই নিজের ডিভাইসের শেলফে গেম জমিয়ে রাখুন।',
     ],
   },
   'personal-app-store': {
