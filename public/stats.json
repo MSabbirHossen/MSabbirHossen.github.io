@@ -1,5 +1,5 @@
 {
-  "publicRepos": 64,
+  "publicRepos": 65,
   "followers": 6,
   "following": 8,
   "totalStars": 5,
@@ -11,7 +11,7 @@
     },
     {
       "name": "HTML",
-      "count": 12
+      "count": 13
     },
     {
       "name": "TypeScript",
@@ -27,6 +27,15 @@
     }
   ],
   "recentRepos": [
+    {
+      "name": "sami-albouq-website",
+      "description": "Design proposal: a course website for Dr. Sami Albouq (not the official site)",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/MSabbirHossen/sami-albouq-website",
+      "updated": "2026-12-31T05:30:19Z"
+    },
     {
       "name": "EduClip-AI",
       "description": "No description available",
@@ -71,16 +80,7 @@
       "forks": 0,
       "url": "https://github.com/MSabbirHossen/personalreport",
       "updated": "2026-11-01T20:33:45Z"
-    },
-    {
-      "name": "communication-system",
-      "description": "A privacy-focused, end-to-end encrypted 1:1 messaging application for Web, Android, and iOS.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/MSabbirHossen/communication-system",
-      "updated": "2026-10-31T09:14:33Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:14:42.878Z"
+  "updatedAt": "2026-12-31T05:41:09.969Z"
 }
