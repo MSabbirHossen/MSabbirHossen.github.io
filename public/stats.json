@@ -28,12 +28,21 @@
   ],
   "recentRepos": [
     {
+      "name": "sabb1rhossen.github.io",
+      "description": "Building the future where Faith, Knowledge & Technology empower the Ummah.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/sabb1rhossen/sabb1rhossen.github.io",
+      "updated": "2027-01-01T21:31:18Z"
+    },
+    {
       "name": "3d-portfolio",
       "description": "No description available",
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "url": "https://github.com/MSabbirHossen/3d-portfolio",
+      "url": "https://github.com/sabb1rhossen/3d-portfolio",
       "updated": "2026-12-31T23:09:26Z"
     },
     {
@@ -42,7 +51,7 @@
       "language": "Unknown",
       "stars": 0,
       "forks": 0,
-      "url": "https://github.com/MSabbirHossen/part-time-coder",
+      "url": "https://github.com/sabb1rhossen/part-time-coder",
       "updated": "2026-12-31T22:36:43Z"
     },
     {
@@ -51,7 +60,7 @@
       "language": "Unknown",
       "stars": 0,
       "forks": 0,
-      "url": "https://github.com/MSabbirHossen/sami-albouq-website",
+      "url": "https://github.com/sabb1rhossen/sami-albouq-website",
       "updated": "2026-12-31T15:13:07Z"
     },
     {
@@ -60,7 +69,7 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "url": "https://github.com/MSabbirHossen/EduClip-AI",
+      "url": "https://github.com/sabb1rhossen/EduClip-AI",
       "updated": "2026-12-13T11:25:28Z"
     },
     {
@@ -69,18 +78,9 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "url": "https://github.com/MSabbirHossen/Madinah-Prep",
+      "url": "https://github.com/sabb1rhossen/Madinah-Prep",
       "updated": "2026-12-04T22:17:39Z"
-    },
-    {
-      "name": "MSabbirHossen.github.io",
-      "description": "Building the future where Faith, Knowledge & Technology empower the Ummah.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/MSabbirHossen/MSabbirHossen.github.io",
-      "updated": "2026-11-12T07:34:26Z"
     }
   ],
-  "updatedAt": "2027-01-01T19:37:35.006Z"
+  "updatedAt": "2027-01-01T21:37:26.740Z"
 }

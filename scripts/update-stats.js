@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-const username = 'MSabbirHossen';
+const username = 'sabb1rhossen';
 const token = (process.env.GH_TOKEN || process.env.GITHUB_TOKEN || '').trim();
 
 const headers = {
@@ -47,7 +47,7 @@ async function main() {
     }));
 
   const recentRepos = repos
-    .filter((repo) => repo.name !== 'MSabbirHossen' && repo.name !== 'Md_Sabbir_Hossen')
+    .filter((repo) => repo.name !== 'sabb1rhossen' && repo.name !== 'Md_Sabbir_Hossen')
     .slice(0, 6)
     .map((repo) => ({
       name: repo.name,
