@@ -9,8 +9,8 @@ export default function Home() {
   const { t } = useTranslation();
   const pageTitle = t('home.pageTitle');
   const pageDescription = t('home.pageDescription');
-  const canonicalUrl = 'https://msabbirhossen.github.io/';
-  const socialImage = 'https://msabbirhossen.github.io/og-image.png';
+  const canonicalUrl = 'https://sabb1rhossen.github.io/';
+  const socialImage = 'https://sabb1rhossen.github.io/og-image.png';
 
   const websiteSchema = {
     '@context': 'https://schema.org',
@@ -31,7 +31,7 @@ export default function Home() {
     name: 'Md. Sabbir Hossen',
     jobTitle: 'Junior MERN Stack Developer',
     url: canonicalUrl,
-    sameAs: ['https://github.com/MSabbirHossen', 'https://www.linkedin.com/in/sabb1rhossen/'],
+    sameAs: ['https://github.com/sabb1rhossen', 'https://www.linkedin.com/in/sabb1rhossen/'],
     knowsAbout: [
       'React',
       'TypeScript',

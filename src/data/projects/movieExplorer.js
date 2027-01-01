@@ -58,7 +58,7 @@ export const movieExplorer = {
     'Add episode-level browsing and tracking using the embedded episodes data already available from the TVMaze API.',
     'Improve accessibility further with more comprehensive keyboard navigation and ARIA support across all interactive components.',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/movieExplorer',
+  githubUrl: 'https://github.com/sabb1rhossen/movieExplorer',
   liveUrl: 'https://movieexplorer-pink.vercel.app',
   screenshots: ['/screenshots/themed/movie-explorer-share.jpg'],
   images: {

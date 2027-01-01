@@ -101,7 +101,7 @@ export const digitalLifeLessons = {
     'Social sharing analytics',
     'Mobile app development',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/Digital-Life-Lessons',
+  githubUrl: 'https://github.com/sabb1rhossen/Digital-Life-Lessons',
   liveUrl: 'https://digital-life-lessons-client.vercel.app/',
   screenshots: ['/screenshots/themed/digital-life-lessons-share.jpg'],
   images: {

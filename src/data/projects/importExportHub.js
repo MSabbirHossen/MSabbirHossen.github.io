@@ -107,7 +107,7 @@ export const importExportHub = {
     'Share the request limits between server instances',
     'Implement AI-powered product recommendations',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/export-import-project',
+  githubUrl: 'https://github.com/sabb1rhossen/export-import-project',
   liveUrl: 'https://import-export-hub-client.vercel.app/',
   featured: true,
   screenshots: ['/screenshots/themed/import-export-hub-share.jpg'],

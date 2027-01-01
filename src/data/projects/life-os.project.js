@@ -87,7 +87,7 @@ export const lifeOsProject = {
     'Publish a signed Android release and an iPhone app.',
     'Expand into a more robust multi-user or collaborative personal productivity platform without losing the single-user focus.',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
+  githubUrl: 'https://github.com/sabb1rhossen/Life-OS',
   liveUrl: 'https://life-os-lime-pi.vercel.app',
   screenshots: ['/screenshots/themed/life-os-share.jpg'],
   images: {

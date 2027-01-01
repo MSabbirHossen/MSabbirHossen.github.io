@@ -24,7 +24,7 @@ export const experience = [
     category: 'Full-Stack Monorepo & Mentorship Platform',
     projectSlug: 'report-bd',
     liveUrl: 'https://personalreport-iota.vercel.app/',
-    githubUrl: 'https://github.com/MSabbirHossen/personalreport',
+    githubUrl: 'https://github.com/sabb1rhossen/personalreport',
   },
   {
     id: 'eta-digital-education-platform',
@@ -52,7 +52,7 @@ export const experience = [
     category: 'Full-Stack EdTech Monorepo',
     projectSlug: 'eta-digital-education-platform',
     liveUrl: 'https://eta-web-omega.vercel.app/',
-    githubUrl: 'https://github.com/MSabbirHossen/ETA',
+    githubUrl: 'https://github.com/sabb1rhossen/ETA',
   },
   {
     id: 'life-os',
@@ -76,7 +76,7 @@ export const experience = [
     category: 'Full-Stack Personal Productivity System',
     projectSlug: 'life-os',
     liveUrl: 'https://life-os-lime-pi.vercel.app',
-    githubUrl: 'https://github.com/MSabbirHossen/Life-OS',
+    githubUrl: 'https://github.com/sabb1rhossen/Life-OS',
   },
   {
     id: 'community-mentorship',
@@ -174,7 +174,7 @@ export const experience = [
     category: 'MERN Stack',
     projectSlug: 'digital-life-lessons',
     liveUrl: 'https://digital-life-lessons-client.vercel.app/',
-    githubUrl: 'https://github.com/MSabbirHossen/Digital-Life-Lessons',
+    githubUrl: 'https://github.com/sabb1rhossen/Digital-Life-Lessons',
   },
   {
     id: 'export-import-project',
@@ -212,7 +212,7 @@ export const experience = [
     category: 'MERN Stack',
     projectSlug: 'export-import-project',
     liveUrl: 'https://import-export-hub-client.vercel.app/',
-    githubUrl: 'https://github.com/MSabbirHossen/export-import-project',
+    githubUrl: 'https://github.com/sabb1rhossen/export-import-project',
   },
   {
     id: 'movie-explorer',
@@ -235,7 +235,7 @@ export const experience = [
     category: 'React + API Integration',
     projectSlug: 'movie-explorer',
     liveUrl: 'https://movieexplorer-pink.vercel.app',
-    githubUrl: 'https://github.com/MSabbirHossen/movieExplorer',
+    githubUrl: 'https://github.com/sabb1rhossen/movieExplorer',
   },
   {
     id: 'online-game-library',
@@ -251,7 +251,7 @@ export const experience = [
     category: 'React + Firebase',
     projectSlug: 'online-game-library',
     liveUrl: 'https://online-game-library.web.app/',
-    githubUrl: 'https://github.com/MSabbirHossen/Online-Game-Library',
+    githubUrl: 'https://github.com/sabb1rhossen/Online-Game-Library',
   },
   {
     id: 'personal-app-store',
@@ -274,6 +274,6 @@ export const experience = [
     category: 'React + Firebase',
     projectSlug: 'personal-app-store',
     liveUrl: 'https://personal-app-store-89cac.web.app/',
-    githubUrl: 'https://github.com/MSabbirHossen/Personal_App-Store_Authentication',
+    githubUrl: 'https://github.com/sabb1rhossen/Personal_App-Store_Authentication',
   },
 ];

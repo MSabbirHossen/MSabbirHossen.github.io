@@ -2,7 +2,7 @@ import { writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { portfolioData } from '../src/data/index.js';
 
-const siteUrl = 'https://msabbirhossen.github.io';
+const siteUrl = 'https://sabb1rhossen.github.io';
 const today = new Date().toISOString().split('T')[0];
 
 const staticPages = [

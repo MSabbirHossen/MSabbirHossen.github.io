@@ -35,7 +35,7 @@ export const gameHub = {
     'Add more games',
     'Sync the shelf between devices for people with an account',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/Online-Game-Library',
+  githubUrl: 'https://github.com/sabb1rhossen/Online-Game-Library',
   liveUrl: 'https://online-game-library.web.app/',
   featured: true,
   screenshots: ['/screenshots/themed/game-library-share.jpg'],

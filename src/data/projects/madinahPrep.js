@@ -49,8 +49,8 @@ export const madinahPrep = {
     'An app like this does not need a server. Keeping data on the device is simpler and more private.',
     'Local data can be lost, so backup and restore are needed from the start.',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/Madinah-Prep',
-  liveUrl: 'https://msabbirhossen.github.io/Madinah-Prep/',
+  githubUrl: 'https://github.com/sabb1rhossen/Madinah-Prep',
+  liveUrl: 'https://sabb1rhossen.github.io/Madinah-Prep/',
   screenshots: ['/screenshots/themed/madinah-prep-share.jpg'],
   images: {
     light: 'screenshots/themed/madinah-prep-light',

@@ -66,7 +66,7 @@ export const communicationSystem = {
     'Add reporting and account deletion',
     'Host a public beta',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/communication-system',
+  githubUrl: 'https://github.com/sabb1rhossen/communication-system',
   liveUrl: null,
   screenshots: ['/screenshots/themed/communication-system-share.jpg'],
   images: {

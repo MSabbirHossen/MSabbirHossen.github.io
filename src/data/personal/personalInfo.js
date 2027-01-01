@@ -21,13 +21,13 @@ export const personalInfo = {
   email: 'mshossen724@gmail.com',
   whatsapp: '+8801773511874',
   whatsappUrl: 'https://wa.me/8801773511874',
-  github: 'https://github.com/MSabbirHossen',
+  github: 'https://github.com/sabb1rhossen',
   linkedin: 'https://www.linkedin.com/in/sabb1rhossen/',
   facebook: 'https://web.facebook.com/sabb1rhossen/',
   resumeUrl: '/resume/Md_Sabbir_Hossen_Resume.pdf',
   llmsTxtUrl: '/llms.txt',
-  llmsTxtFullUrl: 'https://msabbirhossen.github.io/llms.txt',
-  website: 'https://msabbirhossen.github.io/',
+  llmsTxtFullUrl: 'https://sabb1rhossen.github.io/llms.txt',
+  website: 'https://sabb1rhossen.github.io/',
   directContacts: [
     {
       name: 'WhatsApp',

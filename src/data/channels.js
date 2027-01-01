@@ -6,7 +6,7 @@ const { email, github, linkedin, facebook } = portfolioData.personalInfo;
 export const channels = [
   { name: 'Email', handle: email, href: `mailto:${email}`, canCopy: true },
   { name: 'LinkedIn', handle: 'in/sabb1rhossen', href: linkedin },
-  { name: 'GitHub', handle: 'MSabbirHossen', href: github },
+  { name: 'GitHub', handle: 'sabb1rhossen', href: github },
   { name: 'Telegram', handle: '@sabb1rhossen', href: 'https://t.me/sabb1rhossen' },
   { name: 'YouTube', handle: '@sabb1rhossen', href: 'https://youtube.com/@sabb1rhossen' },
   { name: 'Facebook', handle: 'sabb1rhossen', href: facebook },

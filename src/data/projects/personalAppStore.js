@@ -76,7 +76,7 @@ export const personalAppStore = {
     'Integrate advanced animations with Framer Motion',
     'Deploy to Firebase Hosting with production domain setup',
   ],
-  githubUrl: 'https://github.com/MSabbirHossen/Personal_App-Store_Authentication',
+  githubUrl: 'https://github.com/sabb1rhossen/Personal_App-Store_Authentication',
   liveUrl: 'https://personal-app-store-89cac.web.app/',
   featured: false,
   screenshots: ['/screenshots/themed/app-store-share.jpg'],
