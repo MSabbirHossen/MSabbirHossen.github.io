@@ -4,8 +4,8 @@
 [![Vite](https://img.shields.io/badge/Vite-8.1-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.3-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.4-0055FF?logo=framer&logoColor=white)](https://www.framer.com/motion/)
-[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-222222?logo=githubpages&logoColor=white)](https://sabb1rhossen.github.io/)
-[![LLM Context](https://img.shields.io/badge/LLM_Profile-llms.txt-10B981?logo=openai&logoColor=white)](https://sabb1rhossen.github.io/llms.txt)
+[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-222222?logo=githubpages&logoColor=white)](https://sabb1rhossen.com/)
+[![LLM Context](https://img.shields.io/badge/LLM_Profile-llms.txt-10B981?logo=openai&logoColor=white)](https://sabb1rhossen.com/llms.txt)
 
 > **Recruiter-focused, interactive developer portfolio showcasing full-stack MERN engineering, frontend craftsmanship, and production-tested web applications.**
 
@@ -39,19 +39,19 @@ Rather than relying on generic landing-page templates or synthetic wireframes, t
 
 ### Target Audiences
 
-1. **Technical Recruiters & Hiring Managers:** Rapid evaluation of core capabilities via the dedicated [Recruiter Candidate Dossier](https://sabb1rhossen.github.io/recruiter), verified credentials, resume download, and fast-track WhatsApp communication.
+1. **Technical Recruiters & Hiring Managers:** Rapid evaluation of core capabilities via the dedicated [Recruiter Candidate Dossier](https://sabb1rhossen.com/recruiter), verified credentials, resume download, and fast-track WhatsApp communication.
 2. **Software Engineers & Technical Leads:** Direct access to monorepo architectures, Zod schema validation boundaries, optimistic concurrency mechanisms, and public GitHub codebases.
-3. **AI Coding Agents & Web Crawlers:** Direct machine-readable context ingestion via standard [`/llms.txt`](https://sabb1rhossen.github.io/llms.txt).
+3. **AI Coding Agents & Web Crawlers:** Direct machine-readable context ingestion via standard [`/llms.txt`](https://sabb1rhossen.com/llms.txt).
 
 ---
 
 ## 🚀 Live Preview & Key Links
 
-- 🌐 **Live Website:** [https://sabb1rhossen.github.io](https://sabb1rhossen.github.io)
-- 📋 **Recruiter Dossier:** [https://sabb1rhossen.github.io/recruiter](https://sabb1rhossen.github.io/recruiter)
-- 🧭 **Interactive Portfolio Guide:** [https://sabb1rhossen.github.io/guide](https://sabb1rhossen.github.io/guide)
-- 🤖 **Machine Context:** [https://sabb1rhossen.github.io/llms.txt](https://sabb1rhossen.github.io/llms.txt)
-- 📄 **Verified Resume:** [Download PDF](https://sabb1rhossen.github.io/resume/Md_Sabbir_Hossen_Resume.pdf)
+- 🌐 **Live Website:** [https://sabb1rhossen.com](https://sabb1rhossen.com)
+- 📋 **Recruiter Dossier:** [https://sabb1rhossen.com/recruiter](https://sabb1rhossen.com/recruiter)
+- 🧭 **Interactive Portfolio Guide:** [https://sabb1rhossen.com/guide](https://sabb1rhossen.com/guide)
+- 🤖 **Machine Context:** [https://sabb1rhossen.com/llms.txt](https://sabb1rhossen.com/llms.txt)
+- 📄 **Verified Resume:** [Download PDF](https://sabb1rhossen.com/resume/Md_Sabbir_Hossen_Resume.pdf)
 
 ### Production Previews
 
@@ -278,7 +278,7 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 - **Role:** Full-Stack Lead Developer · **Order:** `featuredOrder: 1`
 - **Overview:** A mobile-first personal reporting and institutional mentorship platform built as an npm workspace monorepo. Features deterministic monthly calculation derivations, optimistic revision locking (HTTP 409 Conflict), supervisor review queues with atomic transitions, two-way threaded mentorship advice, idempotent notification dispatching, immutable administrative audit logs with recursive metadata sanitization, and complete trilingual internationalization (Bengali, English, Arabic RTL).
 - **Tech Stack:** TypeScript, React 19, Express 4 API, Node.js, MongoDB Atlas, Firebase Auth, Tailwind CSS, Zod Validation, Vite.
-- 🔗 **Case Study:** [/projects/report-bd](https://sabb1rhossen.github.io/projects/report-bd) | 🌐 **Live Demo:** [personalreport-iota.vercel.app](https://personalreport-iota.vercel.app/) | 💻 **Repository:** [github.com/sabb1rhossen/personalreport](https://github.com/sabb1rhossen/personalreport)
+- 🔗 **Case Study:** [/projects/report-bd](https://sabb1rhossen.com/projects/report-bd) | 🌐 **Live Demo:** [personalreport-iota.vercel.app](https://personalreport-iota.vercel.app/) | 💻 **Repository:** [github.com/sabb1rhossen/personalreport](https://github.com/sabb1rhossen/personalreport)
 
 ---
 
@@ -287,7 +287,7 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 - **Role:** Full-Stack Lead Developer · **Order:** `featuredOrder: 2`
 - **Overview:** An academic and training operating system consolidating curriculum authoring, interactive examinations with server-authoritative timer expiry, live attendance recording, GPA gradebook publishing with cryptographic publishing locks, guardian monitoring, and pages in English, Bengali and Arabic (RTL).
 - **Tech Stack:** TypeScript, Next.js 16, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo.
-- 🔗 **Case Study:** [/projects/eta-digital-education-platform](https://sabb1rhossen.github.io/projects/eta-digital-education-platform) | 🌐 **Live Demo:** [eta-web-omega.vercel.app](https://eta-web-omega.vercel.app/) | 💻 **Repository:** [github.com/sabb1rhossen/ETA](https://github.com/sabb1rhossen/ETA)
+- 🔗 **Case Study:** [/projects/eta-digital-education-platform](https://sabb1rhossen.com/projects/eta-digital-education-platform) | 🌐 **Live Demo:** [eta-web-omega.vercel.app](https://eta-web-omega.vercel.app/) | 💻 **Repository:** [github.com/sabb1rhossen/ETA](https://github.com/sabb1rhossen/ETA)
 
 ---
 
@@ -296,7 +296,7 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 - **Role:** Solo Developer · **Order:** `featuredOrder: 3`
 - **Overview:** A production-ready, single-user personal operating system bringing journaling, finance, habit heatmaps, fitness, goals, Islamic tracking (Salah, Quran), study management, and visual analytics into one unified dashboard. Includes date-indexed MongoDB collections for ultra-fast queries and a weekly workout and meal planner, an Android test app, and one-click JSON export for 100% personal data ownership.
 - **Tech Stack:** React 19, Vite, Node.js, Express, MongoDB, Mongoose, JWT Auth, Recharts, Tailwind CSS, Capacitor.
-- 🔗 **Case Study:** [/projects/life-os](https://sabb1rhossen.github.io/projects/life-os) | 🌐 **Live Demo:** [life-os-lime-pi.vercel.app](https://life-os-lime-pi.vercel.app) | 💻 **Repository:** [github.com/sabb1rhossen/Life-OS](https://github.com/sabb1rhossen/Life-OS)
+- 🔗 **Case Study:** [/projects/life-os](https://sabb1rhossen.com/projects/life-os) | 🌐 **Live Demo:** [life-os-lime-pi.vercel.app](https://life-os-lime-pi.vercel.app) | 💻 **Repository:** [github.com/sabb1rhossen/Life-OS](https://github.com/sabb1rhossen/Life-OS)
 
 ---
 
@@ -304,7 +304,7 @@ The portfolio implements a zero-dependency, scalable, and centralized Internatio
 
 | Project                  | Domain                       | Stack                                                         | Links                                                                                                                     |
 | :----------------------- | :--------------------------- | :------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------ |
-| **Madinah Prep**         | Student Checklist            | TypeScript, React 19, Vite, Tailwind CSS v4                   | [Demo](https://sabb1rhossen.github.io/Madinah-Prep/) · [GitHub](https://github.com/sabb1rhossen/Madinah-Prep)           |
+| **Madinah Prep**         | Student Checklist            | TypeScript, React 19, Vite, Tailwind CSS v4                   | [Demo](https://sabb1rhossen.com/Madinah-Prep/) · [GitHub](https://github.com/sabb1rhossen/Madinah-Prep)           |
 | **Communication System** | Encrypted Chat (in progress) | TypeScript, React 19, Matrix, Express, MongoDB, Capacitor     | [GitHub](https://github.com/sabb1rhossen/communication-system)                                                           |
 | **Digital Life Lessons** | Growth & Insights Platform   | React 19, Node.js, Express, MongoDB, Firebase, Stripe API     | [Demo](https://digital-life-lessons-client.vercel.app/) · [GitHub](https://github.com/sabb1rhossen/Digital-Life-Lessons) |
 | **ImportHub**            | B2B Marketplace              | React 19, Node.js, Express, MongoDB Atlas, Firebase Admin SDK | [Demo](https://import-export-hub-client.vercel.app/) · [GitHub](https://github.com/sabb1rhossen/export-import-project)   |
@@ -433,7 +433,7 @@ src/components/guide/            # The panel itself
 ### 2. Machine-Readable Profile (`/llms.txt`)
 
 - **`public/llms.txt`:** Standardized plaintext markdown profile generated automatically during `prebuild` via `scripts/generate-llms-txt.mjs`.
-- **Structured Content:** LLM agents (ChatGPT, Claude, Gemini, Antigravity) can read `https://sabb1rhossen.github.io/llms.txt` directly to ingest Sabbir's verified technical competencies, flagship projects, and architectural highlights without parsing client-rendered JavaScript.
+- **Structured Content:** LLM agents (ChatGPT, Claude, Gemini, Antigravity) can read `https://sabb1rhossen.com/llms.txt` directly to ingest Sabbir's verified technical competencies, flagship projects, and architectural highlights without parsing client-rendered JavaScript.
 
 ---
 
@@ -443,7 +443,7 @@ src/components/guide/            # The panel itself
 _Junior MERN Stack Developer · Frontend Craftsmanship · Full-Stack JavaScript_  
 _Computer Science Student at the Islamic University of Madinah, Saudi Arabia_
 
-- 🌐 **Portfolio:** [https://sabb1rhossen.github.io](https://sabb1rhossen.github.io)
+- 🌐 **Portfolio:** [https://sabb1rhossen.com](https://sabb1rhossen.com)
 - 💼 **LinkedIn:** [linkedin.com/in/sabb1rhossen](https://www.linkedin.com/in/sabb1rhossen/)
 - 💻 **GitHub:** [github.com/sabb1rhossen](https://github.com/sabb1rhossen)
 - 💬 **WhatsApp:** [+8801773511874](https://wa.me/8801773511874)
