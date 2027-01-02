@@ -41,7 +41,7 @@ export const assistantPortfolioData = {
   },
   llmsTxt: {
     path: personalInfo.llmsTxtUrl || '/llms.txt',
-    url: personalInfo.llmsTxtFullUrl || 'https://sabb1rhossen.github.io/llms.txt',
+    url: personalInfo.llmsTxtFullUrl || 'https://sabb1rhossen.com/llms.txt',
     description:
       'Curated plaintext summary of projects, architecture, skills, and background formatted according to the llms.txt standard for AI tools and automated agents.',
   },

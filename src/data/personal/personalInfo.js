@@ -26,8 +26,8 @@ export const personalInfo = {
   facebook: 'https://web.facebook.com/sabb1rhossen/',
   resumeUrl: '/resume/Md_Sabbir_Hossen_Resume.pdf',
   llmsTxtUrl: '/llms.txt',
-  llmsTxtFullUrl: 'https://sabb1rhossen.github.io/llms.txt',
-  website: 'https://sabb1rhossen.github.io/',
+  llmsTxtFullUrl: 'https://sabb1rhossen.com/llms.txt',
+  website: 'https://sabb1rhossen.com/',
   directContacts: [
     {
       name: 'WhatsApp',

@@ -9,8 +9,8 @@ export default function Home() {
   const { t } = useTranslation();
   const pageTitle = t('home.pageTitle');
   const pageDescription = t('home.pageDescription');
-  const canonicalUrl = 'https://sabb1rhossen.github.io/';
-  const socialImage = 'https://sabb1rhossen.github.io/og-image.png';
+  const canonicalUrl = 'https://sabb1rhossen.com/';
+  const socialImage = 'https://sabb1rhossen.com/og-image.png';
 
   const websiteSchema = {
     '@context': 'https://schema.org',
