@@ -50,7 +50,7 @@ export const madinahPrep = {
     'Local data can be lost, so backup and restore are needed from the start.',
   ],
   githubUrl: 'https://github.com/sabb1rhossen/Madinah-Prep',
-  liveUrl: 'https://sabb1rhossen.github.io/Madinah-Prep/',
+  liveUrl: 'https://sabb1rhossen.com/Madinah-Prep/',
   screenshots: ['/screenshots/themed/madinah-prep-share.jpg'],
   images: {
     light: 'screenshots/themed/madinah-prep-light',
