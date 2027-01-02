@@ -34,7 +34,25 @@
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/sabb1rhossen/sabb1rhossen.github.io",
-      "updated": "2027-01-01T21:31:18Z"
+      "updated": "2027-01-01T21:41:59Z"
+    },
+    {
+      "name": "sami-albouq-website",
+      "description": "Design proposal: a course website for Dr. Sami Albouq (not the official site)",
+      "language": "Unknown",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/sabb1rhossen/sami-albouq-website",
+      "updated": "2027-01-01T21:41:59Z"
+    },
+    {
+      "name": "Madinah-Prep",
+      "description": "Madinah Prep is a responsive, multilingual, local-first preparation tracker for students preparing to travel to Madinah, particularly incoming students of the Islamic University of Madinah.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/sabb1rhossen/Madinah-Prep",
+      "updated": "2027-01-01T21:41:58Z"
     },
     {
       "name": "3d-portfolio",
@@ -55,15 +73,6 @@
       "updated": "2026-12-31T22:36:43Z"
     },
     {
-      "name": "sami-albouq-website",
-      "description": "Design proposal: a course website for Dr. Sami Albouq (not the official site)",
-      "language": "Unknown",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/sabb1rhossen/sami-albouq-website",
-      "updated": "2026-12-31T15:13:07Z"
-    },
-    {
       "name": "EduClip-AI",
       "description": "No description available",
       "language": "Python",
@@ -71,16 +80,7 @@
       "forks": 0,
       "url": "https://github.com/sabb1rhossen/EduClip-AI",
       "updated": "2026-12-13T11:25:28Z"
-    },
-    {
-      "name": "Madinah-Prep",
-      "description": "Madinah Prep is a responsive, multilingual, local-first preparation tracker for students preparing to travel to Madinah, particularly incoming students of the Islamic University of Madinah.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/sabb1rhossen/Madinah-Prep",
-      "updated": "2026-12-04T22:17:39Z"
     }
   ],
-  "updatedAt": "2027-01-01T21:37:26.740Z"
+  "updatedAt": "2027-01-02T05:30:09.620Z"
 }
